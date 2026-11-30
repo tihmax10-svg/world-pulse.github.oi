@@ -1,30 +1,30 @@
 {
- "updated": 1795994475139,
+ "updated": 1796012400207,
  "demo": false,
- "total_articles": 567,
+ "total_articles": 586,
  "second_delta": 1,
  "second_label": "Сглаженный индекс",
  "second_note": "среднее за последние 3 часа",
  "sources": [
   {
    "n": "BBC",
-   "v": 54
+   "v": 52
   },
   {
    "n": "Al Jazeera",
-   "v": 50
+   "v": 52
   },
   {
    "n": "DW",
-   "v": 51
+   "v": 46
   },
   {
    "n": "France 24",
-   "v": 47
+   "v": 49
   },
   {
    "n": "The Guardian",
-   "v": 52
+   "v": 49
   },
   {
    "n": "Sky News",
@@ -32,23 +32,23 @@
   },
   {
    "n": "NPR",
-   "v": 52
+   "v": 47
   },
   {
    "n": "UN News",
-   "v": 71
+   "v": 84
   },
   {
    "n": "CNBC",
-   "v": 44
+   "v": 43
   },
   {
    "n": "Euronews",
-   "v": 52
+   "v": 54
   },
   {
    "n": "NYT",
-   "v": 51
+   "v": 52
   },
   {
    "n": "Washington Post",
@@ -60,7 +60,7 @@
   },
   {
    "n": "ABC News",
-   "v": 63
+   "v": 61
   },
   {
    "n": "CNN",
@@ -68,23 +68,27 @@
   },
   {
    "n": "Fox News",
-   "v": 68
+   "v": 66
   },
   {
    "n": "ABC Australia",
-   "v": 39
+   "v": 41
   },
   {
    "n": "CNA",
-   "v": 56
+   "v": 53
+  },
+  {
+   "n": "Middle East Eye",
+   "v": 65
   },
   {
    "n": "Africanews",
-   "v": 55
+   "v": 54
   },
   {
    "n": "Kyiv Independent",
-   "v": 74
+   "v": 70
   },
   {
    "n": "Yonhap",
@@ -96,198 +100,455 @@
   },
   {
    "n": "Dawn",
-   "v": 54
+   "v": 47
   },
   {
    "n": "Times of India",
-   "v": 42
+   "v": 40
   },
   {
    "n": "The Hindu",
-   "v": 60
+   "v": 56
   },
   {
    "n": "Politico EU",
-   "v": 48
+   "v": 40
   },
   {
    "n": "Japan Times",
-   "v": 46
+   "v": 48
   },
   {
    "n": "Reuters",
-   "v": 43
+   "v": 41
   },
   {
    "n": "AP",
-   "v": 46
+   "v": 45
   }
  ],
  "regions": [
   {
    "n": "Европа",
-   "v": 52
+   "v": 48
   },
   {
    "n": "Ближний Восток",
-   "v": 53
+   "v": 55
   },
   {
    "n": "Азия",
-   "v": 52
+   "v": 49
   },
   {
    "n": "Африка",
-   "v": 48
+   "v": 50
   },
   {
    "n": "Америка",
-   "v": 48
+   "v": 47
   }
  ],
  "events": [
   {
-   "t": "Израиль санкционирует пилотное развертывание сил стабилизации в Газе для «разоружения ХАМАСа»",
-   "x": "Временное правительство Израиля в воскресенье объявило, что дало добро на пилотное развертывание Международных сил стабилизации (ISF) в секторе Газа. Многонациональные силы были частью соглашения о прекращении огня, заключенного в 2025 году при посредничестве США.",
-   "r": "Ближний Восток",
+   "t": "Kim Jong Un to visit China, says state media",
+   "x": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+   "r": "Азия",
    "c": "Политика",
-   "imp": 89,
-   "ten": 30,
-   "ago": 4,
+   "imp": 93,
+   "ten": 40,
+   "ago": 22,
    "s": [
+    "BBC",
     "France 24",
     "CNBC",
+    "NYT",
+    "Yonhap",
     "The Hindu",
-    "Reuters"
+    "Japan Times",
+    "Reuters",
+    "AP"
    ],
-   "u": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
-   "img": "https://s.france24.com/media/display/10afd498-ec39-11f1-8f27-77d069279b82/w:1024/p:16x9/AP26312588697056.jpg",
+   "u": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+   "img_src": "BBC",
+   "fresh": true,
+   "n": 14,
+   "lat": 39.83,
+   "lon": 126.78,
+   "place": "КНДР",
+   "place_en": "North Korea",
+   "id": 1,
+   "t_en": "Kim Jong Un to visit China, says state media",
+   "x_en": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June."
+  },
+  {
+   "t": "Spain's conservative party wins, but will need far-right to govern",
+   "x": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+   "r": "Европа",
+   "c": "Политика",
+   "imp": 89,
+   "ten": 37,
+   "ago": 8,
+   "s": [
+    "NPR",
+    "CNBC",
+    "CBS News",
+    "ABC News",
+    "AP"
+   ],
+   "u": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1a%2F6f%2F4186ed6c4ba9ac891921939f236a%2Fgettyimages-2307436429.jpg",
+   "img_src": "NPR",
+   "fresh": true,
+   "n": 5,
+   "lat": 40.34,
+   "lon": -2.77,
+   "place": "Испания",
+   "place_en": "Spain",
+   "id": 2,
+   "t_en": "Spain's conservative party wins, but will need far-right to govern",
+   "x_en": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory."
+  },
+  {
+   "t": "3 injured in stabbing attack at South Korean middle school",
+   "x": "The suspect did not appear to be a former student of the school, reports said.",
+   "r": "Азия",
+   "c": "Конфликты",
+   "imp": 86,
+   "ten": 50,
+   "ago": 1,
+   "s": [
+    "CNA",
+    "Yonhap",
+    "Nikkei Asia"
+   ],
+   "u": "https://www.channelnewsasia.com/east-asia/stabbing-south-korea-middle-school-6591811",
+   "img": "https://dam.mediacorp.sg/image/upload/s--7aQmV_Be--/c_crop,h_403,w_716,x_16,y_108/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/south_korea_stabbing_27886.jpg?itok=qIaJroo3",
+   "img_src": "CNA",
+   "fresh": true,
+   "n": 4,
+   "lat": 36.67,
+   "lon": 126.79,
+   "place": "Южная Корея",
+   "place_en": "South Korea",
+   "id": 3,
+   "t_en": "3 injured in stabbing attack at South Korean middle school",
+   "x_en": "The suspect did not appear to be a former student of the school, reports said."
+  },
+  {
+   "t": "Pakistani astronaut returns to Earth after landmark mission to China’s space station",
+   "x": "Two Chinese astronauts and a Pakistani astronaut returned to Earth on Monday after the first mission to China’s space station to include a foreign national. The Shenzhou 23 capsule landed in China’s Inner Mongolia region, and all three crew members were in goo",
+   "r": "Азия",
+   "c": "Наука",
+   "imp": 85,
+   "ten": 40,
+   "ago": 39,
+   "s": [
+    "France 24",
+    "ABC News",
+    "CNA",
+    "Times of India"
+   ],
+   "u": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
+   "img": "https://s.france24.com/media/display/31869bcc-e7eb-11f1-941e-29d00e23de9a/w:1024/p:16x9/1d2915d87f8e1db752d89d6de8bcf6cfcc36c399.jpg",
    "img_src": "France 24",
    "fresh": true,
    "n": 4,
-   "lat": 31.71,
-   "lon": 34.48,
-   "place": "Газа",
-   "place_en": "Gaza",
-   "id": 1,
-   "t_en": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
-   "x_en": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinational force was part of the 2025 ceasefire deal the United States brokered to end th"
-  },
-  {
-   "t": "Трамп назвал поражение премьер-министра Испании Санчеса на выборах «отличной новостью»",
-   "x": "Президент США Дональд Трамп приветствовал поражение на выборах премьер-министра Испании Педро Санчеса.",
-   "r": "Америка",
-   "c": "Политика",
-   "imp": 88,
-   "ten": 38,
-   "ago": 21,
-   "s": [
-    "Al Jazeera",
-    "CNBC",
-    "Fox News",
-    "Reuters"
-   ],
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
-   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/931/523/spain-prime-minister.jpg?ve=1&tl=1",
-   "img_src": "Fox News",
-   "fresh": true,
-   "n": 4,
-   "lat": 40.25,
-   "lon": -99.86,
-   "place": "США",
-   "place_en": "United States",
-   "id": 2,
-   "t_en": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
-   "x_en": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez."
-  },
-  {
-   "t": "Кто такой Альберто Нуньес Фейхоо, лидер консервативной оппозиции Испании?",
-   "x": "Опросы общественного мнения показывают, что правая оппозиция Испании, скорее всего, победит на национальных выборах в воскресенье. Это делает г-на Фейжу, консервативного деятеля, фаворитом на пост главы следующего правительства.",
-   "r": "Европа",
-   "c": "Политика",
-   "imp": 79,
-   "ten": 40,
-   "ago": 5,
-   "s": [
-    "NYT",
-    "CBS News",
-    "ABC News"
-   ],
-   "u": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-   "img": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-feijoo-qzbg/29int-spain-feijoo-qzbg-mediumSquareAt3X.jpg",
-   "img_src": "NYT",
-   "fresh": true,
-   "n": 4,
-   "lat": 39.67,
-   "lon": -4.94,
-   "place": "Испания",
-   "place_en": "Spain",
-   "id": 3,
-   "t_en": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
-   "x_en": "Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government."
+   "lat": 30.64,
+   "lon": 69.08,
+   "place": "Пакистан",
+   "place_en": "Pakistan",
+   "id": 4,
+   "t_en": "Pakistani astronaut returns to Earth after landmark mission to China’s space station",
+   "x_en": "Two Chinese astronauts and a Pakistani astronaut returned to Earth on Monday after the first mission to China’s space station to include a foreign national. The Shenzhou 23 capsule landed in China’s Inner Mongolia region, and all three crew members were in goo"
   },
   {
    "t": "«Заявленная ложь»: SpaceX опровергает утверждения о том, что Иран использовал Starlink для атаки на США",
    "x": "Аэрокосмическая компания потребовала от The Washington Post опровержения, заявив, что опубликованная ею история не соответствует действительности.",
    "r": "Ближний Восток",
    "c": "Конфликты",
-   "imp": 79,
-   "ten": 61,
-   "ago": 127,
+   "imp": 81,
+   "ten": 66,
+   "ago": 110,
    "s": [
     "Al Jazeera",
     "Sky News",
     "CNBC",
     "CBS News",
+    "Middle East Eye",
     "The Hindu"
    ],
    "u": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
    "img": "https://e3.365dm.com/26/11/1920x1080/skynews-spacex-elon-musk_7419954.jpg?20261129182204",
    "img_src": "Sky News",
    "fresh": false,
-   "n": 5,
+   "n": 6,
    "lat": 31.53,
    "lon": 54.03,
    "place": "Иран",
    "place_en": "Iran",
-   "id": 4,
+   "id": 5,
    "t_en": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
    "x_en": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue."
   },
   {
-   "t": "Выборы в Испании в прямом эфире: Санчес уступает, правые партии получают большинство мест",
-   "x": "Испанские избиратели вынесли свой вердикт премьер-министру Педро Санчесу в воскресенье на всеобщих выборах, на которых правые партии получили большинство мест в парламенте, открыв путь к первой роли крайне правых в правительстве со времен диктатуры Франко. Т",
+   "t": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+   "x": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+   "r": "Азия",
+   "c": "Политика",
+   "imp": 79,
+   "ten": 60,
+   "ago": 122,
+   "s": [
+    "BBC",
+    "The Guardian",
+    "NYT",
+    "ABC News",
+    "CNA",
+    "Reuters"
+   ],
+   "u": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6120/live/2bd554a0-ec61-11f1-a094-5fdc692f3e33.jpg",
+   "img_src": "BBC",
+   "fresh": false,
+   "n": 6,
+   "lat": 52.06,
+   "lon": 4.56,
+   "place": "Гаага",
+   "place_en": "The Hague",
+   "id": 6,
+   "t_en": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+   "x_en": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court."
+  },
+  {
+   "t": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+   "x": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
+   "r": "Азия",
+   "c": "Политика",
+   "imp": 72,
+   "ten": 95,
+   "ago": 132,
+   "s": [
+    "Al Jazeera",
+    "The Hindu",
+    "Japan Times"
+   ],
+   "u": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+   "img": "https://th-i.thgim.com/public/incoming/vtdxiu/article71757230.ece/alternates/LANDSCAPE_1200/AFP_D8XK6ZD.jpg",
+   "img_src": "The Hindu",
+   "fresh": false,
+   "n": 3,
+   "lat": 22.33,
+   "lon": 96.65,
+   "place": "Мьянма",
+   "place_en": "Myanmar",
+   "id": 7,
+   "t_en": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+   "x_en": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist."
+  },
+  {
+   "t": "Israel to seek death penalty for Palestinian in first case under new law",
+   "x": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+   "r": "Ближний Восток",
+   "c": "Конфликты",
+   "imp": 71,
+   "ten": 91,
+   "ago": 136,
+   "s": [
+    "Al Jazeera",
+    "France 24",
+    "Dawn"
+   ],
+   "u": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+   "img": "https://s.france24.com/media/display/ee8249f4-ec11-11f1-af10-1991d4929b54/w:1024/p:16x9/AP26089724791501-1.jpg",
+   "img_src": "France 24",
+   "fresh": false,
+   "n": 3,
+   "lat": 31.84,
+   "lon": 34.93,
+   "place": "Западный берег",
+   "place_en": "West Bank",
+   "id": 8,
+   "t_en": "Israel to seek death penalty for Palestinian in first case under new law",
+   "x_en": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law."
+  },
+  {
+   "t": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+   "x": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
    "r": "Европа",
    "c": "Политика",
-   "imp": 78,
+   "imp": 71,
    "ten": 40,
-   "ago": 12,
+   "ago": 174,
    "s": [
-    "France 24",
-    "The Guardian",
-    "Times of India"
+    "NYT",
+    "Washington Post",
+    "The Hindu",
+    "Japan Times",
+    "Reuters"
    ],
-   "u": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
-   "img": "https://s.france24.com/media/display/3de4f708-ec3f-11f1-8506-1991d4929b54/w:1024/p:16x9/2026-11-29T213156Z-834738592-RC2XXOAUWU6V-RTRMADP-3-SPAIN-ELECTION.jpg",
-   "img_src": "France 24",
-   "fresh": true,
-   "n": 5,
-   "lat": 40.46,
-   "lon": -4.64,
+   "u": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+   "img": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-spain-election-zhfc/28int-spain-election-zhfc-mediumSquareAt3X.jpg",
+   "img_src": "NYT",
+   "fresh": false,
+   "n": 6,
+   "lat": 40.16,
+   "lon": -3.3,
    "place": "Испания",
    "place_en": "Spain",
-   "id": 5,
-   "t_en": "Spain election live: Sanchez concedes as right-wing parties win majority of seats",
-   "x_en": "Spanish voters delivered their verdict on Prime Minister Pedro Sanchez on Sunday in a general election that saw right-wing parties win a majority of seats in parliament, paving the way for the far right's first role in government since Franco’s dictatorship. T"
+   "id": 9,
+   "t_en": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+   "x_en": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday."
+  },
+  {
+   "t": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+   "x": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+   "r": "Ближний Восток",
+   "c": "Общее",
+   "imp": 70,
+   "ten": 36,
+   "ago": 189,
+   "s": [
+    "Al Jazeera",
+    "CNBC",
+    "Middle East Eye",
+    "Japan Times"
+   ],
+   "u": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/thumbs/400x400/576597.jpg",
+   "img_src": "Japan Times",
+   "fresh": false,
+   "n": 4,
+   "lat": 31.28,
+   "lon": 34.1,
+   "place": "Газа",
+   "place_en": "Gaza",
+   "id": 10,
+   "t_en": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+   "x_en": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory."
+  },
+  {
+   "t": "Live: Saudi coalition, Houthis trade strikes after evacuation warnings",
+   "x": "The Houthis and the Saudi-led coalition traded strikes on Sunday hours after the coalition warned civilians to evacuate a Yemeni Red Sea port held by the Iran-backed group. The Houthis on Sunday said they had targeted the port in Saudi Arabia's Red Sea city of",
+   "r": "Ближний Восток",
+   "c": "Экономика",
+   "imp": 68,
+   "ten": 88,
+   "ago": 52,
+   "s": [
+    "France 24",
+    "The Hindu"
+   ],
+   "u": "https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force",
+   "img": "https://s.france24.com/media/display/87ccb464-ec58-11f1-805c-81bc2b1dcd65/w:1024/p:16x9/2026-11-29T204104Z-1417420088-RC2WXOANSFCQ-RTRMADP-3-IRAN-CRISIS-SAUDI-YEMEN-PORT.jpg",
+   "img_src": "France 24",
+   "fresh": true,
+   "n": 2,
+   "lat": 15.39,
+   "lon": 44.46,
+   "place": "Сана",
+   "place_en": "Sanaa",
+   "id": 11,
+   "t_en": "Live: Saudi coalition, Houthis trade strikes after evacuation warnings",
+   "x_en": "The Houthis and the Saudi-led coalition traded strikes on Sunday hours after the coalition warned civilians to evacuate a Yemeni Red Sea port held by the Iran-backed group. The Houthis on Sunday said they had targeted the port in Saudi Arabia's Red Sea city of"
+  },
+  {
+   "t": "Верховный лидер Ирана приказал провести реформу министерства разведки",
+   "x": "Верховный лидер Ирана аятолла Моджтаба Хаменеи приказал провести встряску в разведывательной системе страны, заявил спикер парламента Мохаммад Бакер Галибаф после того, как инциденты последних лет выявили серьезные пробелы в аппарате безопасности и разведки Тегерана.",
+   "r": "Ближний Восток",
+   "c": "Конфликты",
+   "imp": 68,
+   "ten": 55,
+   "ago": 253,
+   "s": [
+    "Dawn",
+    "Times of India",
+    "The Hindu",
+    "Reuters"
+   ],
+   "u": "https://www.dawn.com/news/2047908/irans-supreme-leader-orders-intelligence-ministry-overhaul",
+   "img": "https://i.dawn.com/large/2026/11/291859045168586.webp",
+   "img_src": "Dawn",
+   "fresh": false,
+   "n": 4,
+   "lat": 32.8,
+   "lon": 54.53,
+   "place": "Иран",
+   "place_en": "Iran",
+   "id": 12,
+   "t_en": "Iran's supreme leader orders intelligence ministry overhaul",
+   "x_en": "Iran’s Supreme Leader Ayatollah Mojtaba Khamenei has ordered a shake-up of the country’s intelligence system, said parliamentary speaker Mohammad Baqer Ghalibaf, after incidents in recent years exposed major gaps in Tehran’s security and intelligence apparatus"
+  },
+  {
+   "t": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+   "x": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.",
+   "r": "Ближний Восток",
+   "c": "Конфликты",
+   "imp": 66,
+   "ten": 48,
+   "ago": 22,
+   "s": [
+    "Al Jazeera",
+    "Middle East Eye"
+   ],
+   "u": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0ce611ecb4-1796007441.jpg?resize=1920%2C1440",
+   "img_src": "Al Jazeera (og)",
+   "fresh": true,
+   "n": 2,
+   "lat": 26.59,
+   "lon": 56.62,
+   "place": "Ормузский пролив",
+   "place_en": "Strait of Hormuz",
+   "id": 13,
+   "t_en": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+   "x_en": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US."
+  },
+  {
+   "t": "Айзенкот преуменьшает перспективу формирования правительства единства с Нетаньяху",
+   "x": "Двое проводят «деловую» встречу после того, как Нетаньяху предложил временно отказаться от власти в едином израильском правительстве.",
+   "r": "Ближний Восток",
+   "c": "Политика",
+   "imp": 66,
+   "ten": 29,
+   "ago": 221,
+   "s": [
+    "Al Jazeera",
+    "France 24",
+    "NPR",
+    "CNBC",
+    "Euronews",
+    "NYT",
+    "ABC News",
+    "Middle East Eye",
+    "Dawn",
+    "Times of India",
+    "The Hindu",
+    "Japan Times",
+    "AP"
+   ],
+   "u": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+   "img": "https://s.france24.com/media/display/e7feee2e-ec1c-11f1-8bf0-81bc2b1dcd65/w:1024/p:16x9/capture-462fc3ca.jpg",
+   "img_src": "France 24",
+   "fresh": false,
+   "n": 13,
+   "lat": 31.57,
+   "lon": 35.45,
+   "place": "Израиль",
+   "place_en": "Israel",
+   "id": 14,
+   "t_en": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+   "x_en": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government."
   },
   {
    "t": "Десятки человек погибли в результате ударов военных по месту проведения свадьбы и школе в Мьянме",
    "x": "За последние дни в результате воздушных ударов военного правительства Мьянмы погибли десятки мирных жителей по всей стране Юго-Восточной Азии.",
    "r": "Азия",
    "c": "Конфликты",
-   "imp": 76,
+   "imp": 64,
    "ten": 94,
-   "ago": 231,
+   "ago": 530,
    "s": [
     "BBC",
     "The Guardian",
@@ -303,52 +564,76 @@
    "lon": 95.44,
    "place": "Мьянма",
    "place_en": "Myanmar",
-   "id": 6,
+   "id": 15,
    "t_en": "Dozens killed in Myanmar military strikes on wedding venue and school",
    "x_en": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
   },
   {
-   "t": "На выборах в Испании доминируют жилищные вопросы и потенциальные победы крайне правых",
-   "x": "Нашим гостем является Хавьер Мартинес Канто, политолог, занимающийся сравнительными политическими институтами в Институте общественных благ и политики в Мадриде.",
+   "t": "Spain’s conservative People’s Party celebrates election victory",
+   "x": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.",
    "r": "Европа",
    "c": "Политика",
-   "imp": 75,
-   "ten": 40,
-   "ago": 128,
+   "imp": 62,
+   "ten": 32,
+   "ago": 35,
    "s": [
-    "France 24",
-    "NPR",
-    "The Hindu",
-    "AP"
+    "Al Jazeera",
+    "The Hindu"
    ],
-   "u": "https://www.france24.com/en/spanish-election-dominated-by-housing-issues-and-potential-far-right-gains",
-   "img": "https://s.france24.com/media/display/03855906-ebf7-11f1-be06-81bc2b1dcd65/w:1024/p:16x9/EN-20261129-130522-131450-CS.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 4,
-   "lat": 40.12,
-   "lon": -3.11,
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+   "img": "https://th-i.thgim.com/public/incoming/7x53jo/article71759663.ece/alternates/LANDSCAPE_1200/2026-11-29T233808Z_532794581_RC2YXOAEKOOT_RTRMADP_3_SPAIN-ELECTION.JPG",
+   "img_src": "The Hindu",
+   "fresh": true,
+   "n": 2,
+   "lat": 40.21,
+   "lon": -2.97,
    "place": "Испания",
    "place_en": "Spain",
-   "id": 7,
-   "t_en": "Spanish election dominated by housing issues and potential far-right gains",
-   "x_en": "Javier Martínez Cantó, political scientist working on comparative political institutions at the Institute of Public Goods and Policies in Madrid, is our guest."
+   "id": 16,
+   "t_en": "Spain’s conservative People’s Party celebrates election victory",
+   "x_en": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory."
+  },
+  {
+   "t": "Израиль санкционирует пилотное развертывание сил стабилизации в Газе для «разоружения ХАМАСа»",
+   "x": "Временное правительство Израиля в воскресенье объявило, что дало добро на пилотное развертывание Международных сил стабилизации (ISF) в секторе Газа. Многонациональные силы были частью соглашения о прекращении огня, заключенного в 2025 году при посредничестве США.",
+   "r": "Ближний Восток",
+   "c": "Политика",
+   "imp": 62,
+   "ten": 26,
+   "ago": 133,
+   "s": [
+    "France 24",
+    "Fox News",
+    "The Hindu"
+   ],
+   "u": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+   "img": "https://s.france24.com/media/display/10afd498-ec39-11f1-8f27-77d069279b82/w:1024/p:16x9/AP26312588697056.jpg",
+   "img_src": "France 24",
+   "fresh": false,
+   "n": 3,
+   "lat": 31.71,
+   "lon": 34.48,
+   "place": "Газа",
+   "place_en": "Gaza",
+   "id": 17,
+   "t_en": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+   "x_en": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinational force was part of the 2025 ceasefire deal the United States brokered to end th"
   },
   {
    "t": "Пакистан отправит войска в Саудовскую Аравию для укрепления обороны",
    "x": "Пакистанские военные объявили в воскресенье, что отправят войска, чтобы помочь укрепить оборону Саудовской Аравии против беспощадных атак йеменских повстанцев-хуситов, поддерживаемых Ираном.",
    "r": "Ближний Восток",
    "c": "Конфликты",
-   "imp": 73,
-   "ten": 81,
-   "ago": 239,
+   "imp": 62,
+   "ten": 82,
+   "ago": 538,
    "s": [
     "France 24",
     "NPR",
     "Euronews",
     "ABC News",
+    "Middle East Eye",
     "Dawn",
-    "Times of India",
     "The Hindu",
     "AP"
    ],
@@ -356,360 +641,67 @@
    "img": "https://s.france24.com/media/display/85e46f50-ec19-11f1-ad48-f9cf020caef6/w:1024/p:16x9/EN-20261129-170914-171056-CS.jpg",
    "img_src": "France 24",
    "fresh": false,
-   "n": 8,
+   "n": 9,
    "lat": 30.56,
    "lon": 69.92,
    "place": "Пакистан",
    "place_en": "Pakistan",
-   "id": 8,
+   "id": 18,
    "t_en": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
    "x_en": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia’s defenses against relentless attacks by Yemen’s Iran-backed Houthi rebels."
-  },
-  {
-   "t": "Верховный лидер Ирана приказал провести реформу министерства разведки",
-   "x": "Верховный лидер Ирана аятолла Моджтаба Хаменеи приказал провести встряску в разведывательной системе страны, заявил спикер парламента Мохаммад Бакер Галибаф после того, как инциденты последних лет выявили серьезные пробелы в аппарате безопасности и разведки Тегерана.",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 71,
-   "ten": 54,
-   "ago": 85,
-   "s": [
-    "Dawn",
-    "The Hindu",
-    "Reuters"
-   ],
-   "u": "https://www.dawn.com/news/2047908/irans-supreme-leader-orders-intelligence-ministry-overhaul",
-   "img": "https://i.dawn.com/large/2026/11/291859045168586.webp",
-   "img_src": "Dawn",
-   "fresh": false,
-   "n": 3,
-   "lat": 32.8,
-   "lon": 54.53,
-   "place": "Иран",
-   "place_en": "Iran",
-   "id": 9,
-   "t_en": "Iran's supreme leader orders intelligence ministry overhaul",
-   "x_en": "Iran’s Supreme Leader Ayatollah Mojtaba Khamenei has ordered a shake-up of the country’s intelligence system, said parliamentary speaker Mohammad Baqer Ghalibaf, after incidents in recent years exposed major gaps in Tehran’s security and intelligence apparatus"
-  },
-  {
-   "t": "Албания: столкновения вспыхивают второй день, поскольку протестующие требуют отставки премьер-министра",
-   "x": "Столкновения между полицией и антиправительственными протестующими в столице Албании вспыхнули второй день подряд, в воскресенье, 29 ноября 2026 года. Демонстранты требуют отставки премьер-министра Эди Рамы.",
-   "r": "Мир",
-   "c": "Политика",
-   "imp": 71,
-   "ten": 77,
-   "ago": 116,
-   "s": [
-    "Euronews",
-    "Africanews",
-    "Reuters"
-   ],
-   "u": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
-   "img": "https://images.euronews.com/articles/stories/10/01/32/62/696x392_cmsv2_0b4f5986-1ce3-5285-87e2-ddaf87894533-10013262.jpg",
-   "img_src": "Euronews",
-   "fresh": false,
-   "n": 3,
-   "lat": 41.54,
-   "lon": 20.1,
-   "place": "Албания",
-   "place_en": "Albania",
-   "id": 10,
-   "t_en": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
-   "x_en": "Clashes erupted between police and anti-government protesters in Albania's capital for a second consecutive day, on Sunday 29 November 2026. Demonstrators are demanding the resignation of Prime Minister Edi Rama."
-  },
-  {
-   "t": "Айзенкот преуменьшает перспективу формирования правительства единства с Нетаньяху",
-   "x": "Двое проводят «деловую» встречу после того, как Нетаньяху предложил временно отказаться от власти в едином израильском правительстве.",
-   "r": "Ближний Восток",
-   "c": "Политика",
-   "imp": 69,
-   "ten": 29,
-   "ago": 185,
-   "s": [
-    "Al Jazeera",
-    "France 24",
-    "CNBC",
-    "Euronews",
-    "NYT",
-    "ABC News",
-    "Dawn",
-    "Times of India",
-    "The Hindu",
-    "Reuters"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
-   "img": "https://s.france24.com/media/display/e7feee2e-ec1c-11f1-8bf0-81bc2b1dcd65/w:1024/p:16x9/capture-462fc3ca.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 10,
-   "lat": 31.57,
-   "lon": 35.45,
-   "place": "Израиль",
-   "place_en": "Israel",
-   "id": 11,
-   "t_en": "Eisenkot plays down prospect of forming unity government with Netanyahu",
-   "x_en": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government."
-  },
-  {
-   "t": "Соучредитель The Beach Boys Майк Лав умер в возрасте 85 лет",
-   "x": "Он был известен такими хитами американской группы, как California Girls, Good Vibrations и I Getaround.",
-   "r": "Америка",
-   "c": "Общее",
-   "imp": 69,
-   "ten": 44,
-   "ago": 212,
-   "s": [
-    "BBC",
-    "France 24",
-    "Euronews",
-    "AP"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/713f/live/1ffb15b0-ebdb-11f1-99a1-253766e7ad8b.jpg",
-   "img_src": "BBC",
-   "fresh": false,
-   "n": 4,
-   "lat": 34.17,
-   "lon": -118.51,
-   "place": "Лос-Анджелес",
-   "place_en": "Los Angeles",
-   "id": 12,
-   "t_en": "The Beach Boys co-founder Mike Love dies aged 85",
-   "x_en": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around."
   },
   {
    "t": "По меньшей мере 10 убитых по всей Украине; Россия за ночь сбила более 1200 дронов",
    "x": "Россия заявила, что за ночь сбила 1246 украинских беспилотников — это один из самых высоких показателей с начала войны.",
    "r": "Европа",
    "c": "Конфликты",
-   "imp": 68,
+   "imp": 62,
    "ten": 95,
-   "ago": 383,
+   "ago": 682,
    "s": [
     "CBS News",
     "ABC News",
     "Kyiv Independent",
-    "The Hindu",
-    "AP"
+    "The Hindu"
    ],
    "u": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/",
    "img": "https://s.abcnews.com/images/International/wirestory_7402f1781700ef73454a2042c18c89ea_16x9_1600.jpg",
    "img_src": "ABC News",
    "fresh": false,
-   "n": 7,
+   "n": 4,
    "lat": 48.44,
    "lon": 30.85,
    "place": "Украина",
    "place_en": "Ukraine",
-   "id": 13,
+   "id": 19,
    "t_en": "At least 10 killed across Ukraine; Russia downs over 1,200 drones overnight",
    "x_en": "Russia said it shot down 1,246 Ukrainian drones overnight — one of the highest numbers reported since the start of the war."
   },
   {
-   "t": "«Арсенал» пережил разногласия с VAR и спас от бурной ничьей 2:2 с «Манчестер Сити»",
-   "x": "Тимбер выравнивается за семь минут до конца: ворота защитника «Арсенала» выдержали проверку VAR на наличие игры рукой и возможного нарушения правил.",
-   "r": "Мир",
-   "c": "Общее",
-   "imp": 67,
-   "ten": 37,
-   "ago": 6,
-   "s": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "u": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0c6cfbd4ba-1795976443_c4b640-1795978608.jpg?resize=1200%2C630&quality=80",
-   "img_src": "Al Jazeera (og)",
-   "fresh": true,
-   "n": 3,
-   "lat": null,
-   "lon": null,
-   "place": "",
-   "place_en": "",
-   "id": 14,
-   "t_en": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City",
-   "x_en": "Timber levels with just seven minutes left as Arsenal defender's goal survives VAR check for handball and possible foul."
-  },
-  {
-   "t": "Педро Санчес, левый противник Трампа в Испании, отстранен от власти на национальных выборах",
-   "x": "Консервативная Народная партия объявила о победе и возглавит следующее правительство, но большинство завоевала волна поддержки крайне правой партии Vox.",
+   "t": "Spaniards vote in contentious election that could see far-right gains",
+   "x": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
    "r": "Европа",
    "c": "Политика",
-   "imp": 66,
+   "imp": 61,
    "ten": 40,
-   "ago": 20,
+   "ago": 163,
    "s": [
-    "Washington Post",
+    "NPR",
+    "Kyiv Independent",
     "The Hindu"
    ],
-   "u": "https://www.washingtonpost.com/world/2026/11/29/pedro-snchez-spains-left-wing-anti-trump-faces-test-national-election/",
-   "img": "https://th-i.thgim.com/public/incoming/irhqdg/article71758891.ece/alternates/LANDSCAPE_1200/2026-11-29T222935Z_812720146_RC2YXOA8J3P8_RTRMADP_3_SPAIN-ELECTION.JPG",
-   "img_src": "The Hindu",
-   "fresh": true,
-   "n": 2,
-   "lat": 39.04,
-   "lon": -4.13,
+   "u": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4756x3171+0+0/resize/4756x3171!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F52%2Fe5%2Fea5e4cc141889c2aa69e0a55f084%2Fap26333312366438.jpg",
+   "img_src": "NPR",
+   "fresh": false,
+   "n": 3,
+   "lat": 39.55,
+   "lon": -3.61,
    "place": "Испания",
    "place_en": "Spain",
-   "id": 15,
-   "t_en": "Pedro Sánchez, Spain’s left-wing anti-Trump, is ousted in national election",
-   "x_en": "The conservative People's Party declared victory and will lead the next government, but it was a surge in support for the far-right Vox party that clinched the majority."
-  },
-  {
-   "t": "На юго-западе Пакистана боевики убили 11 шахтеров",
-   "x": "Убийства в провинции Белуджистан происходят на фоне волны насилия против рабочих в этом богатом ресурсами регионе.",
-   "r": "Азия",
-   "c": "Конфликты",
-   "imp": 66,
-   "ten": 86,
-   "ago": 183,
-   "s": [
-    "Al Jazeera",
-    "The Hindu",
-    "Reuters"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/09/14164043-1788908160.jpg?resize=1920%2C1440",
-   "img_src": "Al Jazeera (og)",
-   "fresh": false,
-   "n": 3,
-   "lat": 30.2,
-   "lon": 70.49,
-   "place": "Пакистан",
-   "place_en": "Pakistan",
-   "id": 16,
-   "t_en": "Gunmen kill 11 coal miners in southwestern Pakistan",
-   "x_en": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region."
-  },
-  {
-   "t": "Дутерте о суде МУС по делу об убийствах в войне с наркотиками на Филиппинах",
-   "x": "Родриго Дутерте предстанет перед судом в Международном уголовном суде в понедельник по обвинению в надзоре за кампанией внесудебных казней в ходе борьбы с наркотиками, что, по мнению прокуроров, приравнивается к преступлениям против человечности.",
-   "r": "Азия",
-   "c": "Конфликты",
-   "imp": 62,
-   "ten": 77,
-   "ago": 221,
-   "s": [
-    "Euronews",
-    "ABC News",
-    "CNA"
-   ],
-   "u": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
-   "img": "https://images.euronews.com/articles/stories/10/01/29/24/696x392_cmsv2_3301bdfc-cd50-5b2d-8202-a9efde04b370-10012924.jpg",
-   "img_src": "Euronews",
-   "fresh": false,
-   "n": 3,
-   "lat": 52.24,
-   "lon": 4.32,
-   "place": "Гаага",
-   "place_en": "The Hague",
-   "id": 17,
-   "t_en": "Duterte on ICC trial over Philippines drug war killings",
-   "x_en": "Rodrigo Duterte goes on trial at the International Criminal Court on Monday, accused of overseeing a campaign of extrajudicial executions in his anti-drug crackdown, which prosecutors say amount to crimes against humanity."
-  },
-  {
-   "t": "Один человек погиб в столкновениях в Бангладеш накануне публичного возвращения экс-премьер-министра Хасины",
-   "x": "Мужчина, предположительно активист Лиги Авами, был убит в ходе столкновений, поскольку в Бангладеш грозят беспорядки перед декабрьским возвращением Шейх Хасины.",
-   "r": "Азия",
-   "c": "Конфликты",
-   "imp": 62,
-   "ten": 95,
-   "ago": 282,
-   "s": [
-    "CNA",
-    "Dawn",
-    "Japan Times"
-   ],
-   "u": "https://www.channelnewsasia.com/asia/one-killed-in-bangladesh-clashes-ahead-ex-pm-hasinas-avowed-return-6590541",
-   "img": "https://dam.mediacorp.sg/image/upload/s--IuYp1ogj--/c_crop,h_449,w_799,x_1,y_30/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-24T094914Z_1_LYNXNPEMAN0QB_RTROPTP_3_BANGLADESH-POLITICS.JPG?itok=aeR6pnxO",
-   "img_src": "CNA",
-   "fresh": false,
-   "n": 3,
-   "lat": 23.27,
-   "lon": 89.26,
-   "place": "Бангладеш",
-   "place_en": "Bangladesh",
-   "id": 18,
-   "t_en": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
-   "x_en": "A man believed to be an Awami League activist was killed in clashes, as Bangladesh faces unrest before Sheikh Hasina’s December return."
-  },
-  {
-   "t": "Два сотрудника организации \"Врачи без границ\" убиты в результате удара Израиля в секторе Газа, сообщает благотворительная организация",
-   "x": "MSF и глава ВОЗ осуждают нападение на клинику в городе Газа, поскольку Израиль утверждает, что охранники были членами ХАМАС. Израильские силы взорвали клинику организации \"Врачи без границ\" в городе Газа, в результате чего погибли два ее сотрудника, сообщила организация. MSF са",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 62,
-   "ten": 95,
-   "ago": 681,
-   "s": [
-    "The Guardian",
-    "UN News",
-    "NYT",
-    "Washington Post"
-   ],
-   "u": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
-   "img": "https://i.guim.co.uk/img/media/2b407f70dc48284cb361ed01b3cabb77ccda0da2/516_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=6fdc5ccc3745acb97f81a0a79f31fb74",
-   "img_src": "The Guardian",
-   "fresh": false,
-   "n": 4,
-   "lat": 31.62,
-   "lon": 34.36,
-   "place": "Газа",
-   "place_en": "Gaza",
-   "id": 19,
-   "t_en": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-   "x_en": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two of its staff members, the organisation has said. MSF sa"
-  },
-  {
-   "t": "(LEAD) Промышленное производство, розничные продажи и инвестиции в объекты упали в октябре, тройной удар",
-   "x": "СЕУЛ, 30 ноября (Рёнхап) -- Промышленное производство, розничные продажи и...",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 61,
-   "ten": 40,
-   "ago": 5,
-   "s": [
-    "Yonhap"
-   ],
-   "u": "https://en.yna.co.kr/view/AEN20261130001651320",
-   "img": "https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112617140005100_P2.jpg",
-   "img_src": "Yonhap",
-   "fresh": true,
-   "n": 3,
-   "lat": 37.49,
-   "lon": 127.09,
-   "place": "Сеул",
-   "place_en": "Seoul",
    "id": 20,
-   "t_en": "(LEAD) Industrial output, retail sales, facility investment fall in October triple whammy",
-   "x_en": "SEOUL, Nov. 30 (Yonhap) -- South Korea's industrial output, retail sales and fac..."
-  },
-  {
-   "t": "Айзенкот, похоже, отвергает предложение Нетаньяху о заключении соглашения о единстве правительства",
-   "x": "Лидер «Ликуда» Нетаньяху, который борется за политическое выживание, предложил поменять высший пост главному сопернику Гади Айзенкоту, бывшему генералу, который надеется стать следующим премьер-министром Израиля, похоже, дистанцировался от формирования правительства единства.",
-   "r": "Ближний Восток",
-   "c": "Политика",
-   "imp": 61,
-   "ten": 42,
-   "ago": 359,
-   "s": [
-    "The Guardian",
-    "NPR",
-    "CBS News",
-    "Fox News"
-   ],
-   "u": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-   "img": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=10025aad7fe35a320ca8d1fef47d3dc0",
-   "img_src": "The Guardian",
-   "fresh": false,
-   "n": 4,
-   "lat": 31.41,
-   "lon": 34.06,
-   "place": "Израиль",
-   "place_en": "Israel",
-   "id": 21,
-   "t_en": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-   "x_en": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government "
+   "t_en": "Spaniards vote in contentious election that could see far-right gains",
+   "x_en": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival."
   },
   {
    "t": "«Двойной Киссинджер» Трампа может снизить глобальные ядерные риски",
@@ -731,186 +723,130 @@
    "lon": -98.41,
    "place": "США",
    "place_en": "United States",
-   "id": 22,
+   "id": 21,
    "t_en": "Trump's 'double Kissinger' can reduce global nuclear risks",
    "x_en": ""
   },
   {
-   "t": "Премьер-министр Испании Педро Санчес призывает к увеличению числа избирателей, поскольку сила правого глаза",
-   "x": "У Сары Моррис, нашего корреспондента в Мадриде, есть еще кое-что.",
+   "t": "'I screamed, everyone screamed' — Kyiv Oblast town still in shock a week after devastating Russian drone strike",
+   "x": "DYMER, Kyiv Oblast — Nataliia Lavreniuk burst into tears when she stopped by her apartment building in the town of Dymer, which had been hit by a Russian drone a week earlier. \"We shared bread with (neighbors) during occupation, and now they are gone. It's ver",
    "r": "Европа",
-   "c": "Политика",
-   "imp": 60,
-   "ten": 40,
-   "ago": 179,
-   "s": [
-    "France 24",
-    "Fox News",
-    "Politico EU"
-   ],
-   "u": "https://www.france24.com/en/spain-s-sanchez-urges-voter-surge-as-right-eyes-power",
-   "img": "https://s.france24.com/media/display/6f2a1084-ebf7-11f1-8408-174dac1c1bf0/w:1024/p:16x9/EN-20261129-140045-140504-CS.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 3,
-   "lat": 40.82,
-   "lon": -4.25,
-   "place": "Испания",
-   "place_en": "Spain",
-   "id": 23,
-   "t_en": "Spain's PM Pedro Sanchez urges voter surge as right eyes power",
-   "x_en": "Sarah Morris, our correspondent in Madrid, has more."
-  },
-  {
-   "t": "Крайне правый министр Израиля приветствует «историческую» первую смертную казнь, вынесенную палестинцу",
-   "x": "Крайне правый временный министр национальной безопасности Израиля Бен Гвир в воскресенье назвал «историческим» решение прокурора добиться первой смертной казни для палестинца, убившего израильского солдата. В мае вступил в силу новый закон, вводящий смертную казнь.",
-   "r": "Ближний Восток",
    "c": "Конфликты",
-   "imp": 58,
-   "ten": 82,
-   "ago": 309,
+   "imp": 59,
+   "ten": 91,
+   "ago": 41,
    "s": [
-    "France 24",
-    "Dawn",
-    "Reuters"
+    "Kyiv Independent"
    ],
-   "u": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
-   "img": "https://s.france24.com/media/display/ee8249f4-ec11-11f1-af10-1991d4929b54/w:1024/p:16x9/AP26089724791501-1.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 3,
-   "lat": 32.06,
-   "lon": 35.14,
-   "place": "Западный берег",
-   "place_en": "West Bank",
-   "id": 24,
-   "t_en": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
-   "x_en": "Israel’s far-right caretaker National Security Minister Ben Gvir on Sunday called a prosecutor’s decision to seek the first death penalty for a Palestinian who killed an Israeli soldier as “historic”. In May, a new law went into force making the death penalty "
+   "u": "https://kyivindependent.com/i-screamed-everyone-screamed-kyiv-oblast-town-still-in-shock-a-week-after-devastating-russian-drone-strike/",
+   "img": "https://assets.kyivindependent.com/content/images/2026/11/925453618_1714436623377767_6887728145115219233_n_20261130-033543.jpg",
+   "img_src": "Kyiv Independent",
+   "fresh": true,
+   "n": 2,
+   "lat": 50.41,
+   "lon": 31.12,
+   "place": "Киев",
+   "place_en": "Kyiv",
+   "id": 22,
+   "t_en": "'I screamed, everyone screamed' — Kyiv Oblast town still in shock a week after devastating Russian drone strike",
+   "x_en": "DYMER, Kyiv Oblast — Nataliia Lavreniuk burst into tears when she stopped by her apartment building in the town of Dymer, which had been hit by a Russian drone a week earlier. \"We shared bread with (neighbors) during occupation, and now they are gone. It's ver"
   },
   {
-   "t": "В результате взрыва в Афганистане погибли 10 студентов и более 100 получили ранения, сообщил чиновник",
-   "x": "Представитель министерства внутренних дел Афганистана заявил, что взрыв произошел из-за неосторожности на расположенном неподалеку складе взрывчатых веществ.",
+   "t": "Indonesians demand justice after teen dies in alleged bullying attack",
+   "x": "Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls.",
    "r": "Азия",
    "c": "Конфликты",
    "imp": 58,
-   "ten": 86,
-   "ago": 1307,
+   "ten": 66,
+   "ago": 23,
    "s": [
-    "BBC",
-    "The Guardian",
-    "NPR",
-    "ABC News",
-    "Fox News",
-    "The Hindu"
+    "Al Jazeera"
    ],
-   "u": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
-   "img_src": "BBC",
-   "fresh": false,
-   "n": 7,
-   "lat": 33.77,
-   "lon": 66.26,
-   "place": "Афганистан",
-   "place_en": "Afghanistan",
-   "id": 25,
-   "t_en": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "x_en": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
-  },
-  {
-   "t": "Саммиты Трампа и Си вряд ли решат лабиринт лицензирования редкоземельных металлов в Китае",
-   "x": "",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/opinion/trump-xi-summits-unlikely-to-solve-china-s-rare-earth-licensing-maze",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F2%2F9%2F3%2F13483928-2-eng-GB%2Fe489758214cd-2024-01-29T100022Z_1545009418_RC2LR5A539AV_RTRMADP_3_USA-MINING-PENTAGON-1-.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-03.48.03-1796010908.png?resize=1200%2C675",
+   "img_src": "Al Jazeera (og)",
    "fresh": true,
    "n": 1,
-   "lat": 40.02,
-   "lon": -99.05,
-   "place": "США",
-   "place_en": "United States",
-   "id": 26,
-   "t_en": "Trump-Xi summits unlikely to solve China's rare-earth licensing maze",
-   "x_en": ""
-  },
-  {
-   "t": "Индонезия платит высокую цену за сохранение дешевого топлива в рамках общей субсидии Прабово",
-   "x": "",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/spotlight/policy-asia/indonesia-pays-high-price-to-keep-fuel-cheap-under-prabowo-s-blanket-subsidy",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F7%2F0%2F6%2F13486077-4-eng-GB%2F0ef80581e618-a.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": -2.33,
-   "lon": 118.79,
+   "lat": -2.27,
+   "lon": 118.94,
    "place": "Индонезия",
    "place_en": "Indonesia",
-   "id": 27,
-   "t_en": "Indonesia pays high price to keep fuel cheap under Prabowo's blanket subsidy",
-   "x_en": ""
+   "id": 23,
+   "t_en": "Indonesians demand justice after teen dies in alleged bullying attack",
+   "x_en": "Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls."
   },
   {
-   "t": "Японская компания JERA стремится построить центры обработки данных для Anthropic и других игроков в области искусственного интеллекта рядом с электростанциями.",
-   "x": "",
-   "r": "Азия",
-   "c": "Наука",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
+   "t": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
+   "x": "Ebola has killed 6,025 people in the Democratic Republic of Congo since its worst outbreak began just over six months ago, according to official figures reviewed by AFP on Sunday. Authorities recorded 12,254 cases. Health and humanitarian sources said the toll",
+   "r": "Африка",
+   "c": "Конфликты",
+   "imp": 58,
+   "ten": 74,
+   "ago": 28,
    "s": [
-    "Nikkei Asia"
+    "France 24"
    ],
-   "u": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-jera-aims-to-build-data-centers-for-anthropic-other-ai-players-near-power-plants",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F8%2F8%2F5%2F13495882-2-eng-GB%2Fb555baf15017-photo_SXM2026112600006038.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
+   "u": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
+   "img": "https://s.france24.com/media/display/99084ab2-ec4a-11f1-bc2c-81bc2b1dcd65/w:1024/p:16x9/2026-11-25T155306Z-406201475-RC28UOAQ45NY-RTRMADP-3-HEALTH-EBOLA-CONGO-MORGUE.jpg",
+   "img_src": "France 24",
    "fresh": true,
    "n": 1,
-   "lat": 35.79,
-   "lon": 137.33,
-   "place": "Япония",
-   "place_en": "Japan",
-   "id": 28,
-   "t_en": "Japan's JERA aims to build data centers for Anthropic, other AI players near power plants",
-   "x_en": ""
+   "lat": -3.08,
+   "lon": 23.95,
+   "place": "ДР Конго",
+   "place_en": "DR Congo",
+   "id": 24,
+   "t_en": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
+   "x_en": "Ebola has killed 6,025 people in the Democratic Republic of Congo since its worst outbreak began just over six months ago, according to official figures reviewed by AFP on Sunday. Authorities recorded 12,254 cases. Health and humanitarian sources said the toll"
   },
   {
-   "t": "Cathay укрепляет позиции в борьбе за азиатские хабы, поскольку материнская компания Swire получает прибыль",
-   "x": "",
-   "r": "Мир",
+   "t": "Toronto police make arrests, shut down conference allegedly organized by designated terrorist group",
+   "x": "Toronto police arrested attendees at a downtown conference allegedly organized by Masar Badil, a group designated as a terrorist alias in Canada just days beforehand.",
+   "r": "Америка",
    "c": "Общее",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
+   "imp": 58,
+   "ten": 95,
+   "ago": 51,
    "s": [
-    "Nikkei Asia"
+    "Fox News"
    ],
-   "u": "https://asia.nikkei.com/business/transportation/cathay-reinforces-position-in-asian-hub-fight-as-parent-swire-cashes-in",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F3%2F4%2F5%2F13485439-1-eng-GB%2F3ffc0f2ef3db-photo_SXM2026112000005172.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
+   "u": "https://www.foxnews.com/world/toronto-police-make-arrests-shut-down-conference-allegedly-organized-designated-terrorist-group",
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/palestinian-flag-downtown-toronto-file.jpg?ve=1&tl=1",
+   "img_src": "Fox News",
    "fresh": true,
    "n": 1,
-   "lat": null,
-   "lon": null,
-   "place": "",
-   "place_en": "",
-   "id": 29,
-   "t_en": "Cathay reinforces position in Asian hub fight as parent Swire cashes in",
-   "x_en": ""
+   "lat": 56.8,
+   "lon": -95.37,
+   "place": "Канада",
+   "place_en": "Canada",
+   "id": 25,
+   "t_en": "Toronto police make arrests, shut down conference allegedly organized by designated terrorist group",
+   "x_en": "Toronto police arrested attendees at a downtown conference allegedly organized by Masar Badil, a group designated as a terrorist alias in Canada just days beforehand."
+  },
+  {
+   "t": "White House downplays security risk of Jensen Huang's affair as Nvidia CEO heads to Capitol Hill",
+   "x": "Nvidia's board fired and then later reinstated Jensen Huang after an unusual intervention by Mr. Trump, whose economic policy is staked on growth in the artificial intelligence sector",
+   "r": "Америка",
+   "c": "Общее",
+   "imp": 58,
+   "ten": 36,
+   "ago": 70,
+   "s": [
+    "The Hindu",
+    "AP"
+   ],
+   "u": "https://www.thehindu.com/news/international/white-house-downplays-security-risk-of-jensen-huangs-affair-as-nvidia-ceo-heads-to-capitol-hill/article71759597.ece",
+   "img": "https://th-i.thgim.com/public/incoming/o0d9p4/article71759608.ece/alternates/LANDSCAPE_1200/2026-11-06T144434Z_896185526_RC2EIOAE0KFY_RTRMADP_3_USA-TRUMP.JPG",
+   "img_src": "The Hindu",
+   "fresh": false,
+   "n": 2,
+   "lat": 39.07,
+   "lon": -77.34,
+   "place": "Вашингтон",
+   "place_en": "Washington",
+   "id": 26,
+   "t_en": "White House downplays security risk of Jensen Huang's affair as Nvidia CEO heads to Capitol Hill",
+   "x_en": "Nvidia's board fired and then later reinstated Jensen Huang after an unusual intervention by Mr. Trump, whose economic policy is staked on growth in the artificial intelligence sector"
   },
   {
    "t": "Гуманоиды, будьте осторожны! Япония предпочитает более умные заводские машины",
@@ -932,7 +868,7 @@
    "lon": 138.94,
    "place": "Япония",
    "place_en": "Japan",
-   "id": 30,
+   "id": 27,
    "t_en": "Humanoids beware! Japan prefers smarter factory machines",
    "x_en": ""
   },
@@ -956,7 +892,7 @@
    "lon": 80.44,
    "place": "Индия",
    "place_en": "India",
-   "id": 31,
+   "id": 28,
    "t_en": "Bosch rises in India as tough regulations require more complex auto parts",
    "x_en": ""
   },
@@ -980,7 +916,7 @@
    "lon": null,
    "place": "",
    "place_en": "",
-   "id": 32,
+   "id": 29,
    "t_en": "In Focus: Hokkaido's Hakodate attracts tourists as local population shrinks",
    "x_en": ""
   },
@@ -1004,7 +940,7 @@
    "lon": 118.33,
    "place": "Индонезия",
    "place_en": "Indonesia",
-   "id": 33,
+   "id": 30,
    "t_en": "Indonesia fund Danantara's debut report spurs doubts over sweeping mandate",
    "x_en": ""
   },
@@ -1028,7 +964,7 @@
    "lon": 173.51,
    "place": "Новая Зеландия",
    "place_en": "New Zealand",
-   "id": 34,
+   "id": 31,
    "t_en": "New Zealand ruling coalition misses majority as election results announced",
    "x_en": ""
   },
@@ -1052,7 +988,7 @@
    "lon": 133.51,
    "place": "Австралия",
    "place_en": "Australia",
-   "id": 35,
+   "id": 32,
    "t_en": "Australian LNG exporters must reserve some supply to lower domestic prices",
    "x_en": ""
   },
@@ -1076,7 +1012,7 @@
    "lon": null,
    "place": "",
    "place_en": "",
-   "id": 36,
+   "id": 33,
    "t_en": "Editor's Choice: How will the global chip game unfold in 2027?",
    "x_en": ""
   },
@@ -1092,15 +1028,15 @@
     "Nikkei Asia"
    ],
    "u": "https://asia.nikkei.com/business/technology/china-s-sany-pushes-ai-into-heavy-machinery-as-overseas-sales-grow",
-   "img": "",
-   "img_src": "",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F5%2F4%2F6%2F13496458-1-eng-GB%2Fc4fcaada14a3-IMG_1166.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
    "fresh": true,
    "n": 1,
    "lat": 34.76,
    "lon": 103.45,
    "place": "Китай",
    "place_en": "China",
-   "id": 37,
+   "id": 34,
    "t_en": "China's Sany pushes AI into heavy machinery as overseas sales grow",
    "x_en": ""
   },
@@ -1116,15 +1052,15 @@
     "Nikkei Asia"
    ],
    "u": "https://asia.nikkei.com/economy/india-s-resilient-gdp-growth-story-rubs-up-against-sticky-inflation",
-   "img": "",
-   "img_src": "",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F0%2F3%2F6%2F6%2F13496630-1-eng-GB%2Fbcfba426fbe7-shoppers.png?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
    "fresh": true,
    "n": 1,
    "lat": 22.48,
    "lon": 78.42,
    "place": "Индия",
    "place_en": "India",
-   "id": 38,
+   "id": 35,
    "t_en": "India's resilient GDP growth story rubs up against sticky inflation",
    "x_en": ""
   },
@@ -1140,15 +1076,15 @@
     "Nikkei Asia"
    ],
    "u": "https://asia.nikkei.com/editor-s-picks/interview/renewables-key-for-economic-national-security-maldives-climate-chief",
-   "img": "",
-   "img_src": "",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F9%2F2%2F2%2F13502296-1-eng-GB%2Fcbada4e388d3-AP26218538059513.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
    "fresh": true,
    "n": 1,
    "lat": null,
    "lon": null,
    "place": "",
    "place_en": "",
-   "id": 39,
+   "id": 36,
    "t_en": "Renewables key for 'economic, national security': Maldives climate chief",
    "x_en": ""
   },
@@ -1164,24 +1100,92 @@
     "Nikkei Asia"
    ],
    "u": "https://asia.nikkei.com/politics/taiwan-elections-5-things-to-know-about-city-races-eyed-by-china-and-us",
-   "img": "",
-   "img_src": "",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F0%2F3%2F3%2F1%2F13491330-1-eng-GB%2Fc1d2f9a3e97c-IMGL4073.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
    "fresh": true,
    "n": 1,
    "lat": 24.4,
    "lon": 121.99,
    "place": "Тайвань",
    "place_en": "Taiwan",
-   "id": 40,
+   "id": 37,
    "t_en": "Taiwan elections: 5 things to know about city races eyed by China and US",
+   "x_en": ""
+  },
+  {
+   "t": "Breguet, other Swiss watch brands make time for young, wealthy Thais",
+   "x": "",
+   "r": "Мир",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/business/business-trends/breguet-other-swiss-watch-brands-make-time-for-young-wealthy-thais",
+   "img": "",
+   "img_src": "",
+   "fresh": true,
+   "n": 1,
+   "lat": 47.18,
+   "lon": 6.65,
+   "place": "Швейцария",
+   "place_en": "Switzerland",
+   "id": 38,
+   "t_en": "Breguet, other Swiss watch brands make time for young, wealthy Thais",
+   "x_en": ""
+  },
+  {
+   "t": "Japan's data center subsidies to weigh local impact as backlash grows",
+   "x": "",
+   "r": "Азия",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/business/technology/japan-s-data-center-subsidies-to-weigh-local-impact-as-backlash-grows",
+   "img": "",
+   "img_src": "",
+   "fresh": true,
+   "n": 1,
+   "lat": 36.67,
+   "lon": 137.92,
+   "place": "Япония",
+   "place_en": "Japan",
+   "id": 39,
+   "t_en": "Japan's data center subsidies to weigh local impact as backlash grows",
+   "x_en": ""
+  },
+  {
+   "t": "China targets overseas tourist dollars with relaxed duty-free, lodging rules",
+   "x": "",
+   "r": "Азия",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/business/travel-leisure/china-targets-overseas-tourist-dollars-with-relaxed-duty-free-lodging-rules",
+   "img": "",
+   "img_src": "",
+   "fresh": true,
+   "n": 1,
+   "lat": 34.27,
+   "lon": 102.97,
+   "place": "Китай",
+   "place_en": "China",
+   "id": 40,
+   "t_en": "China targets overseas tourist dollars with relaxed duty-free, lodging rules",
    "x_en": ""
   }
  ],
  "history": [
-  {
-   "t": 1795915710151,
-   "v": 51
-  },
   {
    "t": 1795943429013,
    "v": 53
@@ -1193,139 +1197,143 @@
   {
    "t": 1795994475139,
    "v": 51
+  },
+  {
+   "t": 1796012400207,
+   "v": 51
   }
  ],
  "timeline": [
   {
-   "t": 1795908075139,
-   "v": 48,
-   "n": 23
+   "t": 1795926000207,
+   "v": 56,
+   "n": 11
   },
   {
-   "t": 1795911675139,
-   "v": 50,
+   "t": 1795929600207,
+   "v": 54,
+   "n": 18
+  },
+  {
+   "t": 1795933200207,
+   "v": 53,
+   "n": 18
+  },
+  {
+   "t": 1795936800207,
+   "v": 54,
+   "n": 24
+  },
+  {
+   "t": 1795940400207,
+   "v": 58,
+   "n": 21
+  },
+  {
+   "t": 1795944000207,
+   "v": 57,
+   "n": 22
+  },
+  {
+   "t": 1795947600207,
+   "v": 55,
+   "n": 25
+  },
+  {
+   "t": 1795951200207,
+   "v": 56,
    "n": 29
   },
   {
-   "t": 1795915275139,
-   "v": 50,
-   "n": 34
+   "t": 1795954800207,
+   "v": 59,
+   "n": 32
   },
   {
-   "t": 1795918875139,
-   "v": 50,
-   "n": 39
+   "t": 1795958400207,
+   "v": 56,
+   "n": 35
   },
   {
-   "t": 1795922475139,
-   "v": 51,
+   "t": 1795962000207,
+   "v": 50,
    "n": 37
   },
   {
-   "t": 1795926075139,
-   "v": 53,
-   "n": 31
+   "t": 1795965600207,
+   "v": 54,
+   "n": 42
   },
   {
-   "t": 1795929675139,
-   "v": 51,
-   "n": 39
+   "t": 1795969200207,
+   "v": 59,
+   "n": 47
   },
   {
-   "t": 1795933275139,
-   "v": 51,
-   "n": 39
-  },
-  {
-   "t": 1795936875139,
-   "v": 49,
-   "n": 43
-  },
-  {
-   "t": 1795940475139,
-   "v": 53,
-   "n": 30
-  },
-  {
-   "t": 1795944075139,
-   "v": 52,
-   "n": 29
-  },
-  {
-   "t": 1795947675139,
-   "v": 55,
-   "n": 27
-  },
-  {
-   "t": 1795951275139,
-   "v": 58,
-   "n": 28
-  },
-  {
-   "t": 1795954875139,
+   "t": 1795972800207,
    "v": 60,
-   "n": 28
+   "n": 47
   },
   {
-   "t": 1795958475139,
-   "v": 52,
-   "n": 40
+   "t": 1795976400207,
+   "v": 57,
+   "n": 53
   },
   {
-   "t": 1795962075139,
-   "v": 47,
-   "n": 55
-  },
-  {
-   "t": 1795965675139,
-   "v": 50,
-   "n": 70
-  },
-  {
-   "t": 1795969275139,
+   "t": 1795980000207,
    "v": 53,
-   "n": 76
+   "n": 56
   },
   {
-   "t": 1795972875139,
-   "v": 55,
+   "t": 1795983600207,
+   "v": 53,
+   "n": 72
+  },
+  {
+   "t": 1795987200207,
+   "v": 50,
    "n": 75
   },
   {
-   "t": 1795976475139,
-   "v": 53,
-   "n": 91
-  },
-  {
-   "t": 1795980075139,
-   "v": 50,
-   "n": 97
-  },
-  {
-   "t": 1795983675139,
-   "v": 49,
-   "n": 104
-  },
-  {
-   "t": 1795987275139,
+   "t": 1795990800207,
    "v": 46,
-   "n": 93
+   "n": 81
   },
   {
-   "t": 1795990875139,
-   "v": 42,
-   "n": 119
+   "t": 1795994400207,
+   "v": 43,
+   "n": 85
   },
   {
-   "t": 1795994475139,
-   "v": 40,
-   "n": 91
+   "t": 1795998000207,
+   "v": 43,
+   "n": 106
+  },
+  {
+   "t": 1796001600207,
+   "v": 44,
+   "n": 132
+  },
+  {
+   "t": 1796005200207,
+   "v": 45,
+   "n": 152
+  },
+  {
+   "t": 1796008800207,
+   "v": 44,
+   "n": 169
+  },
+  {
+   "t": 1796012400207,
+   "v": 43,
+   "n": 113
   }
  ],
  "feeds": [
   {
    "n": "BBC",
-   "items": 22
+   "items": 25
   },
   {
    "n": "Al Jazeera",
@@ -1333,7 +1341,7 @@
   },
   {
    "n": "DW",
-   "items": 7
+   "items": 3
   },
   {
    "n": "France 24",
@@ -1341,7 +1349,7 @@
   },
   {
    "n": "The Guardian",
-   "items": 32
+   "items": 30
   },
   {
    "n": "Sky News",
@@ -1349,27 +1357,27 @@
   },
   {
    "n": "NPR",
-   "items": 9
+   "items": 8
   },
   {
    "n": "UN News",
-   "items": 4
+   "items": 2
   },
   {
    "n": "CNBC",
-   "items": 17
+   "items": 20
   },
   {
    "n": "Euronews",
-   "items": 15
+   "items": 13
   },
   {
    "n": "NYT",
-   "items": 26
+   "items": 25
   },
   {
    "n": "Washington Post",
-   "items": 9
+   "items": 7
   },
   {
    "n": "CBS News",
@@ -1377,7 +1385,7 @@
   },
   {
    "n": "ABC News",
-   "items": 22
+   "items": 19
   },
   {
    "n": "CNN",
@@ -1385,11 +1393,11 @@
   },
   {
    "n": "Fox News",
-   "items": 10
+   "items": 12
   },
   {
    "n": "ABC Australia",
-   "items": 17
+   "items": 19
   },
   {
    "n": "CNA",
@@ -1401,7 +1409,7 @@
   },
   {
    "n": "Middle East Eye",
-   "items": 0
+   "items": 20
   },
   {
    "n": "Arab News",
@@ -1409,15 +1417,15 @@
   },
   {
    "n": "Africanews",
-   "items": 13
+   "items": 9
   },
   {
    "n": "Kyiv Independent",
-   "items": 15
+   "items": 14
   },
   {
    "n": "Yonhap",
-   "items": 28
+   "items": 40
   },
   {
    "n": "Nikkei Asia",
@@ -1458,7 +1466,6 @@
  ],
  "failed": [
   "Times of Israel",
-  "Middle East Eye",
   "Arab News",
   "The Diplomat"
  ]

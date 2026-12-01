@@ -1,42 +1,38 @@
 {
- "updated": 1796053611440,
+ "updated": 1796105471558,
  "demo": false,
- "total_articles": 643,
- "second_delta": 2,
+ "total_articles": 646,
+ "second_delta": 0,
  "second_label": "Сглаженный индекс",
  "second_note": "среднее за последние 3 часа",
  "sources": [
   {
    "n": "BBC",
-   "v": 48
+   "v": 52
   },
   {
    "n": "Al Jazeera",
-   "v": 43
+   "v": 55
   },
   {
    "n": "DW",
-   "v": 46
+   "v": 43
   },
   {
    "n": "France 24",
-   "v": 49
+   "v": 47
   },
   {
    "n": "The Guardian",
-   "v": 51
+   "v": 52
   },
   {
    "n": "Sky News",
-   "v": 46
+   "v": 57
   },
   {
    "n": "NPR",
-   "v": 44
-  },
-  {
-   "n": "UN News",
-   "v": 68
+   "v": 46
   },
   {
    "n": "CNBC",
@@ -44,7 +40,7 @@
   },
   {
    "n": "Euronews",
-   "v": 52
+   "v": 55
   },
   {
    "n": "NYT",
@@ -52,15 +48,15 @@
   },
   {
    "n": "Washington Post",
-   "v": 47
+   "v": 49
   },
   {
    "n": "CBS News",
-   "v": 57
+   "v": 61
   },
   {
    "n": "ABC News",
-   "v": 61
+   "v": 52
   },
   {
    "n": "CNN",
@@ -68,23 +64,19 @@
   },
   {
    "n": "Fox News",
-   "v": 62
+   "v": 65
   },
   {
    "n": "ABC Australia",
-   "v": 41
+   "v": 42
   },
   {
    "n": "CNA",
-   "v": 51
-  },
-  {
-   "n": "Middle East Eye",
-   "v": 48
+   "v": 49
   },
   {
    "n": "Africanews",
-   "v": 50
+   "v": 51
   },
   {
    "n": "Kyiv Independent",
@@ -92,43 +84,43 @@
   },
   {
    "n": "Yonhap",
-   "v": 39
+   "v": 41
   },
   {
    "n": "Nikkei Asia",
-   "v": 39
-  },
-  {
-   "n": "The Diplomat",
-   "v": 40
-  },
-  {
-   "n": "Dawn",
-   "v": 49
-  },
-  {
-   "n": "Times of India",
-   "v": 44
-  },
-  {
-   "n": "The Hindu",
-   "v": 58
-  },
-  {
-   "n": "Politico EU",
-   "v": 38
-  },
-  {
-   "n": "Japan Times",
-   "v": 45
-  },
-  {
-   "n": "Reuters",
    "v": 42
   },
   {
+   "n": "The Diplomat",
+   "v": 42
+  },
+  {
+   "n": "Dawn",
+   "v": 50
+  },
+  {
+   "n": "Times of India",
+   "v": 42
+  },
+  {
+   "n": "The Hindu",
+   "v": 50
+  },
+  {
+   "n": "Politico EU",
+   "v": 53
+  },
+  {
+   "n": "Japan Times",
+   "v": 44
+  },
+  {
+   "n": "Reuters",
+   "v": 40
+  },
+  {
    "n": "AP",
-   "v": 46
+   "v": 47
   }
  ],
  "regions": [
@@ -138,803 +130,617 @@
   },
   {
    "n": "Ближний Восток",
-   "v": 52
+   "v": 56
   },
   {
    "n": "Азия",
-   "v": 49
+   "v": 47
   },
   {
    "n": "Африка",
-   "v": 54
+   "v": 53
   },
   {
    "n": "Америка",
-   "v": 47
+   "v": 50
   }
  ],
  "events": [
   {
-   "t": "Ким Чен Ын посетит Китай, сообщают государственные СМИ",
-   "x": "Эта поездка станет второй встречей Кима с Си Цзиньпином в этом году после визита Си в Пхеньян в июне.",
+   "t": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+   "x": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
    "r": "Азия",
    "c": "Политика",
-   "imp": 91,
-   "ten": 39,
+   "imp": 93,
+   "ten": 52,
    "ago": 1,
    "s": [
     "BBC",
+    "Sky News",
+    "NYT",
+    "CNA",
+    "Nikkei Asia",
+    "The Hindu"
+   ],
+   "u": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ad74/live/e29948d0-ed02-11f1-99a1-253766e7ad8b.jpg",
+   "img_src": "BBC",
+   "fresh": true,
+   "n": 7,
+   "lat": 51.99,
+   "lon": 4.47,
+   "place": "Гаага",
+   "place_en": "The Hague",
+   "id": 1,
+   "t_en": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+   "x_en": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign."
+  },
+  {
+   "t": "North Korea's Kim Jong Un heads to China for state visit",
+   "x": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+   "r": "Азия",
+   "c": "Политика",
+   "imp": 91,
+   "ten": 38,
+   "ago": 1,
+   "s": [
+    "BBC",
+    "Al Jazeera",
     "DW",
     "The Guardian",
     "NPR",
-    "CNBC",
     "Euronews",
     "NYT",
     "Washington Post",
     "ABC News",
     "CNA",
-    "Yonhap",
     "Nikkei Asia",
-    "The Hindu",
-    "AP"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
-   "img_src": "BBC",
-   "fresh": true,
-   "n": 14,
-   "lat": 39.83,
-   "lon": 126.78,
-   "place": "КНДР",
-   "place_en": "North Korea",
-   "id": 1,
-   "t_en": "Kim Jong Un to visit China, says state media",
-   "x_en": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June."
-  },
-  {
-   "t": "Правое крыло Испании движется к власти, поскольку Санчес уходит с поста лидера Социалистической партии",
-   "x": "Народная партия Альберто Нуньеса Фейхоо может получить большинство в Испании, если будет сотрудничать с антииммиграционной газетой Vox.",
-   "r": "Европа",
-   "c": "Политика",
-   "imp": 87,
-   "ten": 40,
-   "ago": 27,
-   "s": [
-    "BBC",
-    "Al Jazeera",
-    "France 24",
-    "The Guardian",
-    "The Hindu",
-    "Politico EU",
-    "Reuters",
-    "AP"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
-   "img_src": "BBC",
-   "fresh": true,
-   "n": 9,
-   "lat": 41.21,
-   "lon": -3.29,
-   "place": "Испания",
-   "place_en": "Spain",
-   "id": 2,
-   "t_en": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
-   "x_en": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
-  },
-  {
-   "t": "Оглядываясь назад на «войну с наркотиками» Дутерте, когда начинается судебный процесс МУС",
-   "x": "The trial of the former President of the Philippines Rodrigo Duterte at the ICC in the Hague opens this Monday. He's accused of orchestrating mass killings of alleged drug users and dealers, which prosecutors will argue amount to crimes against humanity. Его л",
-   "r": "Азия",
-   "c": "Политика",
-   "imp": 87,
-   "ten": 86,
-   "ago": 85,
-   "s": [
-    "France 24",
-    "The Guardian",
-    "Euronews",
-    "Washington Post"
-   ],
-   "u": "https://www.france24.com/en/video/20261130-a-look-back-at-duterte-s-war-on-drugs-as-icc-trial-begins",
-   "img": "https://s.france24.com/media/display/6092ede8-ecb0-11f1-8b6a-f3f429403790/w:1024/p:16x9/EN-20261130-110224-110430-CS.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 4,
-   "lat": 52.23,
-   "lon": 4.05,
-   "place": "Гаага",
-   "place_en": "The Hague",
-   "id": 3,
-   "t_en": "A look back at Duterte’s ‘war on drugs’ as ICC trial begins",
-   "x_en": "The trial of the former President of the Philippines Rodrigo Duterte at the ICC in the Hague opens this Monday. He's accused of orchestrating mass killings of alleged drug users and dealers, which prosecutors will argue amount to crimes against humanity. His l"
-  },
-  {
-   "t": "Апелляционный суд Франции подтвердил пятилетний приговор Саркози по делу о финансировании Ливии",
-   "x": "Бывшему президенту не удалось отменить приговор Муаммару Каддафи за незаконное финансирование предвыборной кампании.",
-   "r": "Европа",
-   "c": "Политика",
-   "imp": 85,
-   "ten": 40,
-   "ago": 40,
-   "s": [
-    "Al Jazeera",
-    "DW",
-    "France 24",
-    "Dawn",
-    "Times of India",
-    "The Hindu"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
-   "img": "https://s.france24.com/media/display/5024ada6-ecc5-11f1-a0c7-f3f429403790/w:1024/p:16x9/EN-20261130-140227-140519-CS.jpg",
-   "img_src": "France 24",
-   "fresh": true,
-   "n": 7,
-   "lat": 46.93,
-   "lon": 2.79,
-   "place": "Франция",
-   "place_en": "France",
-   "id": 4,
-   "t_en": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case",
-   "x_en": "Former president fails in bid to overturn conviction over illegal campaign funding from Muammar Gaddafi."
-  },
-  {
-   "t": "Пакистан отправляет войска в Саудовскую Аравию для защиты от хуситов",
-   "x": "Пакистанские военные заявляют, что отправляют войска для поддержки Саудовской Аравии, поскольку она продолжает подвергаться нападениям со стороны йеменских хуситов.",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 84,
-   "ten": 87,
-   "ago": 115,
-   "s": [
-    "Al Jazeera",
-    "NPR",
-    "Euronews",
-    "NYT",
-    "ABC News",
-    "The Hindu"
-   ],
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4804x3202+0+0/resize/4804x3202!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F1e%2F3ed507534e918ea18e22aa3b2233%2Fap26333289990434.jpg",
-   "img_src": "NPR",
-   "fresh": false,
-   "n": 6,
-   "lat": 15.22,
-   "lon": 44.51,
-   "place": "Сана",
-   "place_en": "Sanaa",
-   "id": 5,
-   "t_en": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
-   "x_en": "Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis."
-  },
-  {
-   "t": "Число смертей в результате вспышки Эболы в Конго достигло 6000 человек",
-   "x": "Согласно последним правительственным данным, опубликованным в воскресенье, в результате быстро распространяющейся вспышки Эболы на востоке Конго погибло по меньшей мере 6000 человек, поскольку работники здравоохранения терпят нападения и дезинформацию. По данным Министерства здравоохранения Конго, 12 254 человека",
-   "r": "Африка",
-   "c": "Политика",
-   "imp": 81,
-   "ten": 76,
-   "ago": 32,
-   "s": [
-    "France 24",
-    "Africanews",
-    "AP"
-   ],
-   "u": "https://www.france24.com/en/video/20261130-deaths-in-congo-s-ebola-outbreak-reach-6-000",
-   "img": "https://s.france24.com/media/display/91a0f4b0-ecb1-11f1-a386-f9cf020caef6/w:1024/p:16x9/EN-20261130-111250-111435-CS.jpg",
-   "img_src": "France 24",
-   "fresh": true,
-   "n": 4,
-   "lat": -3.52,
-   "lon": 23.86,
-   "place": "ДР Конго",
-   "place_en": "DR Congo",
-   "id": 6,
-   "t_en": "Deaths in Congo’s Ebola outbreak reach 6,000",
-   "x_en": "At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation, according to the latest government data posted Sunday. The data from Congo’s Ministry of Health showed that 12,254 peopl"
-  },
-  {
-   "t": "SpaceX заявляет, что сообщение о том, что Иран использовал Starlink для атаки на силы США, является «заведомо ложным»",
-   "x": "SpaceX в воскресенье опровергла сообщение Washington Post о том, что Иран использовал спутниковые интернет-услуги Starlink для атак на силы США после того, как Соединенные Штаты и Израиль нанесли удары по Ирану, заявив, что эта история «заведомо ложна». Представитель Washington Post",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 80,
-   "ten": 82,
-   "ago": 46,
-   "s": [
-    "France 24",
-    "Sky News",
-    "CBS News"
-   ],
-   "u": "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false",
-   "img": "https://s.france24.com/media/display/329ba2ce-ecae-11f1-8d42-2196f73d5710/w:1024/p:16x9/EN-20261130-104318-104500-CS.jpg",
-   "img_src": "France 24",
-   "fresh": true,
-   "n": 5,
-   "lat": 32.15,
-   "lon": 54.01,
-   "place": "Иран",
-   "place_en": "Iran",
-   "id": 7,
-   "t_en": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
-   "x_en": "SpaceX on Sunday rejected a Washington Post report that Iran used Starlink satellite internet services in ​attacks on US ‌forces after the United States and Israel launched strikes against Iran, claiming the story was \"patently ⁠false.\" The Washington Post rep"
-  },
-  {
-   "t": "Экс-лидер Филиппин Дутерте не признал себя виновным на суде МУС",
-   "x": "Бывшего президента обвиняют в организации многолетней «войны с наркотиками», в результате которой, по словам правозащитных групп, погибло 30 000 человек.",
-   "r": "Азия",
-   "c": "Политика",
-   "imp": 80,
-   "ten": 54,
-   "ago": 101,
-   "s": [
-    "Al Jazeera",
-    "France 24",
-    "Sky News",
-    "NYT",
-    "CNA",
     "The Hindu",
     "Japan Times",
     "AP"
    ],
-   "u": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
-   "img": "https://s.france24.com/media/display/46d7ad58-ecc4-11f1-a017-f3f429403790/w:1024/p:16x9/EN-20261130-131810-132027-CS.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 11,
-   "lat": 52.02,
-   "lon": 3.86,
-   "place": "Гаага",
-   "place_en": "The Hague",
-   "id": 8,
-   "t_en": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
-   "x_en": "The former president is accused of orchestrating years-long 'war on drugs' that rights groups say killed 30,000 people."
-  },
-  {
-   "t": "Мощное землетрясение магнитудой 6,8 произошло на юге Мексики",
-   "x": "По данным Геологической службы США, мощное землетрясение магнитудой 6,8 произошло на юге Мексики.",
-   "r": "Америка",
-   "c": "Природа",
-   "imp": 76,
-   "ten": 57,
-   "ago": 43,
-   "s": [
-    "ABC News",
-    "Reuters",
-    "AP"
-   ],
-   "u": "https://abcnews.com/International/wireStory/powerful-68-earthquake-rocks-southern-mexico-immediate-damage-138531360",
-   "img": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
-   "img_src": "ABC News",
+   "u": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3235/live/ea1accb0-ed1f-11f1-a95c-0f040ec5e70c.jpg",
+   "img_src": "BBC",
    "fresh": true,
-   "n": 3,
-   "lat": 22.49,
-   "lon": -102.75,
-   "place": "Мексика",
-   "place_en": "Mexico",
-   "id": 9,
-   "t_en": "Powerful 6.8 earthquake rocks southern Mexico",
-   "x_en": "A powerful 6.8 magnitude earthquake has rocked southern Mexico, according to the United States Geological Survey"
-  },
-  {
-   "t": "Как может работать израильский план ротации премьер-министров, когда Нетаньяху добивается расположения Айзенкота",
-   "x": "With Israel’s rotation law repealed, any Netanyahu-Eisenkot deal faces legal traps and bitter distrust.",
-   "r": "Ближний Восток",
-   "c": "Политика",
-   "imp": 74,
-   "ten": 18,
-   "ago": 108,
-   "s": [
-    "Al Jazeera",
-    "France 24",
-    "NPR",
-    "NYT",
-    "ABC News"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/11/30/how-israels-rotating-pm-plan-might-work-as-netanyahu-courts-eisenkot?traffic_source=rss",
-   "img": "https://s.france24.com/media/display/e671835e-ecbd-11f1-b54e-2196f73d5710/w:1024/p:16x9/EN-20261130-120847-121030-CS.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 5,
-   "lat": 30.85,
-   "lon": 35.61,
-   "place": "Израиль",
-   "place_en": "Israel",
-   "id": 10,
-   "t_en": "How Israel’s rotating PM plan might work, as Netanyahu courts Eisenkot",
-   "x_en": "With Israel’s rotation law repealed, any Netanyahu-Eisenkot deal faces legal traps and bitter distrust."
-  },
-  {
-   "t": "Израиль дал зеленый свет развертыванию войск для разоружения ХАМАСа, что является важным шагом для плана Трампа по сектору Газа",
-   "x": "Израиль одобрил первоначальное развертывание Международных сил стабилизации в секторе Газа, заявив, что никакая реконструкция не начнется до тех пор, пока ХАМАС не будет разоружен.",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 72,
-   "ten": 23,
-   "ago": 136,
-   "s": [
-    "Fox News",
-    "Middle East Eye",
-    "Dawn",
-    "The Hindu"
-   ],
-   "u": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
-   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/10/931/523/israeli-soldiers-enter-gaza.jpg?ve=1&tl=1",
-   "img_src": "Fox News",
-   "fresh": false,
-   "n": 4,
-   "lat": 31.53,
-   "lon": 34.6,
-   "place": "Газа",
-   "place_en": "Gaza",
-   "id": 11,
-   "t_en": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
-   "x_en": "Israel approved the initial International Stabilization Force deployment to Gaza, saying no reconstruction will begin before Hamas is disarmed."
-  },
-  {
-   "t": "Израиль разрешает въезд сил «стабилизации» в сектор Газа: что будет дальше?",
-   "x": "Израиль настаивает на том, что новые силы имеют мандат на разоружение ХАМАС, но эксперты указывают на продолжающиеся нарушения Израилем «перемирия».",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 72,
-   "ten": 30,
-   "ago": 144,
-   "s": [
-    "Al Jazeera",
-    "CNBC",
-    "CBS News",
-    "Middle East Eye"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-30T100217Z_2111399674_RC28YOA2N5JI_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796045338.jpg?resize=1920%2C1440",
-   "img_src": "Al Jazeera (og)",
-   "fresh": false,
-   "n": 4,
-   "lat": 31.4,
-   "lon": 34.31,
-   "place": "Газа",
-   "place_en": "Gaza",
-   "id": 12,
-   "t_en": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
-   "x_en": "Israel insists new force has mandate to disarm Hamas, but experts point to Israel's continued violations of 'ceasefire'."
-  },
-  {
-   "t": "Школа для северокорейских детей-перебежчиков проверяет южнокорейскую толерантность",
-   "x": "Школа на западе Сеула стала местом, где детям не нужно беспокоиться о стигме, связанной с Северной Кореей.",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 70,
-   "ten": 48,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia",
-    "Japan Times"
-   ],
-   "u": "https://asia.nikkei.com/business/education/a-school-for-north-korean-defector-children-tests-south-korean-tolerance",
-   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/thumbs/400x400/576693.jpg",
-   "img_src": "Japan Times",
-   "fresh": true,
-   "n": 2,
-   "lat": 40.32,
-   "lon": 127.61,
+   "n": 17,
+   "lat": 40.62,
+   "lon": 127.33,
    "place": "КНДР",
    "place_en": "North Korea",
-   "id": 13,
-   "t_en": "A school for North Korean defector children tests South Korean tolerance",
-   "x_en": "A school in western Seoul has served as a place where children don't have to worry about the stigma associated with North Korea."
+   "id": 2,
+   "t_en": "North Korea's Kim Jong Un heads to China for state visit",
+   "x_en": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June."
   },
   {
-   "t": "Победитель выборов в Испании: Фейжу, умеренный консерватор или крайне правый союзник?",
-   "x": "Ожидается, что консервативная Народная партия Испании (НП) начнет формировать коалицию с крайне правой партией Vox после победы на воскресных выборах, которая отразится на всей Европе. PP leader Alberto Nuñez Feijoo said in a post on X that he would soon form",
-   "r": "Европа",
-   "c": "Политика",
-   "imp": 69,
-   "ten": 40,
-   "ago": 83,
-   "s": [
-    "France 24",
-    "Reuters",
-    "AP"
-   ],
-   "u": "https://www.france24.com/en/video/20261130-spain-s-election-winner-feijoo-moderate-conservative-or-far-right-ally",
-   "img": "https://s.france24.com/media/display/40676b94-ecb9-11f1-9ae5-f9cf020caef6/w:1024/p:16x9/minifeijoo.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 5,
-   "lat": 41.09,
-   "lon": -4.92,
-   "place": "Испания",
-   "place_en": "Spain",
-   "id": 14,
-   "t_en": "Spain’s election winner: Feijoo, moderate conservative or far-right ally?",
-   "x_en": "Spain's conservative People's Party (PP) is expected to begin forming a coalition with the far-right Vox party after a victory in Sunday's ​election that is reverberating across Europe. PP leader Alberto Nuñez Feijoo said in a post on X that he would soon form"
-  },
-  {
-   "t": "Security shake-up in Iran hints at consolidation of power by supreme leader",
-   "x": "В Совете безопасности создаются новые должности, а Министерство разведки готовится к реорганизации.",
+   "t": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+   "x": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
    "r": "Ближний Восток",
    "c": "Конфликты",
-   "imp": 68,
-   "ten": 61,
-   "ago": 24,
+   "imp": 86,
+   "ten": 74,
+   "ago": 79,
    "s": [
+    "BBC",
     "Al Jazeera",
-    "The Hindu"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss",
-   "img": "https://th-i.thgim.com/public/incoming/zfgtpq/article71758476.ece/alternates/LANDSCAPE_1200/Iran_Esmail_Khatib_75759.jpg",
-   "img_src": "The Hindu",
-   "fresh": true,
-   "n": 2,
-   "lat": 33.61,
-   "lon": 53.25,
-   "place": "Иран",
-   "place_en": "Iran",
-   "id": 15,
-   "t_en": "Security shake-up in Iran hints at consolidation of power by supreme leader",
-   "x_en": "New positions are created within the security council, while the Ministry of Intelligence is heading for an overhaul."
-  },
-  {
-   "t": "Британские СМИ раскритиковали за интервью с осужденным экс-ведущим новостей BBC",
-   "x": "Sexual abuse survivors and politicians are urging a British broadcaster not to air an interview with Huw Edwards",
-   "r": "Европа",
-   "c": "Общее",
-   "imp": 67,
-   "ten": 40,
-   "ago": 97,
-   "s": [
-    "ABC News",
-    "Times of India",
-    "AP"
-   ],
-   "u": "https://abcnews.com/International/wireStory/uk-media-outlets-criticized-interviews-bbc-news-anchor-138526510",
-   "img": "https://s.abcnews.com/images/International/wirestory_fa7904ef9338869b21c78f7d86592024_16x9_1600.jpg",
-   "img_src": "ABC News",
-   "fresh": false,
-   "n": 3,
-   "lat": 53.62,
-   "lon": -1.12,
-   "place": "Великобритания",
-   "place_en": "United Kingdom",
-   "id": 16,
-   "t_en": "UK media outlets criticized for interviews with convicted ex-BBC news anchor",
-   "x_en": "Sexual abuse survivors and politicians are urging a British broadcaster not to air an interview with Huw Edwards"
-  },
-  {
-   "t": "Автобус с учениками и школьным персоналом разбился в Мьянме, погибли 24 человека",
-   "x": "Автобус возвращал группу в Мандалай, когда свернул с горной дороги и упал в ущелье.",
-   "r": "Азия",
-   "c": "Конфликты",
-   "imp": 67,
-   "ten": 70,
-   "ago": 334,
-   "s": [
-    "Al Jazeera",
-    "Euronews",
-    "ABC News",
-    "CNA",
-    "The Hindu",
-    "AP"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
-   "img": "https://images.euronews.com/articles/stories/10/01/36/83/696x392_cmsv2_738f11d0-b377-5008-840b-f728001270b0-10013683.jpg",
-   "img_src": "Euronews",
-   "fresh": false,
-   "n": 6,
-   "lat": 22.06,
-   "lon": 96.89,
-   "place": "Мьянма",
-   "place_en": "Myanmar",
-   "id": 17,
-   "t_en": "Bus carrying students and school staff crashes in Myanmar, killing 24",
-   "x_en": "Bus was returning the group to Mandalay when it veered off a mountain road and plunged into a ravine."
-  },
-  {
-   "t": "Кто такой Альберто Нуньес Фейхоо, предполагаемый новый лидер Испании?",
-   "x": "With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government.",
-   "r": "Европа",
-   "c": "Политика",
-   "imp": 66,
-   "ten": 36,
-   "ago": 14,
-   "s": [
+    "NPR",
     "NYT",
-    "Washington Post"
+    "AP"
    ],
-   "u": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-   "img": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-feijoo-qzbg/29int-spain-feijoo-qzbg-mediumSquareAt3X.jpg",
-   "img_src": "NYT",
-   "fresh": true,
-   "n": 2,
-   "lat": 39.84,
-   "lon": -3.91,
-   "place": "Испания",
-   "place_en": "Spain",
-   "id": 18,
-   "t_en": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
-   "x_en": "With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government."
+   "u": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+   "img_src": "BBC",
+   "fresh": false,
+   "n": 5,
+   "lat": 33.28,
+   "lon": 35.91,
+   "place": "Ливан",
+   "place_en": "Lebanon",
+   "id": 3,
+   "t_en": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+   "x_en": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad."
   },
   {
-   "t": "Кто такой Сантьяго Абаскаль, лидер Vox, который держит ключ к правительству Испании",
-   "x": "Абаскаль придерживается «этнического, исключительного видения» Испании, направленного как на внутренних, так и на внешних врагов.",
-   "r": "Европа",
-   "c": "Политика",
-   "imp": 66,
-   "ten": 40,
-   "ago": 109,
+   "t": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+   "x": "Foreign minister says Canada's trade portal was temporarily suspended following a security breach.",
+   "r": "Америка",
+   "c": "Наука",
+   "imp": 83,
+   "ten": 51,
+   "ago": 73,
    "s": [
     "Al Jazeera",
-    "France 24",
-    "NYT"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss",
-   "img": "https://s.france24.com/media/display/c1a763e2-ecb1-11f1-ba1f-f9cf020caef6/w:1024/p:16x9/EN-20261130-111033-111231-CS-01.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 3,
-   "lat": 39.01,
-   "lon": -3.17,
-   "place": "Испания",
-   "place_en": "Spain",
-   "id": 19,
-   "t_en": "Who is Santiago Abascal, Vox leader who holds the key to Spain’s government",
-   "x_en": "Abascal espouses an 'ethnic, exclusionary vision' of Spain directed at both internal and external enemies."
-  },
-  {
-   "t": "Первый пакистанский космонавт на орбите вернулся на Землю",
-   "x": "Зишан Али из Пакистана вернулся на Землю после исторической пятидневной миссии на борту китайской космической станции Тяньгун.",
-   "r": "Азия",
-   "c": "Наука",
-   "imp": 66,
-   "ten": 38,
-   "ago": 242,
-   "s": [
-    "Al Jazeera",
-    "Euronews",
-    "ABC News",
-    "CNA"
-   ],
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistans-first-astronaut-in-orbit-returns-to-earth?traffic_source=rss",
-   "img": "https://images.euronews.com/articles/stories/10/01/37/85/696x392_cmsv2_618526dc-c29c-5825-859f-8a8898dffd18-10013785.jpg",
-   "img_src": "Euronews",
-   "fresh": false,
-   "n": 4,
-   "lat": 29.58,
-   "lon": 70.9,
-   "place": "Пакистан",
-   "place_en": "Pakistan",
-   "id": 20,
-   "t_en": "Pakistan’s first astronaut in orbit returns to Earth",
-   "x_en": "Pakistan’s Zeeshan Ali has returned to Earth after a historic five-day mission aboard China’s Tiangong space station."
-  },
-  {
-   "t": "Генеральный директор Anthropic Амодей обрисовывает план по установлению «ограничения скорости» для самосовершенствования ИИ",
-   "x": "Anthropic примет короткий период ожидания перед развертыванием каких-либо новых передовых моделей, чтобы улучшить возможности будущих моделей искусственного интеллекта, заявил генеральный директор Дарио Амодей в своем блоге в понедельник, стремясь к безопасной разработке искусственного интеллекта. В течение первых 14 дней после",
-   "r": "Мир",
-   "c": "Наука",
-   "imp": 65,
-   "ten": 40,
-   "ago": 25,
-   "s": [
+    "The Guardian",
     "Dawn",
     "Reuters"
    ],
-   "u": "https://www.dawn.com/news/2048135/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself",
-   "img": "https://i.dawn.com/large/2026/02/2809440377e3ac7.webp",
-   "img_src": "Dawn",
-   "fresh": true,
-   "n": 2,
-   "lat": null,
-   "lon": null,
-   "place": "",
-   "place_en": "",
-   "id": 21,
-   "t_en": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
-   "x_en": "Anthropic will adopt a short waiting period before deploying any new frontier models to improve the capabilities of future AI models, CEO Dario Amodei said in a blog post on Monday, in the company’s push for safe development of AI. For the first 14 days after "
+   "u": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+   "img": "https://i.guim.co.uk/img/media/093d1b73f6a8d1a2e74ebecf217b4962d16a5c1e/115_0_5270_4214/master/5270.jpg?width=700&quality=85&auto=format&fit=max&s=4cf1f8990171210c6ea8b9c4eda7a508",
+   "img_src": "The Guardian",
+   "fresh": false,
+   "n": 4,
+   "lat": 56.91,
+   "lon": -95.46,
+   "place": "Канада",
+   "place_en": "Canada",
+   "id": 4,
+   "t_en": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+   "x_en": "Foreign minister says Canada's trade portal was temporarily suspended following a security breach."
   },
   {
-   "t": "Айзенкот, похоже, отвергает предложение Нетаньяху о заключении соглашения о единстве правительства",
-   "x": "Лидер «Ликуда» Нетаньяху, который борется за политическое выживание, предложил поменять высший пост главному сопернику Гади Айзенкоту, бывшему генералу, который надеется стать следующим премьер-министром Израиля, похоже, дистанцировался от формирования правительства единства.",
-   "r": "Ближний Восток",
-   "c": "Политика",
-   "imp": 65,
-   "ten": 35,
-   "ago": 258,
+   "t": "US judge pauses planned firing squad execution of Fort Hood attacker",
+   "x": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
+   "r": "Америка",
+   "c": "Конфликты",
+   "imp": 83,
+   "ten": 76,
+   "ago": 105,
    "s": [
+    "BBC",
+    "Al Jazeera",
+    "France 24",
     "The Guardian",
+    "Sky News",
     "Euronews",
-    "Fox News",
-    "Middle East Eye",
+    "Times of India",
+    "The Hindu",
+    "AP"
+   ],
+   "u": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
+   "img_src": "BBC",
+   "fresh": false,
+   "n": 9,
+   "lat": 39.99,
+   "lon": -99.86,
+   "place": "США",
+   "place_en": "United States",
+   "id": 5,
+   "t_en": "US judge pauses planned firing squad execution of Fort Hood attacker",
+   "x_en": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others."
+  },
+  {
+   "t": "Court rejects Sarkozy appeal in Libya financing case",
+   "x": "A French appeals court has upheld former President Nicolas Sarkozy’s five-year prison sentence.",
+   "r": "Европа",
+   "c": "Политика",
+   "imp": 80,
+   "ten": 40,
+   "ago": 84,
+   "s": [
+    "Al Jazeera",
+    "DW",
+    "France 24",
+    "Sky News",
     "Africanews",
     "The Hindu"
    ],
-   "u": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-   "img": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=10025aad7fe35a320ca8d1fef47d3dc0",
-   "img_src": "The Guardian",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss",
+   "img": "https://s.france24.com/media/display/116aceda-ece1-11f1-9ef4-1991d4929b54/w:1024/p:16x9/AP26331446611177.jpg",
+   "img_src": "France 24",
    "fresh": false,
    "n": 6,
-   "lat": 31.41,
-   "lon": 34.06,
-   "place": "Израиль",
-   "place_en": "Israel",
-   "id": 22,
-   "t_en": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-   "x_en": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government "
+   "lat": 26.52,
+   "lon": 18.34,
+   "place": "Ливия",
+   "place_en": "Libya",
+   "id": 6,
+   "t_en": "Court rejects Sarkozy appeal in Libya financing case",
+   "x_en": "A French appeals court has upheld former President Nicolas Sarkozy’s five-year prison sentence."
   },
   {
-   "t": "Рианна рассказала об «ужасающей» стрельбе в доме в Лос-Анджелесе",
-   "x": "Певица сказала, что ей и ее детям «повезло, что они все еще здесь» после мартовской стрельбы в их особняке в Беверли-Хиллз. Рианна впервые высказалась о мартовской стрельбе в ее доме в Лос-Анджелесе, назвав инцидент «травматическим». В конв.",
-   "r": "Мир",
-   "c": "Общее",
-   "imp": 64,
-   "ten": 91,
-   "ago": 8,
+   "t": "Trump officials warn US companies of China risks amid Nvidia scandal",
+   "x": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deterior",
+   "r": "Азия",
+   "c": "Политика",
+   "imp": 73,
+   "ten": 51,
+   "ago": 59,
    "s": [
-    "The Guardian"
+    "The Guardian",
+    "The Hindu",
+    "Politico EU"
    ],
-   "u": "https://www.theguardian.com/music/2026/nov/30/rihanna-shooting-los-angeles-home",
-   "img": "https://i.guim.co.uk/img/media/9a9d27f705b18605faed620977d9eaf82e6db23b/476_0_4287_3429/master/4287.jpg?width=700&quality=85&auto=format&fit=max&s=f9461784f68f213583bbc04fad0a4a70",
+   "u": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+   "img": "https://i.guim.co.uk/img/media/6367da6972439aeaad5dd5f7242e4f26d44ce970/0_768_5504_4403/master/5504.jpg?width=700&quality=85&auto=format&fit=max&s=8f99b9d9237d15ee3966786ee8d4951c",
    "img_src": "The Guardian",
    "fresh": true,
-   "n": 1,
-   "lat": 34.09,
-   "lon": -118.57,
-   "place": "Лос-Анджелес",
-   "place_en": "Los Angeles",
-   "id": 23,
-   "t_en": "Rihanna opens up about ‘terrifying’ shooting at LA home",
-   "x_en": "The singer said she and her children were ‘lucky to still be here’ after March shooting at their Beverly Hills mansion Rihanna has spoken out for the first time about the March shooting at her Los Angeles home, describing the incident as “traumatic”. In a conv"
+   "n": 3,
+   "lat": 39.98,
+   "lon": -99.24,
+   "place": "США",
+   "place_en": "United States",
+   "id": 7,
+   "t_en": "Trump officials warn US companies of China risks amid Nvidia scandal",
+   "x_en": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deterior"
   },
   {
-   "t": "Израиль заявил, что впервые будет добиваться смертной казни против палестинца",
-   "x": "Израильская военная прокуратура сообщила семье израильтянина, убитого палестинцем в сентябре, что она добивается смертной казни для предполагаемого стрелка, заявили в воскресенье военные, что станет первым применением приговора в отношении палестинца.",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 64,
-   "ten": 95,
-   "ago": 8,
-   "s": [
-    "France 24"
-   ],
-   "u": "https://www.france24.com/en/video/20261130-israel-says-it-will-seek-death-penalty-against-palestinian-for-first-time",
-   "img": "https://s.france24.com/media/display/b75c76d4-eccf-11f1-8a8f-2196f73d5710/w:1024/p:16x9/EN-20261130-153203-153337-CS.jpg",
-   "img_src": "France 24",
-   "fresh": true,
-   "n": 1,
-   "lat": 32.23,
-   "lon": 35.44,
-   "place": "Западный берег",
-   "place_en": "West Bank",
-   "id": 24,
-   "t_en": "Israel says it will seek death penalty against Palestinian for first time",
-   "x_en": "The Israeli military prosecution informed the family of an Israeli killed by a Palestinian in September that it was seeking the death penalty for the alleged shooter, the military said Sunday, which would be the first ever use of the sentence against a Palesti"
-  },
-  {
-   "t": "Мощное землетрясение на Аляске вызвало краткое предупреждение о цунами",
-   "x": "Землетрясение в Беринговом море стало тревожным сигналом для цепи Алеутских островов, где проживает несколько тысяч человек.",
-   "r": "Ближний Восток",
-   "c": "Природа",
-   "imp": 64,
-   "ten": 93,
-   "ago": 94,
-   "s": [
-    "BBC",
-    "The Guardian"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3e0a/live/cc649670-eca1-11f1-b49d-d3d9eece4b14.jpg",
-   "img_src": "BBC",
-   "fresh": false,
-   "n": 2,
-   "lat": 34.09,
-   "lon": -118.54,
-   "place": "Лос-Анджелес",
-   "place_en": "Los Angeles",
-   "id": 25,
-   "t_en": "Powerful Alaska earthquake prompts brief tsunami warning",
-   "x_en": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live."
-  },
-  {
-   "t": "Пакистан выражает соболезнования в связи со взрывом в афганской школе и заявляет, что терроризм остается «общей угрозой»",
-   "x": "Министерство иностранных дел (FO) в понедельник выразило соболезнования в связи с погибшими и ранеными в результате взрыва возле школы на востоке Афганистана в минувшие выходные, заявив, что терроризм «остается общей и растущей угрозой» для народов обеих стран.",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 63,
-   "ten": 95,
-   "ago": 15,
-   "s": [
-    "Dawn"
-   ],
-   "u": "https://www.dawn.com/news/2048142/pakistan-offers-condolences-after-afghan-school-explosion-says-terrorism-remains-common-threat",
-   "img": "https://i.dawn.com/large/2026/03/18181528c6588b4.webp",
-   "img_src": "Dawn",
-   "fresh": true,
-   "n": 1,
-   "lat": 33.89,
-   "lon": 68.29,
-   "place": "Афганистан",
-   "place_en": "Afghanistan",
-   "id": 26,
-   "t_en": "Pakistan offers condolences after Afghan school explosion, says terrorism remains 'common threat'",
-   "x_en": "The Foreign Office (FO) on Monday expressed condolences at the lives lost and injuries sustained in an explosion near a school in eastern Afghanistan over the weekend, saying that terrorism “remains a common and growing threat” to the people of both countries."
-  },
-  {
-   "t": "Работы Пикассо и Миро, найденные в результате скандала с 1MDB в Малайзии, выставлены на обозрение",
-   "x": "Четыре произведения искусства, связанные с массовым разграблением малайзийского фонда 1MDB, теперь демонстрируются, демонстрируя усилия по возвращению активов после одного из крупнейших финансовых скандалов в мире.",
+   "t": "Former RFK Jr adviser Sara Brenner named acting FDA commissioner",
+   "x": "She recently served as the department’s principal deputy commissioner before becoming a senior counselor to RFK Jr Sara Brenner, a self-described “Maha Mom” with ties to health secretary Robert F Kennedy Jr, has been named the temporary chair of the Food and D",
    "r": "Америка",
    "c": "Общее",
-   "imp": 62,
-   "ten": 29,
-   "ago": 138,
+   "imp": 73,
+   "ten": 40,
+   "ago": 160,
    "s": [
-    "ABC News",
-    "CNA",
+    "The Guardian",
+    "Times of India",
+    "Reuters",
     "AP"
    ],
-   "u": "https://abcnews.com/International/wireStory/picasso-mir-artworks-recovered-malaysias-1mdb-scandal-display-138526019",
-   "img": "https://s.abcnews.com/images/International/wirestory_4e1e6834a69d693717d6599dabbcef78_16x9_1600.jpg",
-   "img_src": "ABC News",
+   "u": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
+   "img": "https://i.guim.co.uk/img/media/6f14ce05a6fd293ed1facfe073136eb6ad568aa3/229_0_5501_4401/master/5501.jpg?width=700&quality=85&auto=format&fit=max&s=198534f076ac04bcb9e7c66dc0441c29",
+   "img_src": "The Guardian",
    "fresh": false,
-   "n": 3,
-   "lat": 4.0,
-   "lon": 101.69,
-   "place": "Малайзия",
-   "place_en": "Malaysia",
-   "id": 27,
-   "t_en": "Picasso, Miró artworks recovered in Malaysia's 1MDB scandal go on display",
-   "x_en": "Four works of art linked to the massive looting of Malaysia's 1MDB fund are now on display, showcasing efforts to recover assets from one of the world's largest financial scandals"
+   "n": 4,
+   "lat": 39.34,
+   "lon": -99.35,
+   "place": "США",
+   "place_en": "United States",
+   "id": 8,
+   "t_en": "Former RFK Jr adviser Sara Brenner named acting FDA commissioner",
+   "x_en": "She recently served as the department’s principal deputy commissioner before becoming a senior counselor to RFK Jr Sara Brenner, a self-described “Maha Mom” with ties to health secretary Robert F Kennedy Jr, has been named the temporary chair of the Food and D"
   },
   {
-   "t": "Три вопроса, которые стоят перед Дженсеном Хуангом из Nvidia, когда он выступает перед Конгрессом",
-   "x": "Восстановленному руководителю компании по производству ИИ-чипов законодатели США будут допрашивать за закрытыми дверями.",
+   "t": "Spain after Sanchez: How far will Europe swing to the right?",
+   "x": "Will the pendulum swing in Spain reverberate through the entire continent? Out with the Socialist-led coalition of Pedro Sanchez, in with the conservatives who are on board to form a government with the far-right, a first since the end of the Franco dictatorsh",
+   "r": "Европа",
+   "c": "Политика",
+   "imp": 70,
+   "ten": 40,
+   "ago": 70,
+   "s": [
+    "France 24",
+    "NYT",
+    "Washington Post"
+   ],
+   "u": "https://www.france24.com/en/tv-shows/the-debate/20261130-spain-after-sanchez-how-far-will-europe-swing-to-the-right",
+   "img": "https://s.france24.com/media/display/ef327462-ecef-11f1-9317-2196f73d5710/w:1024/p:16x9/2026-11-30T184016Z-679340585-RC2IYOAQ9HDI-RTRMADP-3-SPAIN-ELECTION-PROTEST.jpg",
+   "img_src": "France 24",
+   "fresh": false,
+   "n": 3,
+   "lat": 40.33,
+   "lon": -2.27,
+   "place": "Испания",
+   "place_en": "Spain",
+   "id": 9,
+   "t_en": "Spain after Sanchez: How far will Europe swing to the right?",
+   "x_en": "Will the pendulum swing in Spain reverberate through the entire continent? Out with the Socialist-led coalition of Pedro Sanchez, in with the conservatives who are on board to form a government with the far-right, a first since the end of the Franco dictatorsh"
+  },
+  {
+   "t": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
+   "x": "German Chancellor Friedrich Merz on Monday urged Kyiv not to widen the conflict geographically following recent Ukrainian strikes on Russian vessels in the Baltic Sea and off the coast of Libya. While reaffirming Germany’s military support for Ukraine, Merz st",
+   "r": "Европа",
+   "c": "Конфликты",
+   "imp": 70,
+   "ten": 89,
+   "ago": 145,
+   "s": [
+    "France 24",
+    "NYT",
+    "Kyiv Independent"
+   ],
+   "u": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
+   "img": "https://s.france24.com/media/display/a0da927a-ed05-11f1-8e57-2196f73d5710/w:1024/p:16x9/AP26334352666729.jpg",
+   "img_src": "France 24",
+   "fresh": false,
+   "n": 3,
+   "lat": 50.28,
+   "lon": 11.45,
+   "place": "Германия",
+   "place_en": "Germany",
+   "id": 10,
+   "t_en": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
+   "x_en": "German Chancellor Friedrich Merz on Monday urged Kyiv not to widen the conflict geographically following recent Ukrainian strikes on Russian vessels in the Baltic Sea and off the coast of Libya. While reaffirming Germany’s military support for Ukraine, Merz st"
+  },
+  {
+   "t": "Estonia's border shutdown with Russia poses dilemma for families",
+   "x": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+   "r": "Европа",
+   "c": "Конфликты",
+   "imp": 69,
+   "ten": 48,
+   "ago": 228,
+   "s": [
+    "BBC",
+    "Al Jazeera",
+    "Kyiv Independent",
+    "The Hindu"
+   ],
+   "u": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg",
+   "img_src": "BBC",
+   "fresh": false,
+   "n": 4,
+   "lat": 58.74,
+   "lon": 26.31,
+   "place": "Эстония",
+   "place_en": "Estonia",
+   "id": 11,
+   "t_en": "Estonia's border shutdown with Russia poses dilemma for families",
+   "x_en": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns."
+  },
+  {
+   "t": "China hosts Taiwan opposition after election setback and repeats call for ‘reunification’",
+   "x": "The Kuomintang, which traditionally favors close ties with China, lost five cities and counties to Taiwan's ruling Democratic ​Progressive Party.",
+   "r": "Азия",
+   "c": "Политика",
+   "imp": 68,
+   "ten": 40,
+   "ago": 4,
+   "s": [
+    "Japan Times",
+    "Reuters"
+   ],
+   "u": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/china-taiwan-opposition-reunification/",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/thumbs/400x400/576841.jpg",
+   "img_src": "Japan Times",
+   "fresh": true,
+   "n": 2,
+   "lat": 35.15,
+   "lon": 101.88,
+   "place": "Китай",
+   "place_en": "China",
+   "id": 12,
+   "t_en": "China hosts Taiwan opposition after election setback and repeats call for ‘reunification’",
+   "x_en": "The Kuomintang, which traditionally favors close ties with China, lost five cities and counties to Taiwan's ruling Democratic ​Progressive Party."
+  },
+  {
+   "t": "Nvidia names new compliance chief role reporting to Jensen Huang",
+   "x": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
    "r": "Америка",
    "c": "Наука",
-   "imp": 62,
-   "ten": 37,
-   "ago": 146,
+   "imp": 68,
+   "ten": 40,
+   "ago": 87,
+   "s": [
+    "CNBC",
+    "Euronews",
+    "The Hindu"
+   ],
+   "u": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
+   "img": "https://images.euronews.com/articles/stories/10/01/47/25/696x392_cmsv2_3f83140a-c725-5337-ae22-654c5e4d2e74-10014725.jpg",
+   "img_src": "Euronews",
+   "fresh": false,
+   "n": 3,
+   "lat": 39.4,
+   "lon": -97.55,
+   "place": "США",
+   "place_en": "United States",
+   "id": 13,
+   "t_en": "Nvidia names new compliance chief role reporting to Jensen Huang",
+   "x_en": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control."
+  },
+  {
+   "t": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+   "x": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+   "r": "Америка",
+   "c": "Общее",
+   "imp": 68,
+   "ten": 53,
+   "ago": 250,
+   "s": [
+    "BBC",
+    "Al Jazeera",
+    "France 24",
+    "Euronews"
+   ],
+   "u": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2025/live/80463340-ec27-11f1-99a1-253766e7ad8b.jpg",
+   "img_src": "BBC",
+   "fresh": false,
+   "n": 4,
+   "lat": -33.0,
+   "lon": -70.55,
+   "place": "Чили",
+   "place_en": "Chile",
+   "id": 14,
+   "t_en": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+   "x_en": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old."
+  },
+  {
+   "t": "Trump’s threats have united Canada like never before, former prime ministers say",
+   "x": "Former Canadian Prime Ministers Stephen Harper and Jean Chrétien say they have never seen Canada so united",
+   "r": "Америка",
+   "c": "Общее",
+   "imp": 67,
+   "ten": 57,
+   "ago": 25,
+   "s": [
+    "ABC News",
+    "The Hindu"
+   ],
+   "u": "https://abcnews.com/International/wireStory/trumps-threats-united-canada-former-prime-ministers-138554206",
+   "img": "https://s.abcnews.com/images/US/wirestory_510dc5f284f92d3cf8f0c4d6cbbddf12_16x9_1600.jpg",
+   "img_src": "ABC News",
+   "fresh": true,
+   "n": 2,
+   "lat": 56.93,
+   "lon": -95.13,
+   "place": "Канада",
+   "place_en": "Canada",
+   "id": 15,
+   "t_en": "Trump’s threats have united Canada like never before, former prime ministers say",
+   "x_en": "Former Canadian Prime Ministers Stephen Harper and Jean Chrétien say they have never seen Canada so united"
+  },
+  {
+   "t": "Six missing and 15 injured after ship carrying gas cylinders explodes in Colombia",
+   "x": "Video footage circulating on social media shows a large fire and thick black smoke billowing from the ship.",
+   "r": "Америка",
+   "c": "Общее",
+   "imp": 66,
+   "ten": 53,
+   "ago": 287,
+   "s": [
+    "Euronews",
+    "ABC News",
+    "Times of India",
+    "The Hindu"
+   ],
+   "u": "https://www.euronews.com/2026/11/30/six-missing-and-15-injured-after-ship-carrying-gas-cylinders-explodes-in-colombia",
+   "img": "https://images.euronews.com/articles/stories/10/01/46/83/696x392_cmsv2_f4ff7d93-cfde-5327-8728-31dc4f1b85e8-10014683.jpg",
+   "img_src": "Euronews",
+   "fresh": false,
+   "n": 4,
+   "lat": 4.67,
+   "lon": -75.28,
+   "place": "Колумбия",
+   "place_en": "Colombia",
+   "id": 16,
+   "t_en": "Six missing and 15 injured after ship carrying gas cylinders explodes in Colombia",
+   "x_en": "Video footage circulating on social media shows a large fire and thick black smoke billowing from the ship."
+  },
+  {
+   "t": "Canadian government says it was targeted by 'AI-enabled' cyberattack",
+   "x": "The disclosures follow an AI-assisted attack on the European Commission, highlighting a growing threat to public institutions as attackers use the technology to find and exploit security weaknesses faster.",
+   "r": "Европа",
+   "c": "Наука",
+   "imp": 63,
+   "ten": 80,
+   "ago": 92,
+   "s": [
+    "Euronews",
+    "AP"
+   ],
+   "u": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
+   "img": "https://images.euronews.com/articles/stories/10/01/46/98/696x392_cmsv2_bc232d01-5d3e-52d9-aa98-aedfe9c0d010-10014698.jpg",
+   "img_src": "Euronews",
+   "fresh": false,
+   "n": 2,
+   "lat": 57.32,
+   "lon": -96.24,
+   "place": "Канада",
+   "place_en": "Canada",
+   "id": 17,
+   "t_en": "Canadian government says it was targeted by 'AI-enabled' cyberattack",
+   "x_en": "The disclosures follow an AI-assisted attack on the European Commission, highlighting a growing threat to public institutions as attackers use the technology to find and exploit security weaknesses faster."
+  },
+  {
+   "t": "Will exiled Sheikh Hasina return to Bangladesh in December?",
+   "x": "Hasina has said she plans to return to Bangladesh, despite being sentenced to death and Dhaka insisting that the ousted prime minister be extradited to face justice. Political violence has spiked amid the standoff.",
+   "r": "Азия",
+   "c": "Политика",
+   "imp": 63,
+   "ten": 57,
+   "ago": 177,
+   "s": [
+    "DW",
+    "CNA",
+    "Reuters"
+   ],
+   "u": "https://www.dw.com/en/will-exiled-sheikh-hasina-return-to-bangladesh-in-december/a-80098599?maca=en-rss-en-world-4025-rdf",
+   "img": "https://dam.mediacorp.sg/image/upload/s--uSRXkAW8--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-01T025525Z_2_LYNXMPEMB026O_RTROPTP_3_SECURITY-MUNICH.JPG?itok=ollVnJDh",
+   "img_src": "CNA",
+   "fresh": false,
+   "n": 3,
+   "lat": 23.19,
+   "lon": 90.72,
+   "place": "Бангладеш",
+   "place_en": "Bangladesh",
+   "id": 18,
+   "t_en": "Will exiled Sheikh Hasina return to Bangladesh in December?",
+   "x_en": "Hasina has said she plans to return to Bangladesh, despite being sentenced to death and Dhaka insisting that the ousted prime minister be extradited to face justice. Political violence has spiked amid the standoff."
+  },
+  {
+   "t": "European far-right leaders cheer Spain's swing away from socialists",
+   "x": "Italian Prime Minister Giorgia Meloni on Monday hailed the success of the right and far-right in Spain's election, saying it would strengthen ties with Italy. Meloni was one of several far-right leaders congratulating Popular Party leader Alberto Nunez Feijoo ",
+   "r": "Европа",
+   "c": "Политика",
+   "imp": 63,
+   "ten": 44,
+   "ago": 331,
+   "s": [
+    "France 24",
+    "ABC News",
+    "Fox News",
+    "AP"
+   ],
+   "u": "https://www.france24.com/en/european-far-right-leaders-cheer-spain-s-swing-away-from-socialists",
+   "img": "https://s.france24.com/media/display/6bbcbd2e-ecfc-11f1-9384-2196f73d5710/w:1024/p:16x9/EN-20261130-210337-210738-CS.jpg",
+   "img_src": "France 24",
+   "fresh": false,
+   "n": 4,
+   "lat": 39.89,
+   "lon": -4.52,
+   "place": "Испания",
+   "place_en": "Spain",
+   "id": 19,
+   "t_en": "European far-right leaders cheer Spain's swing away from socialists",
+   "x_en": "Italian Prime Minister Giorgia Meloni on Monday hailed the success of the right and far-right in Spain's election, saying it would strengthen ties with Italy. Meloni was one of several far-right leaders congratulating Popular Party leader Alberto Nunez Feijoo "
+  },
+  {
+   "t": "ASEAN's Myanmar opening collides with ICJ genocide ruling",
+   "x": "",
+   "r": "Азия",
+   "c": "Общее",
+   "imp": 61,
+   "ten": 66,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/opinion/asean-s-myanmar-opening-collides-with-icj-genocide-ruling",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F6%2F6%2F7%2F13497662-2-eng-GB%2F227415c9e809-2026-11-19T130452Z_800899831_RC20ROA9DTCV_RTRMADP_3_MYANMAR-ROHINGYA-WORLD-COURT.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 52.15,
+   "lon": 3.99,
+   "place": "Гаага",
+   "place_en": "The Hague",
+   "id": 20,
+   "t_en": "ASEAN's Myanmar opening collides with ICJ genocide ruling",
+   "x_en": ""
+  },
+  {
+   "t": "(URGENT) Special train believed to be carrying N. Korean leader arrives in Beijing",
+   "x": "(END)",
+   "r": "Азия",
+   "c": "Общее",
+   "imp": 61,
+   "ten": 40,
+   "ago": 6,
+   "s": [
+    "Yonhap"
+   ],
+   "u": "https://en.yna.co.kr/view/AEN20261201007300315",
+   "img": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+   "img_src": "Yonhap",
+   "fresh": true,
+   "n": 1,
+   "lat": 39.99,
+   "lon": 116.57,
+   "place": "Пекин",
+   "place_en": "Beijing",
+   "id": 21,
+   "t_en": "(URGENT) Special train believed to be carrying N. Korean leader arrives in Beijing",
+   "x_en": "(END)"
+  },
+  {
+   "t": "Los Angeles braces for 'life-threatening' storms and flash floods",
+   "x": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+   "r": "Мир",
+   "c": "Природа",
+   "imp": 61,
+   "ten": 71,
+   "ago": 230,
    "s": [
     "BBC",
     "The Hindu",
     "AP"
    ],
-   "u": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg",
+   "u": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4493/live/d4b509d0-ed10-11f1-a32f-214c4e6a6a34.jpg",
    "img_src": "BBC",
    "fresh": false,
    "n": 3,
-   "lat": 40.14,
-   "lon": -98.14,
-   "place": "США",
-   "place_en": "United States",
-   "id": 28,
-   "t_en": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-   "x_en": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
-  },
-  {
-   "t": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones",
-   "x": "В последние месяцы Россия и Украина активизировали свои воздушные удары.",
-   "r": "Европа",
-   "c": "Конфликты",
-   "imp": 61,
-   "ten": 95,
-   "ago": 285,
-   "s": [
-    "ABC News",
-    "Kyiv Independent",
-    "The Hindu"
-   ],
-   "u": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552",
-   "img": "https://s.abcnews.com/images/International/wirestory_7402f1781700ef73454a2042c18c89ea_16x9_1600.jpg",
-   "img_src": "ABC News",
-   "fresh": false,
-   "n": 3,
-   "lat": 55.89,
-   "lon": 38.02,
-   "place": "Москва",
-   "place_en": "Moscow",
-   "id": 29,
-   "t_en": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones",
-   "x_en": "Russia and Ukraine have escalated their aerial strikes in recent months."
+   "lat": 34.1,
+   "lon": -118.1,
+   "place": "Лос-Анджелес",
+   "place_en": "Los Angeles",
+   "id": 22,
+   "t_en": "Los Angeles braces for 'life-threatening' storms and flash floods",
+   "x_en": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves."
   },
   {
    "t": "Атомные электростанции в Японии сталкиваются с риском утечки данных",
@@ -956,100 +762,275 @@
    "lon": 138.09,
    "place": "Япония",
    "place_en": "Japan",
-   "id": 30,
+   "id": 23,
    "t_en": "Nuclear power plants in Japan face risk of data breaches",
    "x_en": ""
   },
   {
-   "t": "Крайне правая Vox обещает стать «решающей силой» в будущем Испании, когда Санчес уйдет в отставку",
-   "x": "Лидер партии ссылается на национальный приоритет и политику «ремиграции», готовясь к ключевой роли в формировании следующего правительства. Поражение Санчеса является последним этапом головокружительного падения левоцентристов в ЕС Всеобщие выборы в Испании: полные результаты Европа жива – последние новости",
+   "t": "Japan targets February launch for delayed small-satellite rocket",
+   "x": "",
+   "r": "Азия",
+   "c": "Наука",
+   "imp": 60,
+   "ten": 57,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-targets-february-launch-for-delayed-small-satellite-rocket",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F3%2F0%2F7%2F4%2F13514703-1-eng-GB%2F09b0eefdb442-20261130N-JAXA-Epsilon-S.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 35.42,
+   "lon": 138.53,
+   "place": "Япония",
+   "place_en": "Japan",
+   "id": 24,
+   "t_en": "Japan targets February launch for delayed small-satellite rocket",
+   "x_en": ""
+  },
+  {
+   "t": "ICC to carry out mandate 'whatever the challenges': US-sanctioned president",
+   "x": "",
+   "r": "Америка",
+   "c": "Политика",
+   "imp": 60,
+   "ten": 57,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/politics/international-relations/icc-to-carry-out-mandate-whatever-the-challenges-us-sanctioned-president",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F4%2F0%2F6%2F13516047-1-eng-GB%2F4527355f774e-20261130N-ICC-Akane.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 52.37,
+   "lon": 4.48,
+   "place": "Гаага",
+   "place_en": "The Hague",
+   "id": 25,
+   "t_en": "ICC to carry out mandate 'whatever the challenges': US-sanctioned president",
+   "x_en": ""
+  },
+  {
+   "t": "Japan bets on 8 yearly H3 rocket launches, but SpaceX is still far ahead",
+   "x": "",
+   "r": "Азия",
+   "c": "Общее",
+   "imp": 60,
+   "ten": 57,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-bets-on-8-yearly-h3-rocket-launches-but-spacex-is-still-far-ahead",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F2%2F4%2F5%2F13515427-1-eng-GB%2F010564664229-20261130N-H3-rocket.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 36.75,
+   "lon": 139.1,
+   "place": "Япония",
+   "place_en": "Japan",
+   "id": 26,
+   "t_en": "Japan bets on 8 yearly H3 rocket launches, but SpaceX is still far ahead",
+   "x_en": ""
+  },
+  {
+   "t": "Live: Zelensky discusses 'concrete' security guarantees with top NATO commander",
+   "x": "Ukrainian President Volodymyr Zelensky said Monday he discussed \"concrete options\" for security guarantees with a top NATO commander in the push to end the war with Russia. Zelensky has stressed that any peace deal must include security guarantees from partner",
    "r": "Европа",
    "c": "Политика",
    "imp": 60,
-   "ten": 40,
-   "ago": 62,
+   "ten": 38,
+   "ago": 176,
    "s": [
-    "The Guardian",
-    "NYT"
-   ],
-   "u": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
-   "img": "https://i.guim.co.uk/img/media/708fb90977d3de9086cad9415cb18cc1d35aefad/2165_1173_1129_903/master/1129.jpg?width=700&quality=85&auto=format&fit=max&s=088869f40052b1f4cb022c05c67e5578",
-   "img_src": "The Guardian",
-   "fresh": false,
-   "n": 2,
-   "lat": 41.48,
-   "lon": -3.94,
-   "place": "Испания",
-   "place_en": "Spain",
-   "id": 31,
-   "t_en": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
-   "x_en": "Party leader cites national priority and ‘remigration’ policies as it prepares for key role in formation of next government Sánchez’s defeat is latest stage of centre left’s vertiginous fall across EU Spanish general election: full results Europe live – latest"
-  },
-  {
-   "t": "Крайне правые в Испании видят роль у власти впервые за 51 год",
-   "x": "Народная партия Испании и крайне правая партия Vox могут получить большинство мест, если согласятся на создание коалиции.",
-   "r": "Европа",
-   "c": "Общее",
-   "imp": 59,
-   "ten": 36,
-   "ago": 61,
-   "s": [
-    "BBC",
+    "France 24",
+    "Kyiv Independent",
     "Reuters"
    ],
-   "u": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8ef7/live/e898f4a0-ec90-11f1-99a1-253766e7ad8b.png",
-   "img_src": "BBC",
+   "u": "https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes",
+   "img": "https://s.france24.com/media/display/05e35da6-ed32-11f1-8f61-2196f73d5710/w:1024/p:16x9/AP26325402031382.jpg",
+   "img_src": "France 24",
    "fresh": false,
-   "n": 2,
-   "lat": 39.95,
-   "lon": -3.09,
-   "place": "Испания",
-   "place_en": "Spain",
-   "id": 32,
-   "t_en": "Spain's far right eyeing role in power for first time in 51 years",
-   "x_en": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition."
+   "n": 4,
+   "lat": 50.58,
+   "lon": 4.39,
+   "place": "Брюссель",
+   "place_en": "Brussels",
+   "id": 27,
+   "t_en": "Live: Zelensky discusses 'concrete' security guarantees with top NATO commander",
+   "x_en": "Ukrainian President Volodymyr Zelensky said Monday he discussed \"concrete options\" for security guarantees with a top NATO commander in the push to end the war with Russia. Zelensky has stressed that any peace deal must include security guarantees from partner"
   },
   {
-   "t": "В Индии грузовик врезался в автобус, 26 человек погибли и 12 получили ранения",
-   "x": "В Мадхья-Прадеше, Индия, грузовик столкнулся с пассажирским автобусом, в результате чего по меньшей мере 26 человек погибли и еще десяток получили ранения.",
-   "r": "Азия",
+   "t": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+   "x": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
+   "r": "Европа",
+   "c": "Политика",
+   "imp": 59,
+   "ten": 40,
+   "ago": 191,
+   "s": [
+    "NYT",
+    "Washington Post",
+    "Politico EU"
+   ],
+   "u": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+   "img": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-spain-election-zhfc/28int-spain-election-zhfc-mediumSquareAt3X.jpg",
+   "img_src": "NYT",
+   "fresh": false,
+   "n": 4,
+   "lat": 40.16,
+   "lon": -3.3,
+   "place": "Испания",
+   "place_en": "Spain",
+   "id": 28,
+   "t_en": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+   "x_en": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday."
+  },
+  {
+   "t": "Israel approves limited deployment of international force in Gaza",
+   "x": "The move follows Jared Kushner's warning that Israel was trending toward “global-pariah status.”",
+   "r": "Ближний Восток",
    "c": "Конфликты",
    "imp": 59,
-   "ten": 83,
-   "ago": 289,
+   "ten": 46,
+   "ago": 208,
    "s": [
-    "ABC News",
-    "Dawn",
-    "AP"
+    "Washington Post",
+    "CBS News",
+    "Dawn"
    ],
-   "u": "https://abcnews.com/International/wireStory/truck-slams-bus-india-killing-26-injuring-12-138526036",
-   "img": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
-   "img_src": "ABC News",
+   "u": "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
+   "img": "https://i.dawn.com/large/2026/12/01025627c0ab65b.webp",
+   "img_src": "Dawn",
    "fresh": false,
    "n": 3,
-   "lat": 22.01,
-   "lon": 80.07,
-   "place": "Индия",
-   "place_en": "India",
-   "id": 33,
-   "t_en": "A truck slams into a bus in India, killing 26 and injuring 12",
-   "x_en": "A truck has collided with a passenger bus in Madhya Pradesh, India, killing at least 26 people and injuring a dozen others"
+   "lat": 31.34,
+   "lon": 34.66,
+   "place": "Газа",
+   "place_en": "Gaza",
+   "id": 29,
+   "t_en": "Israel approves limited deployment of international force in Gaza",
+   "x_en": "The move follows Jared Kushner's warning that Israel was trending toward “global-pariah status.”"
   },
   {
-   "t": "ЭКСКЛЮЗИВ: Перегруженные киберфирмы отвергают жертв хакерских атак из-за роста атак с использованием искусственного интеллекта",
-   "x": "Рейтер",
-   "r": "Мир",
-   "c": "Наука",
-   "imp": 58,
-   "ten": 57,
-   "ago": 11,
+   "t": "Top Vietnam court commutes 'thousands' of death sentences: State media",
+   "x": "Vietnam has never made public the number of people it puts to death, and the announcement effectively acknowledges that it had thousands of people on death row.",
+   "r": "Азия",
+   "c": "Политика",
+   "imp": 59,
+   "ten": 74,
+   "ago": 266,
    "s": [
-    "Reuters"
+    "CNA",
+    "Dawn",
+    "The Hindu"
    ],
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFJUXpwRDBWSmw1UHFPTTAtMEFPdjhNeUhIT3hvb3MyVTB6YTIzdm81Z1Q4VE10Ui1ZeHlVWkM5dzgxRjJ5ZXRfZVhGVXdLNkhwWDNFOWZfQlFVczNQR3RtT21WSkVWc2tNV3NiV3pqZ1FYZXVFX3did190QmV5MmdYa09jMkpmMkJabXhEbThlQktGMnAxMjhjMnFJMHhOU1oycnhtWFE5amR1dnhIcTZXZw?oc=5",
-   "img": "",
-   "img_src": "",
+   "u": "https://www.channelnewsasia.com/asia/vietnam-top-court-commute-death-sentence-thousands-6592861",
+   "img": "https://dam.mediacorp.sg/image/upload/s--ljmnhI1V--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-08-20T033446Z_1_LYNXMPEM7J062_RTROPTP_3_TRAVEL-CM-HANOI.JPG?itok=zwEPQcWL",
+   "img_src": "CNA",
+   "fresh": false,
+   "n": 3,
+   "lat": 15.28,
+   "lon": 106.27,
+   "place": "Вьетнам",
+   "place_en": "Vietnam",
+   "id": 30,
+   "t_en": "Top Vietnam court commutes 'thousands' of death sentences: State media",
+   "x_en": "Vietnam has never made public the number of people it puts to death, and the announcement effectively acknowledges that it had thousands of people on death row."
+  },
+  {
+   "t": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+   "x": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
+   "r": "Азия",
+   "c": "Политика",
+   "imp": 59,
+   "ten": 73,
+   "ago": 702,
+   "s": [
+    "NPR",
+    "ABC News",
+    "CNA",
+    "The Hindu"
+   ],
+   "u": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6977x4652+0+0/resize/6977x4652!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbc%2Fea%2F0f7862d44168890dd977c64ea7a9%2Fap26330282228009.jpg",
+   "img_src": "NPR",
+   "fresh": false,
+   "n": 4,
+   "lat": -2.57,
+   "lon": 119.25,
+   "place": "Индонезия",
+   "place_en": "Indonesia",
+   "id": 31,
+   "t_en": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+   "x_en": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office."
+  },
+  {
+   "t": "Japan's top companies form nuclear fusion alliance for faster development",
+   "x": "",
+   "r": "Азия",
+   "c": "Общее",
+   "imp": 58,
+   "ten": 48,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/business/energy/japan-s-top-companies-form-nuclear-fusion-alliance-for-faster-development",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F3%2F2%2F1%2F13511232-1-eng-GB%2Fbc1bee3f789a-bb.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 36.28,
+   "lon": 137.7,
+   "place": "Япония",
+   "place_en": "Japan",
+   "id": 32,
+   "t_en": "Japan's top companies form nuclear fusion alliance for faster development",
+   "x_en": ""
+  },
+  {
+   "t": "Hong Kong exchange to delist China Evergrande EV unit over missing earnings",
+   "x": "",
+   "r": "Азия",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/business/markets/china-debt-crunch/hong-kong-exchange-to-delist-china-evergrande-ev-unit-over-missing-earnings",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F4%2F9%2F7%2F13507949-2-eng-GB%2Fbba35c6a69fa-photo_SXM2026112800002315.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 21.41,
+   "lon": 113.85,
+   "place": "Гонконг",
+   "place_en": "Hong Kong",
+   "id": 33,
+   "t_en": "Hong Kong exchange to delist China Evergrande EV unit over missing earnings",
+   "x_en": ""
+  },
+  {
+   "t": "From family noodle stall to three Michelin stars",
+   "x": "",
+   "r": "Мир",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/life-arts/life/eat-drink/from-family-noodle-stall-to-three-michelin-stars",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F1%2F4%2F2%2F13492418-2-eng-GB%2F7539b7525a01-Kelvin-Lee-head-chef-of-Ze-n__pls-credit-Mavis-Teo.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
    "fresh": true,
    "n": 1,
    "lat": null,
@@ -1057,83 +1038,11 @@
    "place": "",
    "place_en": "",
    "id": 34,
-   "t_en": "EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-   "x_en": "Reuters"
+   "t_en": "From family noodle stall to three Michelin stars",
+   "x_en": ""
   },
   {
-   "t": "Бёрнэм сообщил комитету по связям, что кибератака на DWP была «обеспечена искусственным интеллектом» – британская политика в прямом эфире",
-   "x": "Премьер-министр впервые отвечает на вопросы комитета по внутренним и глобальным проблемам. Энди Бернхэм будет использовать свое дебютное выступление перед комитетом по связям с палатой общин сегодня днем, чтобы выразить обеспокоенность по поводу скорости, с которой развиваются передовые технологии искусственного интеллекта.",
-   "r": "Европа",
-   "c": "Конфликты",
-   "imp": 58,
-   "ten": 57,
-   "ago": 11,
-   "s": [
-    "The Guardian"
-   ],
-   "u": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
-   "img": "https://i.guim.co.uk/img/media/f759063bb994a73d19d0d75247471dbcc3b72c83/293_0_1349_1080/master/1349.jpg?width=700&quality=85&auto=format&fit=max&s=8b1bb268fb6d03de86d81adc428cc93b",
-   "img_src": "The Guardian",
-   "fresh": true,
-   "n": 1,
-   "lat": 55.04,
-   "lon": -3.02,
-   "place": "Великобритания",
-   "place_en": "United Kingdom",
-   "id": 35,
-   "t_en": "Burnham tells liaison committee cyber-attack on DWP was ‘enabled by AI’ – UK politics live",
-   "x_en": "PM is answering committee questions on domestic and global challenges for first time Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence tech"
-  },
-  {
-   "t": "‘Nothing has changed’: Kulgam siege challenges India’s claims of normalcy in Kashmir",
-   "x": "Отправлено участником MEE в понедельник, 30.11.2026 - 09:25 Индия заявила, что «последний» местный боец ​​в долине был убит, поскольку более 1000 военнослужащих блокировали несколько деревень Индийский солдат обыскивает пешехода, направлявшегося на молитву в деревне Лару",
-   "r": "Азия",
-   "c": "Конфликты",
-   "imp": 58,
-   "ten": 66,
-   "ago": 19,
-   "s": [
-    "Middle East Eye"
-   ],
-   "u": "https://www.middleeasteye.net/news/nothing-has-changed-kulgam-siege-challenges-indias-claims-normalcy-kashmir",
-   "img": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/An%20Indian%20security%20personnel%20frisks%20a%20pedestrian%20heading%20for%20Zuhr%20prayers%20in%20Laroo%20village%2C%20Kulgam%20district%2C%20during%20the%20seventh%20day%20of%20a%20search%20operation%2C%2017%20November%202026%20%28Zainab%20MEE%29.jpg.jpg?itok=6Y7_JdMQ",
-   "img_src": "Middle East Eye",
-   "fresh": true,
-   "n": 1,
-   "lat": 33.98,
-   "lon": 74.6,
-   "place": "Кашмир",
-   "place_en": "Kashmir",
-   "id": 36,
-   "t_en": "‘Nothing has changed’: Kulgam siege challenges India’s claims of normalcy in Kashmir",
-   "x_en": "Submitted by MEE contributor on Mon, 11/30/2026 - 09:25 India declared that the valley’s ‘last’ local fighter was killed, as more than 1,000 military personnel sealed off multiple villages An Indian soldier frisks a pedestrian heading for prayers in Laroo vill"
-  },
-  {
-   "t": "Иран угрожает вызвать «величайший экономический кризис» столетия",
-   "x": "Высокопоставленный представитель иранской службы безопасности пригрозил возмездием за любые новые удары США, которые, по его словам, окажут финансовое воздействие на каждую американскую семью.",
-   "r": "Америка",
-   "c": "Общее",
-   "imp": 58,
-   "ten": 95,
-   "ago": 51,
-   "s": [
-    "CBS News"
-   ],
-   "u": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-   "img": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/30/6e260d0f-0a3c-44e0-8490-e7b79e67511b/thumbnail/1200x630/1ab191cbbf57f77da50cc181beb64aa6/gettyimages-2279056506-1.jpg",
-   "img_src": "CBS News (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": 32.04,
-   "lon": 52.84,
-   "place": "Иран",
-   "place_en": "Iran",
-   "id": 37,
-   "t_en": "Iran threatens to inflict \"greatest economic crisis\" of century",
-   "x_en": "A top Iranian security official has threatened retaliation for any new U.S. strikes that he says would financially impact every American family."
-  },
-  {
-   "t": "Breguet и другие швейцарские часовые бренды уделяют время молодым и богатым тайцам",
+   "t": "Школа для северокорейских детей-перебежчиков проверяет южнокорейскую толерантность",
    "x": "",
    "r": "Мир",
    "c": "Общее",
@@ -1143,21 +1052,21 @@
    "s": [
     "Nikkei Asia"
    ],
-   "u": "https://asia.nikkei.com/business/business-trends/breguet-other-swiss-watch-brands-make-time-for-young-wealthy-thais",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F5%2F6%2F8%2F5%2F13495865-2-eng-GB%2Feacbe7881a62-photo_SXM2026101900004081.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "u": "https://asia.nikkei.com/business/education/a-school-for-north-korean-defector-children-tests-south-korean-tolerance",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F2%2F3%2F6%2F13496327-1-eng-GB%2Fed9ecac04ef3-classroom.png?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
    "img_src": "Nikkei Asia (og)",
    "fresh": true,
    "n": 1,
-   "lat": 47.18,
-   "lon": 6.65,
-   "place": "Швейцария",
-   "place_en": "Switzerland",
-   "id": 38,
-   "t_en": "Breguet, other Swiss watch brands make time for young, wealthy Thais",
+   "lat": 40.32,
+   "lon": 127.61,
+   "place": "КНДР",
+   "place_en": "North Korea",
+   "id": 35,
+   "t_en": "A school for North Korean defector children tests South Korean tolerance",
    "x_en": ""
   },
   {
-   "t": "Субсидии центров обработки данных в Японии призваны взвесить воздействие на местном уровне по мере роста негативной реакции",
+   "t": "Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch",
    "x": "",
    "r": "Азия",
    "c": "Общее",
@@ -1167,21 +1076,21 @@
    "s": [
     "Nikkei Asia"
    ],
-   "u": "https://asia.nikkei.com/business/technology/japan-s-data-center-subsidies-to-weigh-local-impact-as-backlash-grows",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F4%2F7%2F4%2F13504746-2-eng-GB%2F8b9948ce771f-photo_sxm2026111600003975_1024.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "u": "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-s-ev-subsidy-program-runs-dry-leaving-dealers-and-drivers-in-lurch",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F1%2F5%2F5%2F13485519-1-eng-GB%2F2c9448652743-photo_SXM2026111900012066.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
    "img_src": "Nikkei Asia (og)",
    "fresh": true,
    "n": 1,
-   "lat": 36.67,
-   "lon": 137.92,
+   "lat": 35.61,
+   "lon": 138.82,
    "place": "Япония",
    "place_en": "Japan",
-   "id": 39,
-   "t_en": "Japan's data center subsidies to weigh local impact as backlash grows",
+   "id": 36,
+   "t_en": "Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch",
    "x_en": ""
   },
   {
-   "t": "Китай нацеливается на зарубежные туристические доллары с помощью смягченных правил беспошлинной торговли и проживания",
+   "t": "Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido",
    "x": "",
    "r": "Азия",
    "c": "Общее",
@@ -1191,29 +1100,93 @@
    "s": [
     "Nikkei Asia"
    ],
-   "u": "https://asia.nikkei.com/business/travel-leisure/china-targets-overseas-tourist-dollars-with-relaxed-duty-free-lodging-rules",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F8%2F5%2F4%2F13504581-2-eng-GB%2F5f662047bcea-photo_SXM2026103000006541.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "u": "https://asia.nikkei.com/spotlight/datawatch/japan-s-tourist-boom-does-not-spread-far-from-tokyo-osaka-hokkaido",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F3%2F5%2F1%2F13481531-1-eng-GB%2F266cde06853c-dd.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
    "img_src": "Nikkei Asia (og)",
    "fresh": true,
    "n": 1,
-   "lat": 34.27,
-   "lon": 102.97,
-   "place": "Китай",
-   "place_en": "China",
+   "lat": 35.82,
+   "lon": 139.56,
+   "place": "Токио",
+   "place_en": "Tokyo",
+   "id": 37,
+   "t_en": "Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido",
+   "x_en": ""
+  },
+  {
+   "t": "Jensen Huang's China testimony, Duterte trial, Bangkok motor show",
+   "x": "",
+   "r": "Азия",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/spotlight/your-week-in-asia/jensen-huang-s-china-testimony-duterte-trial-bangkok-motor-show",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F5%2F1%2F3%2F2%2F13482315-1-eng-GB%2F8d1d59aed2d5-f4.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 13.73,
+   "lon": 100.62,
+   "place": "Бангкок",
+   "place_en": "Bangkok",
+   "id": 38,
+   "t_en": "Jensen Huang's China testimony, Duterte trial, Bangkok motor show",
+   "x_en": ""
+  },
+  {
+   "t": "'Plan B' spreads as countries hedge against great-power deals",
+   "x": "",
+   "r": "Мир",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/spotlight/comment/plan-b-spreads-as-countries-hedge-against-great-power-deals",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F6%2F4%2F3%2F13483462-1-eng-GB%2F6fa334e84865-photo_SXM2026112000005201.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 39,
+   "t_en": "'Plan B' spreads as countries hedge against great-power deals",
+   "x_en": ""
+  },
+  {
+   "t": "Japan's China imports to top $188bn in 2026, led by electronics and autos",
+   "x": "",
+   "r": "Азия",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/economy/trade/japan-s-china-imports-to-top-188bn-in-2026-led-by-electronics-and-autos",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F0%2F7%2F0%2F9%2F13509070-2-eng-GB%2Fdeb2dc17b97e-e12e86fb-47b7-4f10-9f66-092b822cf6b6.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 36.53,
+   "lon": 137.68,
+   "place": "Япония",
+   "place_en": "Japan",
    "id": 40,
-   "t_en": "China targets overseas tourist dollars with relaxed duty-free, lodging rules",
+   "t_en": "Japan's China imports to top $188bn in 2026, led by electronics and autos",
    "x_en": ""
   }
  ],
  "history": [
-  {
-   "t": 1795974350687,
-   "v": 52
-  },
-  {
-   "t": 1795994475139,
-   "v": 51
-  },
   {
    "t": 1796012400207,
    "v": 51
@@ -1221,139 +1194,143 @@
   {
    "t": 1796053611440,
    "v": 48
+  },
+  {
+   "t": 1796105471558,
+   "v": 49
   }
  ],
  "timeline": [
   {
-   "t": 1795967211440,
-   "v": 53,
-   "n": 25
+   "t": 1796019071558,
+   "v": 48,
+   "n": 27
   },
   {
-   "t": 1795970811440,
-   "v": 57,
-   "n": 21
-  },
-  {
-   "t": 1795974411440,
-   "v": 56,
-   "n": 17
-  },
-  {
-   "t": 1795978011440,
-   "v": 55,
-   "n": 16
-  },
-  {
-   "t": 1795981611440,
-   "v": 61,
-   "n": 14
-  },
-  {
-   "t": 1795985211440,
-   "v": 67,
-   "n": 19
-  },
-  {
-   "t": 1795988811440,
-   "v": 55,
-   "n": 22
-  },
-  {
-   "t": 1795992411440,
-   "v": 51,
-   "n": 24
-  },
-  {
-   "t": 1795996011440,
-   "v": 44,
+   "t": 1796022671558,
+   "v": 45,
    "n": 23
   },
   {
-   "t": 1795999611440,
-   "v": 43,
-   "n": 19
-  },
-  {
-   "t": 1796003211440,
-   "v": 47,
-   "n": 22
-  },
-  {
-   "t": 1796006811440,
-   "v": 48,
-   "n": 38
-  },
-  {
-   "t": 1796010411440,
+   "t": 1796026271558,
    "v": 51,
-   "n": 55
+   "n": 23
   },
   {
-   "t": 1796014011440,
+   "t": 1796029871558,
+   "v": 52,
+   "n": 31
+  },
+  {
+   "t": 1796033471558,
+   "v": 53,
+   "n": 37
+  },
+  {
+   "t": 1796037071558,
+   "v": 54,
+   "n": 35
+  },
+  {
+   "t": 1796040671558,
+   "v": 55,
+   "n": 31
+  },
+  {
+   "t": 1796044271558,
+   "v": 51,
+   "n": 35
+  },
+  {
+   "t": 1796047871558,
+   "v": 48,
+   "n": 41
+  },
+  {
+   "t": 1796051471558,
    "v": 47,
-   "n": 76
+   "n": 49
   },
   {
-   "t": 1796017611440,
-   "v": 46,
-   "n": 78
-  },
-  {
-   "t": 1796021211440,
-   "v": 45,
-   "n": 93
-  },
-  {
-   "t": 1796024811440,
-   "v": 46,
-   "n": 82
-  },
-  {
-   "t": 1796028411440,
+   "t": 1796055071558,
    "v": 49,
+   "n": 53
+  },
+  {
+   "t": 1796058671558,
+   "v": 49,
+   "n": 65
+  },
+  {
+   "t": 1796062271558,
+   "v": 51,
+   "n": 61
+  },
+  {
+   "t": 1796065871558,
+   "v": 51,
+   "n": 66
+  },
+  {
+   "t": 1796069471558,
+   "v": 51,
+   "n": 62
+  },
+  {
+   "t": 1796073071558,
+   "v": 47,
+   "n": 80
+  },
+  {
+   "t": 1796076671558,
+   "v": 46,
+   "n": 83
+  },
+  {
+   "t": 1796080271558,
+   "v": 46,
    "n": 91
   },
   {
-   "t": 1796032011440,
-   "v": 48,
-   "n": 90
-  },
-  {
-   "t": 1796035611440,
-   "v": 49,
-   "n": 119
-  },
-  {
-   "t": 1796039211440,
-   "v": 48,
-   "n": 123
-  },
-  {
-   "t": 1796042811440,
+   "t": 1796083871558,
    "v": 47,
-   "n": 143
+   "n": 103
   },
   {
-   "t": 1796046411440,
+   "t": 1796087471558,
+   "v": 47,
+   "n": 118
+  },
+  {
+   "t": 1796091071558,
    "v": 46,
-   "n": 156
+   "n": 131
   },
   {
-   "t": 1796050011440,
-   "v": 44,
-   "n": 187
+   "t": 1796094671558,
+   "v": 48,
+   "n": 127
   },
   {
-   "t": 1796053611440,
-   "v": 44,
-   "n": 130
+   "t": 1796098271558,
+   "v": 47,
+   "n": 116
+  },
+  {
+   "t": 1796101871558,
+   "v": 45,
+   "n": 136
+  },
+  {
+   "t": 1796105471558,
+   "v": 42,
+   "n": 95
   }
  ],
  "feeds": [
   {
    "n": "BBC",
-   "items": 24
+   "items": 27
   },
   {
    "n": "Al Jazeera",
@@ -1369,7 +1346,7 @@
   },
   {
    "n": "The Guardian",
-   "items": 28
+   "items": 29
   },
   {
    "n": "Sky News",
@@ -1381,19 +1358,19 @@
   },
   {
    "n": "UN News",
-   "items": 6
+   "items": 0
   },
   {
    "n": "CNBC",
-   "items": 28
+   "items": 30
   },
   {
    "n": "Euronews",
-   "items": 28
+   "items": 29
   },
   {
    "n": "NYT",
-   "items": 28
+   "items": 31
   },
   {
    "n": "Washington Post",
@@ -1401,7 +1378,7 @@
   },
   {
    "n": "CBS News",
-   "items": 18
+   "items": 16
   },
   {
    "n": "ABC News",
@@ -1413,11 +1390,11 @@
   },
   {
    "n": "Fox News",
-   "items": 13
+   "items": 14
   },
   {
    "n": "ABC Australia",
-   "items": 13
+   "items": 14
   },
   {
    "n": "CNA",
@@ -1429,7 +1406,7 @@
   },
   {
    "n": "Middle East Eye",
-   "items": 20
+   "items": 0
   },
   {
    "n": "Arab News",
@@ -1437,11 +1414,11 @@
   },
   {
    "n": "Africanews",
-   "items": 21
+   "items": 20
   },
   {
    "n": "Kyiv Independent",
-   "items": 14
+   "items": 15
   },
   {
    "n": "Yonhap",
@@ -1453,11 +1430,11 @@
   },
   {
    "n": "The Diplomat",
-   "items": 2
+   "items": 17
   },
   {
    "n": "Dawn",
-   "items": 25
+   "items": 26
   },
   {
    "n": "Times of India",
@@ -1485,7 +1462,9 @@
   }
  ],
  "failed": [
+  "UN News",
   "Times of Israel",
+  "Middle East Eye",
   "Arab News"
  ]
 }

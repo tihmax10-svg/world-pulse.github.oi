@@ -1,46 +1,46 @@
 {
- "updated": 1796258649247,
+ "updated": 1796347823567,
  "demo": false,
- "total_articles": 707,
+ "total_articles": 682,
  "second_delta": 0,
  "second_label": "Сглаженный индекс",
  "second_note": "среднее за последние 3 часа",
  "sources": [
   {
    "n": "BBC",
-   "v": 55
+   "v": 50
   },
   {
    "n": "Al Jazeera",
-   "v": 53
+   "v": 51
   },
   {
    "n": "DW",
-   "v": 48
+   "v": 49
   },
   {
    "n": "France 24",
-   "v": 55
+   "v": 58
   },
   {
    "n": "The Guardian",
-   "v": 47
+   "v": 49
   },
   {
    "n": "Sky News",
-   "v": 40
+   "v": 54
   },
   {
    "n": "NPR",
-   "v": 40
+   "v": 52
   },
   {
    "n": "CNBC",
-   "v": 43
+   "v": 42
   },
   {
    "n": "Euronews",
-   "v": 47
+   "v": 51
   },
   {
    "n": "NYT",
@@ -48,15 +48,15 @@
   },
   {
    "n": "Washington Post",
-   "v": 64
+   "v": 61
   },
   {
    "n": "CBS News",
-   "v": 60
+   "v": 54
   },
   {
    "n": "ABC News",
-   "v": 48
+   "v": 53
   },
   {
    "n": "CNN",
@@ -64,31 +64,27 @@
   },
   {
    "n": "Fox News",
-   "v": 68
+   "v": 72
   },
   {
    "n": "ABC Australia",
-   "v": 41
+   "v": 37
   },
   {
    "n": "CNA",
-   "v": 45
-  },
-  {
-   "n": "Middle East Eye",
-   "v": 65
-  },
-  {
-   "n": "Africanews",
    "v": 46
   },
   {
+   "n": "Africanews",
+   "v": 45
+  },
+  {
    "n": "Kyiv Independent",
-   "v": 68
+   "v": 64
   },
   {
    "n": "Yonhap",
-   "v": 39
+   "v": 41
   },
   {
    "n": "Nikkei Asia",
@@ -96,876 +92,618 @@
   },
   {
    "n": "The Diplomat",
-   "v": 41
+   "v": 45
   },
   {
    "n": "Dawn",
-   "v": 49
+   "v": 47
   },
   {
    "n": "Times of India",
-   "v": 45
+   "v": 38
   },
   {
    "n": "The Hindu",
-   "v": 54
+   "v": 53
   },
   {
    "n": "Politico EU",
-   "v": 45
+   "v": 48
   },
   {
    "n": "Japan Times",
-   "v": 49
-  },
-  {
-   "n": "Reuters",
    "v": 44
   },
   {
+   "n": "Reuters",
+   "v": 41
+  },
+  {
    "n": "AP",
-   "v": 45
+   "v": 42
   }
  ],
  "regions": [
   {
    "n": "Европа",
-   "v": 60
+   "v": 58
   },
   {
    "n": "Ближний Восток",
-   "v": 59
+   "v": 55
   },
   {
    "n": "Азия",
-   "v": 42
+   "v": 45
   },
   {
    "n": "Африка",
-   "v": 42
+   "v": 43
   },
   {
    "n": "Америка",
-   "v": 47
+   "v": 46
   }
  ],
  "events": [
   {
-   "t": "Rubio warns Ukraine war risks spreading into other countries",
-   "x": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-   "r": "Европа",
-   "c": "Конфликты",
-   "imp": 96,
-   "ten": 89,
-   "ago": 18,
+   "t": "Генеральный директор Nvidia Дженсен Хуанг дает показания перед Сенатом США: основные выводы",
+   "x": "Хуан признает факт контрабанды чипов в ходе расследования дела о предполагаемом китайском шпионаже и вмешательстве Трампа.",
+   "r": "Америка",
+   "c": "Наука",
+   "imp": 91,
+   "ten": 41,
+   "ago": 1,
+   "s": [
+    "Al Jazeera",
+    "France 24",
+    "Nikkei Asia",
+    "The Hindu",
+    "Reuters"
+   ],
+   "u": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
+   "img": "https://s.france24.com/media/display/e7d87a40-ef3d-11f1-a8b6-3d6b480227b1/w:1024/p:16x9/Nvidia-Scandal.jpg",
+   "img_src": "France 24",
+   "fresh": true,
+   "n": 6,
+   "lat": 38.37,
+   "lon": -98.37,
+   "place": "США",
+   "place_en": "United States",
+   "id": 1,
+   "t_en": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+   "x_en": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump’s intervention."
+  },
+  {
+   "t": "Что мы узнали из напряженных слушаний в Сенате по делу Дженсена Хуанга",
+   "x": "В ходе слушаний сенаторы оказывали давление на босса Nvidia по поводу сообщений о контрабанде чипов в Китай, его внебрачных связях и его восстановлении в компании.",
+   "r": "Америка",
+   "c": "Наука",
+   "imp": 91,
+   "ten": 40,
+   "ago": 1,
    "s": [
     "BBC",
+    "Euronews",
+    "Nikkei Asia",
+    "AP"
+   ],
+   "u": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/88b4/live/7d6232d0-ef6c-11f1-99a1-253766e7ad8b.jpg",
+   "img_src": "BBC",
+   "fresh": true,
+   "n": 6,
+   "lat": 40.19,
+   "lon": -98.9,
+   "place": "США",
+   "place_en": "United States",
+   "id": 2,
+   "t_en": "What we learned from Jensen Huang's tense Senate hearing",
+   "x_en": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company."
+  },
+  {
+   "t": "Норвегия свергла председателя Нобелевской премии мира редким шагом",
+   "x": "Защитники Нобелевской премии мира считают, что уход Йоргена Ватне Фриднеса может поставить под сомнение независимость комитета.",
+   "r": "Европа",
+   "c": "Политика",
+   "imp": 80,
+   "ten": 23,
+   "ago": 63,
+   "s": [
+    "BBC",
+    "Al Jazeera",
+    "The Guardian",
+    "NYT",
+    "Washington Post",
+    "The Hindu",
+    "Japan Times",
+    "Reuters"
+   ],
+   "u": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg",
+   "img_src": "BBC",
+   "fresh": false,
+   "n": 8,
+   "lat": 60.64,
+   "lon": 7.98,
+   "place": "Норвегия",
+   "place_en": "Norway",
+   "id": 3,
+   "t_en": "Norway ousts Nobel Peace Prize chair in rare move",
+   "x_en": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence."
+  },
+  {
+   "t": "Трамп подписывает законопроект о разрешениях на развитие, несмотря на опасения по поводу окружающей среды",
+   "x": "Закон направлен на сокращение задержек в развитии ключевой инфраструктуры, несмотря на предупреждения экологических групп.",
+   "r": "Америка",
+   "c": "Политика",
+   "imp": 80,
+   "ten": 42,
+   "ago": 90,
+   "s": [
+    "Al Jazeera",
+    "CNBC",
+    "The Hindu",
+    "Reuters",
+    "AP"
+   ],
+   "u": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss",
+   "img": "https://th-i.thgim.com/public/incoming/h9rx35/article71774641.ece/alternates/LANDSCAPE_1200/Trump_83162.jpg",
+   "img_src": "The Hindu",
+   "fresh": false,
+   "n": 5,
+   "lat": 38.94,
+   "lon": -98.16,
+   "place": "США",
+   "place_en": "United States",
+   "id": 4,
+   "t_en": "Trump signs permitting bill for development despite environment concerns",
+   "x_en": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups."
+  },
+  {
+   "t": "Гарри и Меган снова отказали в обеспечении безопасности, финансируемой налогоплательщиками",
+   "x": "Комитет, курирующий высокопоставленные службы безопасности в Великобритании, заявил, что пара не нуждается в дополнительной защите, что является ударом в длительной борьбе за безопасность.",
+   "r": "Европа",
+   "c": "Общее",
+   "imp": 79,
+   "ten": 40,
+   "ago": 4,
+   "s": [
+    "NYT",
+    "CBS News",
+    "Japan Times"
+   ],
+   "u": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-uk-royals-01-hlmt/03int-uk-royals-01-hlmt-mediumSquareAt3X.jpg",
+   "img_src": "NYT",
+   "fresh": true,
+   "n": 3,
+   "lat": 53.35,
+   "lon": -0.77,
+   "place": "Великобритания",
+   "place_en": "United Kingdom",
+   "id": 5,
+   "t_en": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
+   "x_en": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety."
+  },
+  {
+   "t": "Рубио предупреждает, что война на Украине рискует распространиться на другие страны",
+   "x": "Госсекретарь США выступал на саммите НАТО в Брюсселе, поскольку среди союзников растет обеспокоенность тем, что враждебные действия могут распространиться на территорию НАТО.",
+   "r": "Европа",
+   "c": "Конфликты",
+   "imp": 77,
+   "ten": 73,
+   "ago": 165,
+   "s": [
+    "BBC",
+    "NPR",
     "Washington Post",
     "CBS News",
-    "The Hindu",
-    "Japan Times"
+    "Reuters"
    ],
    "u": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
    "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
    "img_src": "BBC",
-   "fresh": true,
+   "fresh": false,
    "n": 5,
    "lat": 49.73,
    "lon": 31.72,
    "place": "Украина",
    "place_en": "Ukraine",
-   "id": 1,
+   "id": 6,
    "t_en": "Rubio warns Ukraine war risks spreading into other countries",
    "x_en": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory."
   },
   {
-   "t": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-   "x": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+   "t": "«Грубый подлог»: Россия вызвала послов Великобритании и Франции из-за «фейкового» призыва Макрона-Бёрнема к Украине",
+   "x": "Москва вызвала в четверг послов Великобритании и Франции из-за предполагаемого телефонного разговора между Энди Бёрнемом и Эммануэлем Макроном. Кремль утверждает, что стенограмма показывает, что обе страны хотят затянуть войну на Украине и готовятся к ядерной войне.",
    "r": "Европа",
    "c": "Конфликты",
-   "imp": 95,
-   "ten": 92,
-   "ago": 28,
+   "imp": 76,
+   "ten": 71,
+   "ago": 177,
    "s": [
-    "BBC",
     "France 24",
     "The Guardian",
-    "NYT",
-    "AP"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
-   "img_src": "BBC",
-   "fresh": true,
-   "n": 5,
-   "lat": 50.57,
-   "lon": 30.51,
-   "place": "Киев",
-   "place_en": "Kyiv",
-   "id": 2,
-   "t_en": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-   "x_en": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\"."
-  },
-  {
-   "t": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-   "x": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
-   "r": "Мир",
-   "c": "Экономика",
-   "imp": 90,
-   "ten": 54,
-   "ago": 18,
-   "s": [
-    "BBC",
-    "Al Jazeera",
-    "ABC News",
     "The Hindu",
-    "AP"
+    "Reuters"
    ],
-   "u": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b31e/live/c76c66b0-ee5f-11f1-b48a-a788ca38e8ae.jpg",
-   "img_src": "BBC",
-   "fresh": true,
-   "n": 6,
-   "lat": -23.2,
-   "lon": -59.64,
-   "place": "Парагвай",
-   "place_en": "Paraguay",
-   "id": 3,
-   "t_en": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-   "x_en": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis."
-  },
-  {
-   "t": "US appeals court allows execution of former army major to proceed",
-   "x": "A federal appeals court allowed the US military to move forward with plans to execute Nidal Hasan, the former US Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, a reversal of a lower court decision from earlier in the week. The legal t",
-   "r": "Америка",
-   "c": "Политика",
-   "imp": 89,
-   "ten": 46,
-   "ago": 16,
-   "s": [
-    "Middle East Eye",
-    "The Hindu",
-    "Reuters",
-    "AP"
-   ],
-   "u": "https://www.middleeasteye.net/live-blog/live-blog-update/us-appeals-court-allows-execution-former-army-major-nidal-hassan-proceed",
-   "img": "https://th-i.thgim.com/public/incoming/t03ore/article71770982.ece/alternates/LANDSCAPE_1200/Fort_Hood_Shooting_Death_Penalty.JPEG-0730f%201.jpg",
-   "img_src": "The Hindu",
-   "fresh": true,
+   "u": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
+   "img": "https://s.france24.com/media/display/b950bc34-ef3b-11f1-85ed-7347ce762d59/w:1024/p:16x9/AP26246381389752.jpg",
+   "img_src": "France 24",
+   "fresh": false,
    "n": 4,
-   "lat": 39.98,
-   "lon": -98.53,
-   "place": "США",
-   "place_en": "United States",
-   "id": 4,
-   "t_en": "US appeals court allows execution of former army major to proceed",
-   "x_en": "A federal appeals court allowed the US military to move forward with plans to execute Nidal Hasan, the former US Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, a reversal of a lower court decision from earlier in the week. The legal t"
+   "lat": 61.88,
+   "lon": 95.78,
+   "place": "Россия",
+   "place_en": "Russia",
+   "id": 7,
+   "t_en": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
+   "x_en": "Moscow summoned the British and French ambassadors on Thursday over a supposed phone conversation between Andy Burnham and Emmanuel Macron. The Kremlin says the transcript shows both countries want to drag out the war in Ukraine and are preparing for a nuclear"
   },
   {
-   "t": "North Korea and China pledged closer ties in Kim's first state visit",
-   "x": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+   "t": "Что Ким Северной Кореи получил от государственного визита в Китай с Си Цзиньпином?",
+   "x": "Редкий визит северокорейского лидера в Пекин на государственном уровне на этой неделе состоялся в то время, когда Пхеньян балансирует свои связи между Китаем и Россией, одновременно наращивая ценный дипломатический капитал.",
    "r": "Азия",
-   "c": "Политика",
-   "imp": 88,
-   "ten": 23,
-   "ago": 1,
+   "c": "Общее",
+   "imp": 76,
+   "ten": 42,
+   "ago": 186,
    "s": [
-    "BBC",
-    "NPR",
-    "Euronews",
-    "ABC News",
-    "Nikkei Asia",
-    "Dawn",
-    "AP"
+    "DW",
+    "CNA",
+    "Yonhap",
+    "Reuters"
    ],
-   "u": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg",
-   "img_src": "BBC",
-   "fresh": true,
+   "u": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-world-4025-rdf",
+   "img": "https://dam.mediacorp.sg/image/upload/s--fFe_hxth--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-03T051617Z_2_LYNXMPEMB206V_RTROPTP_3_CHINA-NORTHKOREA.JPG?itok=Xtz8ivu0",
+   "img_src": "CNA",
+   "fresh": false,
    "n": 7,
-   "lat": 40.37,
-   "lon": 126.28,
+   "lat": 40.17,
+   "lon": 127.78,
    "place": "КНДР",
    "place_en": "North Korea",
-   "id": 5,
-   "t_en": "North Korea and China pledged closer ties in Kim's first state visit",
-   "x_en": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures."
+   "id": 8,
+   "t_en": "What did North Korea's Kim get out of China state visit with Xi?",
+   "x_en": "A rare state-level visit for a North Korean leader to Beijing this week came as Pyongyang is balancing its ties between China and Russia, while building up valuable diplomatic capital."
   },
   {
-   "t": "Confusion as hundreds feared dead in boat incident off Mauritania",
-   "x": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+   "t": "Глава Минобороны Польши заявил, что НАТО не хватает противовоздушной обороны для отражения российских угроз, говорится в письме",
+   "x": "Письмо генерала Веслава Кукулы от 30 ноября пришло через неделю после того, как три крылатые ракеты Х-101 влетели в воздушное пространство Польши, сообщили польские власти.",
    "r": "Европа",
-   "c": "Экономика",
-   "imp": 82,
-   "ten": 76,
-   "ago": 119,
+   "c": "Общее",
+   "imp": 70,
+   "ten": 74,
+   "ago": 22,
    "s": [
-    "BBC",
-    "France 24",
-    "NYT",
-    "Washington Post",
-    "Africanews",
-    "The Hindu"
+    "Japan Times",
+    "Reuters"
    ],
-   "u": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f135/live/4fc906d0-ee8d-11f1-99a1-253766e7ad8b.jpg",
-   "img_src": "BBC",
+   "u": "https://www.japantimes.co.jp/news/2026/12/04/world/nato-air-defense-lacking/",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/thumbs/400x400/577480.jpg",
+   "img_src": "Japan Times",
+   "fresh": true,
+   "n": 2,
+   "lat": 51.17,
+   "lon": 4.23,
+   "place": "Брюссель",
+   "place_en": "Brussels",
+   "id": 9,
+   "t_en": "Polish defense chief says NATO lacks air defense to handle Russian threats, letter shows",
+   "x_en": "Gen. Wieslaw Kukula's letter, dated Nov. 30, came a week after three Kh-101 cruise missiles flew into Polish airspace, Polish authorities said."
+  },
+  {
+   "t": "В порту Темрюк произошли взрывы из-за атаки украинских беспилотников",
+   "x": "Темрюк, расположенный в Краснодарском крае на юге России, расположен примерно в 72 километрах (45 милях) от границы оккупированного Россией Крыма на берегу Азовского моря. Темрюкский морской торговый порт, расположенный в четырех километрах от центра города, является одним из",
+   "r": "Ближний Восток",
+   "c": "Конфликты",
+   "imp": 70,
+   "ten": 82,
+   "ago": 36,
+   "s": [
+    "Kyiv Independent",
+    "Reuters"
+   ],
+   "u": "https://kyivindependent.com/explosions-reported-at-temryuk-port-amid-ukrainian-drone-attack/",
+   "img": "https://assets.kyivindependent.com/content/images/2026/12/2026-12-03-19_49_38_20261204-004950_20261204-005244.jpg",
+   "img_src": "Kyiv Independent",
+   "fresh": true,
+   "n": 2,
+   "lat": 48.42,
+   "lon": 31.31,
+   "place": "Украина",
+   "place_en": "Ukraine",
+   "id": 10,
+   "t_en": "Explosions reported at Temryuk port amid Ukrainian drone attack",
+   "x_en": "Temryuk, in the Krasnodar Krai region of southern Russia, is located roughly 72 kilometers (45 miles) from the border of Russian-occupied Crimea on the Azov Sea. The Temryuk Sea Trading Port, located four kilometers (2.5 miles) from the city center, is one of "
+  },
+  {
+   "t": "Китай: Ким Чен Ын завершил государственный визит экономическим туром в Тяньцзинь",
+   "x": "Лидер Северной Кореи Ким Чен Ын посетил китайский портовый город Тяньцзинь 2 и 3 декабря 2026 года, отметив заключительный этап своего государственного визита в страну. В поездке особое внимание уделялось экономическому развитию и городскому планированию.",
+   "r": "Азия",
+   "c": "Политика",
+   "imp": 70,
+   "ten": 39,
+   "ago": 189,
+   "s": [
+    "Euronews",
+    "ABC News",
+    "CNA",
+    "Africanews",
+    "Yonhap",
+    "AP"
+   ],
+   "u": "https://www.euronews.com/video/2026/12/03/china-kim-jong-un-concludes-state-visit-with-economic-tour-of-tianjin",
+   "img": "https://images.euronews.com/articles/stories/10/01/86/69/696x392_cmsv2_3cb5bbab-e48c-50c6-ad77-3bf55e768a8a-10018669.jpg",
+   "img_src": "Euronews",
    "fresh": false,
    "n": 6,
-   "lat": 20.01,
-   "lon": -10.12,
-   "place": "Мавритания",
-   "place_en": "Mauritania",
-   "id": 6,
-   "t_en": "Confusion as hundreds feared dead in boat incident off Mauritania",
-   "x_en": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports."
-  },
-  {
-   "t": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-   "x": "Follow live updates on Warren Buffett’s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
-   "r": "Америка",
-   "c": "Общее",
-   "imp": 80,
-   "ten": 44,
-   "ago": 1,
-   "s": [
-    "CNBC",
-    "Euronews",
-    "Nikkei Asia"
-   ],
-   "u": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
-   "img": "https://images.euronews.com/articles/stories/10/01/63/27/696x392_cmsv2_45557fb8-88b3-549f-907c-b7ba152d3625-10016327.jpg",
-   "img_src": "Euronews",
-   "fresh": true,
-   "n": 4,
-   "lat": 40.89,
-   "lon": -74.09,
-   "place": "Нью-Йорк",
-   "place_en": "New York",
-   "id": 7,
-   "t_en": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-   "x_en": "Follow live updates on Warren Buffett’s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street."
-  },
-  {
-   "t": "Iran war live: Tehran threatens to hit regional energy hubs if attacked",
-   "x": "A senior Iranian military official says Tehran will destroy regional energy hubs if its facilities face attacks.",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 79,
-   "ten": 75,
-   "ago": 44,
-   "s": [
-    "Al Jazeera",
-    "Middle East Eye",
-    "Reuters"
-   ],
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6af173f2-1794208754_27fd78-1796057540.jpg?resize=1920%2C1440",
-   "img_src": "Al Jazeera (og)",
-   "fresh": true,
-   "n": 3,
-   "lat": 35.44,
-   "lon": 51.09,
-   "place": "Тегеран",
-   "place_en": "Tehran",
-   "id": 8,
-   "t_en": "Iran war live: Tehran threatens to hit regional energy hubs if attacked",
-   "x_en": "A senior Iranian military official says Tehran will destroy regional energy hubs if its facilities face attacks."
-  },
-  {
-   "t": "Jensen Huang jokes on stage as he surprises Nvidia conference",
-   "x": "Nvidia CEO Jensen Huang made an unannounced appearance at the company’s developers conference in Washington DC.",
-   "r": "Америка",
-   "c": "Общее",
-   "imp": 74,
-   "ten": 40,
-   "ago": 144,
-   "s": [
-    "Al Jazeera",
-    "France 24",
-    "CNBC",
-    "Reuters"
-   ],
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss",
-   "img": "https://s.france24.com/media/display/6657b1de-ee9d-11f1-8528-bb901a9e300d/w:1024/p:16x9/capture-2d6a5e1b.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 4,
-   "lat": 38.96,
-   "lon": -76.57,
-   "place": "Вашингтон",
-   "place_en": "Washington",
-   "id": 9,
-   "t_en": "Jensen Huang jokes on stage as he surprises Nvidia conference",
-   "x_en": "Nvidia CEO Jensen Huang made an unannounced appearance at the company’s developers conference in Washington DC."
-  },
-  {
-   "t": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
-   "x": "Legislation would create new pathways for access to Jeffrey Epstein-related files amid criticism of earlier releases.",
-   "r": "Америка",
-   "c": "Политика",
-   "imp": 74,
-   "ten": 40,
-   "ago": 146,
-   "s": [
-    "Al Jazeera",
-    "DW",
-    "France 24",
-    "CNBC",
-    "Dawn",
-    "The Hindu",
-    "Reuters"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss",
-   "img": "https://s.france24.com/media/display/8e5478fa-ee72-11f1-b530-7347ce762d59/w:1024/p:16x9/a6cf3d9e98f20cd0dbac611ffaf59ae664d285fe.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 8,
-   "lat": 38.89,
-   "lon": -97.8,
-   "place": "США",
-   "place_en": "United States",
-   "id": 10,
-   "t_en": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
-   "x_en": "Legislation would create new pathways for access to Jeffrey Epstein-related files amid criticism of earlier releases."
-  },
-  {
-   "t": "Inside a West Bank church set on fire by Israeli extremists",
-   "x": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
-   "r": "Ближний Восток",
-   "c": "Экономика",
-   "imp": 72,
-   "ten": 77,
-   "ago": 104,
-   "s": [
-    "BBC",
-    "NYT",
-    "Middle East Eye"
-   ],
-   "u": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f5dd/live/b50071c0-ee22-11f1-a094-5fdc692f3e33.jpg",
-   "img_src": "BBC",
-   "fresh": false,
-   "n": 3,
-   "lat": 32.12,
-   "lon": 35.13,
-   "place": "Западный берег",
-   "place_en": "West Bank",
+   "lat": 35.39,
+   "lon": 101.54,
+   "place": "Китай",
+   "place_en": "China",
    "id": 11,
-   "t_en": "Inside a West Bank church set on fire by Israeli extremists",
-   "x_en": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'."
+   "t_en": "China: Kim Jong Un concludes state visit with economic tour of Tianjin",
+   "x_en": "North Korean leader Kim Jong Un has visited the Chinese port city of Tianjin on 2 and 3 December 2026, marking the final leg of his state visit to the country. The trip placed particular emphasis on economic development and urban planning."
   },
   {
-   "t": "Israel's Gadi Eisenkot agrees coalition deal with key partners, his Yashar party says",
-   "x": "President Isaac Herzog gave Eisenkot until Sunday to form a government, although he can then offer a 14-day extension. Eisenkot vowed to meet the deadline.",
-   "r": "Ближний Восток",
-   "c": "Политика",
-   "imp": 70,
-   "ten": 26,
-   "ago": 54,
-   "s": [
-    "Euronews",
-    "The Hindu",
-    "AP"
-   ],
-   "u": "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says",
-   "img": "https://images.euronews.com/articles/stories/10/01/56/36/696x392_cmsv2_9cd178ef-9d12-5221-aa80-a921a3feecab-10015636.jpg",
-   "img_src": "Euronews",
-   "fresh": true,
-   "n": 3,
-   "lat": 31.31,
-   "lon": 35.54,
-   "place": "Израиль",
-   "place_en": "Israel",
-   "id": 12,
-   "t_en": "Israel's Gadi Eisenkot agrees coalition deal with key partners, his Yashar party says",
-   "x_en": "President Isaac Herzog gave Eisenkot until Sunday to form a government, although he can then offer a 14-day extension. Eisenkot vowed to meet the deadline."
-  },
-  {
-   "t": "Iranian drone that killed six soldiers in Kuwait evaded US defences, Army inquiry says",
-   "x": "Iran's drone attack on the US outpost in Port Shuaiba in Kuwait on 1 March was Iran's deadliest attack on US forces during the war.",
-   "r": "Америка",
-   "c": "Конфликты",
-   "imp": 70,
-   "ten": 91,
-   "ago": 143,
-   "s": [
-    "Euronews",
-    "The Hindu",
-    "AP"
-   ],
-   "u": "https://www.euronews.com/2026/12/02/iranian-drone-that-killed-six-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says",
-   "img": "https://images.euronews.com/articles/stories/10/01/67/07/696x392_cmsv2_ffdc4acb-732a-50e4-9d79-f810a15662db-10016707.jpg",
-   "img_src": "Euronews",
-   "fresh": false,
-   "n": 3,
-   "lat": 32.37,
-   "lon": 52.74,
-   "place": "Иран",
-   "place_en": "Iran",
-   "id": 13,
-   "t_en": "Iranian drone that killed six soldiers in Kuwait evaded US defences, Army inquiry says",
-   "x_en": "Iran's drone attack on the US outpost in Port Shuaiba in Kuwait on 1 March was Iran's deadliest attack on US forces during the war."
-  },
-  {
-   "t": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
-   "x": "Motion to ratify a 2019 referendum defeated by 81 votes to 25, after a decades-long pursuit by Bougainville to secede Papua New Guinea’s parliament has knocked back Bougainville’s bid for independence, refusing to ratify a referendum in which residents of the ",
-   "r": "Мир",
-   "c": "Политика",
-   "imp": 68,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "The Guardian",
-    "Nikkei Asia"
-   ],
-   "u": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
-   "img": "https://i.guim.co.uk/img/media/1ae2a0aab6989f977aa4df091815908e72c31e67/317_0_2766_2212/master/2766.jpg?width=700&quality=85&auto=format&fit=max&s=1cffc0671434dc3178803715c4970477",
-   "img_src": "The Guardian",
-   "fresh": true,
-   "n": 2,
-   "lat": -6.24,
-   "lon": 145.93,
-   "place": "Папуа — Новая Гвинея",
-   "place_en": "Papua New Guinea",
-   "id": 14,
-   "t_en": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
-   "x_en": "Motion to ratify a 2019 referendum defeated by 81 votes to 25, after a decades-long pursuit by Bougainville to secede Papua New Guinea’s parliament has knocked back Bougainville’s bid for independence, refusing to ratify a referendum in which residents of the "
-  },
-  {
-   "t": "Singapore Airlines backs Air India with up to US$936 million capital injection",
-   "x": "",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 68,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "CNA",
-    "Nikkei Asia"
-   ],
-   "u": "https://www.channelnewsasia.com/business/singapore-airlines-backs-air-india-capital-injection-6596331",
-   "img": "https://dam.mediacorp.sg/image/upload/s--fkU9jjmg--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-01T183027Z_3_LYNXMPEMB03BD_RTROPTP_3_INDIA-AVIATION.JPG?itok=GRmEHPUR",
-   "img_src": "CNA",
-   "fresh": true,
-   "n": 2,
-   "lat": 2.28,
-   "lon": 104.5,
-   "place": "Сингапур",
-   "place_en": "Singapore",
-   "id": 15,
-   "t_en": "Singapore Airlines backs Air India with up to US$936 million capital injection",
-   "x_en": ""
-  },
-  {
-   "t": "Wall Street icon Warren Buffett, the Oracle of Omaha, dies at 96",
-   "x": "Wall Street icon Warren Buffett has died at the age of 96. Known as the Oracle of Omaha, after his Nebraska hometown, the low-key billionaire followed a no-nonsense investment strategy to become one of world's richest people.",
-   "r": "Америка",
-   "c": "Общее",
-   "imp": 68,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Africanews",
-    "Nikkei Asia"
-   ],
-   "u": "http://www.africanews.com/2026/12/02/wall-street-icon-warren-buffett-the-oracle-of-omaha-dies-at-96/",
-   "img": "https://images.euronews.com/articles/stories/10/01/64/78/640x360_cmsv2_a60bfec7-8c18-5d52-8d07-c33e5a6e4178-10016478.jpg?1796188977",
-   "img_src": "Africanews",
-   "fresh": true,
-   "n": 2,
-   "lat": 40.83,
-   "lon": -74.09,
-   "place": "Нью-Йорк",
-   "place_en": "New York",
-   "id": 16,
-   "t_en": "Wall Street icon Warren Buffett, the Oracle of Omaha, dies at 96",
-   "x_en": "Wall Street icon Warren Buffett has died at the age of 96. Known as the Oracle of Omaha, after his Nebraska hometown, the low-key billionaire followed a no-nonsense investment strategy to become one of world's richest people."
-  },
-  {
-   "t": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-   "x": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 68,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "CNBC",
-    "Nikkei Asia"
-   ],
-   "u": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-   "img": "https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080",
-   "img_src": "CNBC (og)",
-   "fresh": true,
-   "n": 2,
-   "lat": 35.42,
-   "lon": 102.82,
-   "place": "Китай",
-   "place_en": "China",
-   "id": 17,
-   "t_en": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-   "x_en": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\""
-  },
-  {
-   "t": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-   "x": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday.",
+   "t": "Цены на криптовалюты падают, поскольку американские технологические компании бьют тревогу по поводу квантовой безопасности",
+   "x": "Цены на криптовалюту упали, в результате чего биткойн оказался на грани двухлетнего минимума в четверг после того, как американские технологические компании выступили с необычным совместным призывом к усилению криптографии, что усилило беспокойство в отрасли, основанной на шифровании. Биткойн, самая продаваемая крипта в мире",
    "r": "Америка",
    "c": "Наука",
-   "imp": 68,
-   "ten": 40,
-   "ago": 2,
-   "s": [
-    "CNBC",
-    "Euronews"
-   ],
-   "u": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
-   "img": "https://images.euronews.com/articles/stories/10/01/79/04/696x392_cmsv2_2562dfb3-cfd4-5771-b0b2-e528be033ae9-10017904.jpg",
-   "img_src": "Euronews",
-   "fresh": true,
-   "n": 2,
-   "lat": 35.38,
-   "lon": 103.2,
-   "place": "Китай",
-   "place_en": "China",
-   "id": 18,
-   "t_en": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-   "x_en": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday."
-  },
-  {
-   "t": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-   "x": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
-   "r": "Америка",
-   "c": "Наука",
-   "imp": 68,
-   "ten": 40,
-   "ago": 5,
-   "s": [
-    "CNBC",
-    "AP"
-   ],
-   "u": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-   "img": "https://image.cnbcfm.com/api/v1/image/108347375-1786380290186-gettyimages-2289879384-wm029516_szqq2cv2.jpeg?v=1796257908&w=1920&h=1080",
-   "img_src": "CNBC (og)",
-   "fresh": true,
-   "n": 2,
-   "lat": 38.67,
-   "lon": -98.07,
-   "place": "США",
-   "place_en": "United States",
-   "id": 19,
-   "t_en": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-   "x_en": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food."
-  },
-  {
-   "t": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-   "x": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-   "r": "Америка",
-   "c": "Политика",
-   "imp": 68,
-   "ten": 51,
-   "ago": 102,
-   "s": [
-    "BBC",
-    "Reuters",
-    "AP"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
-   "img_src": "BBC",
-   "fresh": false,
-   "n": 3,
-   "lat": 39.94,
-   "lon": -99.34,
-   "place": "США",
-   "place_en": "United States",
-   "id": 20,
-   "t_en": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-   "x_en": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional."
-  },
-  {
-   "t": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
-   "x": "Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leader Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approached Xi Jinping, China’s leader. The two m",
-   "r": "Азия",
-   "c": "Конфликты",
    "imp": 68,
    "ten": 48,
-   "ago": 235,
+   "ago": 14,
    "s": [
-    "The Guardian",
-    "Euronews",
-    "CBS News",
-    "Reuters"
-   ],
-   "u": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
-   "img": "https://i.guim.co.uk/img/media/8465a2ec6ae84d38b1c83ac83f7dc60a38e55bdd/393_0_3100_2479/master/3100.jpg?width=700&quality=85&auto=format&fit=max&s=437eb07c3670d59fd5fe786429660306",
-   "img_src": "The Guardian",
-   "fresh": false,
-   "n": 4,
-   "lat": 35.11,
-   "lon": 102.34,
-   "place": "Китай",
-   "place_en": "China",
-   "id": 21,
-   "t_en": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
-   "x_en": "Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leader Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approached Xi Jinping, China’s leader. The two m"
-  },
-  {
-   "t": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
-   "x": "A day after striking a coalition deal, Naftali Bennett, a right-wing ‌ex-prime minister, announced he would not agree to be part of a minority government that relies ‌on ⁠the Joint List to take and keep power; the Together party has 12 seats, representing one-",
-   "r": "Ближний Восток",
-   "c": "Политика",
-   "imp": 66,
-   "ten": 32,
-   "ago": 7,
-   "s": [
-    "The Hindu",
-    "Reuters"
-   ],
-   "u": "https://www.thehindu.com/news/international/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand/article71771698.ece",
-   "img": "https://th-i.thgim.com/public/incoming/h3iuux/article71771699.ece/alternates/LANDSCAPE_1200/Israel_Politics__2162.jpg",
-   "img_src": "The Hindu",
-   "fresh": true,
-   "n": 2,
-   "lat": 32.19,
-   "lon": 35.46,
-   "place": "Израиль",
-   "place_en": "Israel",
-   "id": 22,
-   "t_en": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
-   "x_en": "A day after striking a coalition deal, Naftali Bennett, a right-wing ‌ex-prime minister, announced he would not agree to be part of a minority government that relies ‌on ⁠the Joint List to take and keep power; the Together party has 12 seats, representing one-"
-  },
-  {
-   "t": "Judge dismisses Trump administration transgender sports case against Maine",
-   "x": "A federal judge has ruled that the administration did not properly apply Title IX in seeking to overturn Maine's policy.",
-   "r": "Америка",
-   "c": "Общее",
-   "imp": 66,
-   "ten": 40,
-   "ago": 15,
-   "s": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/12/3/judge-dismisses-trump-administration-transgender-sports-case-against-maine?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10a514-1796252948.jpg?resize=1920%2C1440",
-   "img_src": "Al Jazeera (og)",
-   "fresh": true,
-   "n": 2,
-   "lat": 39.29,
-   "lon": -99.18,
-   "place": "США",
-   "place_en": "United States",
-   "id": 23,
-   "t_en": "Judge dismisses Trump administration transgender sports case against Maine",
-   "x_en": "A federal judge has ruled that the administration did not properly apply Title IX in seeking to overturn Maine's policy."
-  },
-  {
-   "t": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst",
-   "x": "The US Federal Trade Commission and a group of states sued on Wednesday to block Cintas' ​$5.5 billion acquisition of smaller rival UniFirst.",
-   "r": "Америка",
-   "c": "Экономика",
-   "imp": 66,
-   "ten": 40,
-   "ago": 20,
-   "s": [
-    "CNBC",
-    "Reuters"
-   ],
-   "u": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
-   "img": "https://image.cnbcfm.com/api/v1/image/108563063-1796256932992-gettyimages-2264487956-CINTAS_UNIFIRST.jpeg?v=1796256959&w=1920&h=1080",
-   "img_src": "CNBC (og)",
-   "fresh": true,
-   "n": 2,
-   "lat": 38.75,
-   "lon": -97.17,
-   "place": "США",
-   "place_en": "United States",
-   "id": 24,
-   "t_en": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst",
-   "x_en": "The US Federal Trade Commission and a group of states sued on Wednesday to block Cintas' ​$5.5 billion acquisition of smaller rival UniFirst."
-  },
-  {
-   "t": "Israel dismantles six West Bank settler outposts after wave of attacks, military says",
-   "x": "Settler outposts are communities consisting of a few individuals or families living in trailers or prefabricated homes without official Israeli government approval.",
-   "r": "Ближний Восток",
-   "c": "Экономика",
-   "imp": 64,
-   "ten": 66,
-   "ago": 383,
-   "s": [
-    "Euronews",
     "Dawn",
-    "The Hindu",
-    "Japan Times",
-    "AP"
+    "Reuters"
    ],
-   "u": "https://www.euronews.com/2026/12/02/israel-dismantles-six-west-bank-settler-outposts-after-wave-of-attacks-military-says",
-   "img": "https://images.euronews.com/articles/stories/10/01/66/90/696x392_cmsv2_47524788-7357-5522-b1ac-eeac6042d000-10016690.jpg",
-   "img_src": "Euronews",
-   "fresh": false,
-   "n": 6,
-   "lat": 32.02,
-   "lon": 35.18,
-   "place": "Западный берег",
-   "place_en": "West Bank",
-   "id": 25,
-   "t_en": "Israel dismantles six West Bank settler outposts after wave of attacks, military says",
-   "x_en": "Settler outposts are communities consisting of a few individuals or families living in trailers or prefabricated homes without official Israeli government approval."
+   "u": "https://www.dawn.com/news/2048740/crypto-prices-sink-as-us-tech-companies-sound-quantum-security-alarm",
+   "img": "https://i.dawn.com/large/2025/11/170808089f4434b.webp",
+   "img_src": "Dawn",
+   "fresh": true,
+   "n": 2,
+   "lat": 39.65,
+   "lon": -99.93,
+   "place": "США",
+   "place_en": "United States",
+   "id": 12,
+   "t_en": "Crypto prices sink as US tech companies sound quantum-security alarm",
+   "x_en": "Cryptocurrency prices slumped, sending bitcoin to the verge of a two-year low on Thursday, after US tech firms made an unusual joint call for stronger cryptography, fuelling anxiety across an industry built on encryption. Bitcoin, the world’s most-traded crypt"
   },
   {
-   "t": "U.K. Ambassador’s residence in Kyiv damaged as Russia pounds Ukraine with drones, missiles",
-   "x": "The U.K. government summoned Russia's charge d'affaires after the drone fragments hit the building, U.K. Foreign Secretary Ed Miliband said. No one was injured",
+   "t": "Россия нанесла удар по торговому центру: волна смертоносных нападений вызвала хаос в Киеве",
+   "x": "Количество беспилотников и ракет подавило систему ПВО и вызвало кровопролитие в Киеве.",
    "r": "Европа",
    "c": "Конфликты",
-   "imp": 63,
-   "ten": 81,
-   "ago": 217,
+   "imp": 67,
+   "ten": 95,
+   "ago": 189,
    "s": [
-    "The Hindu",
-    "Politico EU",
-    "Reuters"
+    "BBC",
+    "The Guardian",
+    "Kyiv Independent"
    ],
-   "u": "https://www.thehindu.com/news/international/uk-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-missiles/article71767462.ece",
-   "img": "https://th-i.thgim.com/public/incoming/umbc3b/article71767640.ece/alternates/LANDSCAPE_1200/2026-12-01T150122Z_1926841141_RC22ZOA3IT25_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV.JPG",
-   "img_src": "The Hindu",
+   "u": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+   "img_src": "BBC",
    "fresh": false,
    "n": 3,
-   "lat": 50.53,
-   "lon": 29.95,
+   "lat": 50.26,
+   "lon": 30.61,
    "place": "Киев",
    "place_en": "Kyiv",
-   "id": 26,
-   "t_en": "U.K. Ambassador’s residence in Kyiv damaged as Russia pounds Ukraine with drones, missiles",
-   "x_en": "The U.K. government summoned Russia's charge d'affaires after the drone fragments hit the building, U.K. Foreign Secretary Ed Miliband said. No one was injured"
+   "id": 13,
+   "t_en": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "x_en": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
   },
   {
-   "t": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
-   "x": "Lebanon extradited Bassam al-Hassan over alleged complicity in sarin attacks that killed 1,400 people in August 2013.",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 62,
-   "ten": 88,
-   "ago": 107,
+   "t": "Элизабет Уоррен говорит, что Дженсен Хуанг «солгал Конгрессу» и «это уголовное преступление» после того, как сенаторы допросили генерального директора Nvidia – как это произошло",
+   "x": "Этот живой блог закрыт. Дженсена Хуанга обвинили в том, что он «продал» США во время напряженных слушаний в Сенате. Подпишитесь на рассылку последних новостей. Электронная почта США. Слушания по банковскому делу в Сенате, на которых Дженсен Хуанг встречается с законодателями впервые с тех пор, как он был восстановлен в должности.",
+   "r": "Америка",
+   "c": "Общее",
+   "imp": 64,
+   "ten": 40,
+   "ago": 29,
    "s": [
-    "Al Jazeera",
-    "The Guardian"
+    "The Guardian",
+    "Reuters"
    ],
-   "u": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
-   "img": "https://i.guim.co.uk/img/media/aeec8a8ef484c0e31c05ffd79b01b0197e369591/108_0_1654_1323/master/1654.jpg?width=700&quality=85&auto=format&fit=max&s=7f1bccb5e465770fe263208f95f4cee3",
+   "u": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+   "img": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=700&quality=85&auto=format&fit=max&s=b40228a378f70c33ad19c7fdc303c777",
    "img_src": "The Guardian",
-   "fresh": false,
-   "n": 2,
-   "lat": 34.13,
-   "lon": 36.53,
-   "place": "Ливан",
-   "place_en": "Lebanon",
-   "id": 27,
-   "t_en": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
-   "x_en": "Lebanon extradited Bassam al-Hassan over alleged complicity in sarin attacks that killed 1,400 people in August 2013."
-  },
-  {
-   "t": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
-   "x": "A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 62,
-   "ten": 92,
-   "ago": 264,
-   "s": [
-    "NYT",
-    "Fox News",
-    "Middle East Eye"
-   ],
-   "u": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-un-lebanon-01-phvm/01int-un-lebanon-01-phvm-mediumSquareAt3X.jpg",
-   "img_src": "NYT",
-   "fresh": false,
-   "n": 3,
-   "lat": 32.25,
-   "lon": 35.53,
-   "place": "Израиль",
-   "place_en": "Israel",
-   "id": 28,
-   "t_en": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
-   "x_en": "A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it."
-  },
-  {
-   "t": "Coalition says debris from Houthi missile falls on Riyadh office tower",
-   "x": "Air defence systems intercepted and destroyed a cruise missile launched by Houthis towards Riyadh, spokesman for the Saudi-led coalition forces, Turki Al-Maliki, said in a post on X. He added that debris from the missile fell on an office tower, and the \"relev",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 61,
-   "ten": 95,
-   "ago": 31,
-   "s": [
-    "Middle East Eye"
-   ],
-   "u": "https://www.middleeasteye.net/live-blog/live-blog-update/debris-intercepted-houthi-missile-falls-over-riyadh-office-tower",
-   "img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261123__D8BZ7G4__v2__HighRes__IranUsIsraelWarBillboard.jpg",
-   "img_src": "Middle East Eye (og)",
    "fresh": true,
    "n": 2,
-   "lat": 15.19,
-   "lon": 44.32,
-   "place": "Сана",
-   "place_en": "Sanaa",
-   "id": 29,
-   "t_en": "Coalition says debris from Houthi missile falls on Riyadh office tower",
-   "x_en": "Air defence systems intercepted and destroyed a cruise missile launched by Houthis towards Riyadh, spokesman for the Saudi-led coalition forces, Turki Al-Maliki, said in a post on X. He added that debris from the missile fell on an office tower, and the \"relev"
+   "lat": 39.79,
+   "lon": -99.17,
+   "place": "США",
+   "place_en": "United States",
+   "id": 14,
+   "t_en": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
+   "x_en": "This live blog is now closed. Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated"
   },
   {
-   "t": "The U.A.E. Quits Group Aiming to End Sudan’s War",
-   "x": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.",
+   "t": "Эфиопия поддерживает планы премьер-министра Абия стать президентом",
+   "x": "Согласно изменениям, он будет приведен к присяге в апреле следующего года на шестилетний срок и сможет один раз баллотироваться на переизбрание.",
    "r": "Африка",
-   "c": "Конфликты",
-   "imp": 61,
-   "ten": 54,
-   "ago": 193,
+   "c": "Политика",
+   "imp": 64,
+   "ten": 40,
+   "ago": 300,
    "s": [
-    "NYT",
-    "Reuters",
+    "BBC",
+    "Al Jazeera",
+    "Africanews",
     "AP"
    ],
-   "u": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-sudan-uae-quad-hkgv/02int-sudan-uae-quad-hkgv-mediumSquareAt3X-v2.jpg",
-   "img_src": "NYT",
+   "u": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/83ce/live/ff1c0300-ef3f-11f1-be65-512cd77945b3.jpg",
+   "img_src": "BBC",
    "fresh": false,
-   "n": 3,
-   "lat": 15.5,
-   "lon": 28.76,
-   "place": "Судан",
-   "place_en": "Sudan",
-   "id": 30,
-   "t_en": "The U.A.E. Quits Group Aiming to End Sudan’s War",
-   "x_en": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations."
+   "n": 4,
+   "lat": 8.92,
+   "lon": 39.84,
+   "place": "Эфиопия",
+   "place_en": "Ethiopia",
+   "id": 15,
+   "t_en": "Ethiopia backs plans for Prime Minister Abiy to become president",
+   "x_en": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once."
   },
   {
-   "t": "South Korea sifts through remnants of martial law crisis 2 years on",
-   "x": "",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 60,
-   "ten": 57,
-   "ago": 1,
+   "t": "Ватикан обнаружил «многих» монахинь и монахов, подвергшихся насилию со стороны начальства католической церкви",
+   "x": "В отчете комиссии Ватикана церковь обвиняется в «газлайтинге» жертв насилия, говорится, что только в прошлом году было зарегистрировано 24 000 случаев.",
+   "r": "Мир",
+   "c": "Природа",
+   "imp": 63,
+   "ten": 44,
+   "ago": 321,
    "s": [
-    "Nikkei Asia"
+    "Al Jazeera",
+    "France 24",
+    "CBS News",
+    "ABC News"
    ],
-   "u": "https://asia.nikkei.com/politics/south-korea-sifts-through-remnants-of-martial-law-crisis-2-years-on2",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F3%2F3%2F0%2F13520331-1-eng-GB%2F4c656dcf8fd8-photo_SXM2026112500005731.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
+   "u": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report?traffic_source=rss",
+   "img": "https://s.france24.com/media/display/692788f2-61ed-11ee-b81b-005056a90284/w:1024/p:16x9/000_33X32N2.jpg",
+   "img_src": "France 24",
+   "fresh": false,
+   "n": 4,
+   "lat": 41.95,
+   "lon": 12.37,
+   "place": "Рим",
+   "place_en": "Rome",
+   "id": 16,
+   "t_en": "Vatican finds ‘many’ nuns, friars abused by Catholic Church superiors",
+   "x_en": "Vatican commission report faults the church for 'gaslighting' abuse victims, says 24,000 cases reported last year alone."
+  },
+  {
+   "t": "Двое солдат армии США погибли в результате смертельного опрокидывания небоевой машины во время дислокации в Иордании",
+   "x": "Два солдата армии США погибли в результате опрокидывания небоевой машины в Иордании, сообщает Центральное управление армии США, пока армия расследует смертельную катастрофу.",
+   "r": "Америка",
+   "c": "Конфликты",
+   "imp": 62,
+   "ten": 91,
+   "ago": 18,
+   "s": [
+    "Fox News"
+   ],
+   "u": "https://www.foxnews.com/world/two-us-army-soldiers-killed-deadly-noncombat-vehicle-rollover-deployed-jordan",
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/931/523/army-thumb.jpg?ve=1&tl=1",
+   "img_src": "Fox News",
    "fresh": true,
    "n": 1,
-   "lat": 36.25,
-   "lon": 128.76,
-   "place": "Южная Корея",
-   "place_en": "South Korea",
-   "id": 31,
-   "t_en": "South Korea sifts through remnants of martial law crisis 2 years on",
-   "x_en": ""
+   "lat": 40.14,
+   "lon": -99.62,
+   "place": "США",
+   "place_en": "United States",
+   "id": 17,
+   "t_en": "Two US Army soldiers killed in deadly noncombat vehicle rollover while deployed in Jordan",
+   "x_en": "Two U.S. Army soldiers were killed in a noncombat vehicle rollover in Jordan, U.S. Army Central says, as the Army investigates the deadly crash."
   },
   {
-   "t": "SpaceX challenger Rocket Lab expands beyond launches into satellites",
+   "t": "Попытки Айзенкота сформировать правительство Израиля оставили Беннета в изоляции",
+   "x": "Назначенному премьер-министру Израиля Гади Айзенкоту предстоит в воскресенье крайний срок для формирования следующей правящей коалиции.",
+   "r": "Ближний Восток",
+   "c": "Политика",
+   "imp": 62,
+   "ten": 40,
+   "ago": 46,
+   "s": [
+    "Al Jazeera",
+    "Japan Times"
+   ],
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/thumbs/400x400/577478.jpg",
+   "img_src": "Japan Times",
+   "fresh": true,
+   "n": 2,
+   "lat": 31.67,
+   "lon": 36.04,
+   "place": "Израиль",
+   "place_en": "Israel",
+   "id": 18,
+   "t_en": "Eisenkot’s push to form Israel government leaves Bennett isolated",
+   "x_en": "Israel's Prime Minister-designate Gadi Eisenkot faces a Sunday deadline to form the next governing coalition"
+  },
+  {
+   "t": "Кремль угрожает «симметричными действиями», если Польша собьет российские ракеты над Украиной",
+   "x": "Комментарии пресс-секретаря Кремля Дмитрия Пескова прозвучали через неделю после того, как польские официальные лица предложили сбивать российские ракеты, летящие над Украиной и в направлении стран НАТО, в ответ на неоднократные нарушения Россией воздушного пространства.",
+   "r": "Европа",
+   "c": "Общее",
+   "imp": 62,
+   "ten": 88,
+   "ago": 111,
+   "s": [
+    "Kyiv Independent",
+    "Politico EU"
+   ],
+   "u": "https://kyivindependent.com/kremlin-threatens-symmetrical-actions-if-poland-shoots-down-russian-missiles-over-ukraine/",
+   "img": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2305291055_20261203-233555.jpg",
+   "img_src": "Kyiv Independent",
+   "fresh": false,
+   "n": 2,
+   "lat": 55.76,
+   "lon": 37.35,
+   "place": "Москва",
+   "place_en": "Moscow",
+   "id": 19,
+   "t_en": "Kremlin threatens 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine",
+   "x_en": "Kremlin spokesperson Dmitry Peskov's comments come a week after Polish officials proposed shooting down Russian missiles flying over Ukraine and towards NATO countries in response to repeated Russian airspace violations."
+  },
+  {
+   "t": "Венесуэльский оппозиционер Эдмундо Гонсалес возвращается из изгнания",
+   "x": "Гонсалес баллотировался на пост президента против Николаса Мадуро в 2024 году и, как многие считали, стал законным победителем.",
+   "r": "Европа",
+   "c": "Политика",
+   "imp": 62,
+   "ten": 49,
+   "ago": 165,
+   "s": [
+    "Al Jazeera",
+    "Euronews",
+    "AP"
+   ],
+   "u": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile?traffic_source=rss",
+   "img": "https://images.euronews.com/articles/stories/10/01/81/47/696x392_cmsv2_a6a1a37a-2a98-50bb-aacc-79245930a70a-10018147.jpg",
+   "img_src": "Euronews",
+   "fresh": false,
+   "n": 3,
+   "lat": 7.73,
+   "lon": -66.36,
+   "place": "Венесуэла",
+   "place_en": "Venezuela",
+   "id": 20,
+   "t_en": "Venezuelan opposition figure Edmundo Gonzalez returns from exile",
+   "x_en": "Gonzalez ran for president against Nicolas Maduro in 2024 and was widely believed to be the legitimate winner."
+  },
+  {
+   "t": "Война в Иране в прямом эфире: Тегеран утверждает, что еще больше танкеров подорвали морские мины в Ормузе",
+   "x": "Иранский КСИР сообщает, что нефтяной танкер загорелся в Ормузском проливе после того, как во время тайного выхода подорвался на морской мине.",
+   "r": "Ближний Восток",
+   "c": "Конфликты",
+   "imp": 61,
+   "ten": 53,
+   "ago": 73,
+   "s": [
+    "Al Jazeera",
+    "CBS News"
+   ],
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T070516Z_483173335_RC2GZOAI0V1L_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-1796334901.jpg?resize=1920%2C1440",
+   "img_src": "Al Jazeera (og)",
+   "fresh": false,
+   "n": 2,
+   "lat": 26.96,
+   "lon": 56.36,
+   "place": "Ормузский пролив",
+   "place_en": "Strait of Hormuz",
+   "id": 21,
+   "t_en": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
+   "x_en": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit."
+  },
+  {
+   "t": "Претендент SpaceX Rocket Lab выходит за рамки запусков спутников",
    "x": "",
    "r": "Мир",
    "c": "Общее",
@@ -984,349 +722,588 @@
    "lon": null,
    "place": "",
    "place_en": "",
-   "id": 32,
+   "id": 22,
    "t_en": "SpaceX challenger Rocket Lab expands beyond launches into satellites",
    "x_en": ""
   },
   {
-   "t": "(URGENT) N. Korea's Kim visits city planning facility, ancient culture street in Tianjin: KCNA",
-   "x": "(END)",
+   "t": "Анализ: Тайваньское «океанское течение» угрожает надеждам Гоминьдана на 2028 год",
+   "x": "",
    "r": "Азия",
    "c": "Общее",
    "imp": 60,
-   "ten": 40,
-   "ago": 109,
+   "ten": 57,
+   "ago": 1,
    "s": [
-    "Yonhap",
-    "Reuters"
+    "Nikkei Asia"
    ],
-   "u": "https://en.yna.co.kr/view/AEN20261203001400315",
-   "img": "https://img.yna.co.kr/etc/inner/EN/2026/12/03/AEN20261203001400315_01_i_P2.jpg",
-   "img_src": "Yonhap",
-   "fresh": false,
-   "n": 3,
-   "lat": 35.24,
-   "lon": 103.95,
-   "place": "Китай",
-   "place_en": "China",
-   "id": 33,
-   "t_en": "(URGENT) N. Korea's Kim visits city planning facility, ancient culture street in Tianjin: KCNA",
-   "x_en": "(END)"
-  },
-  {
-   "t": "(LEAD) Seoul shares open higher despite U.S. tech losses",
-   "x": "SEOUL, Dec. 3 (Yonhap) -- South Korean stocks started higher Thursday despite ov...",
-   "r": "Азия",
-   "c": "Экономика",
-   "imp": 59,
-   "ten": 40,
-   "ago": 20,
-   "s": [
-    "Yonhap"
-   ],
-   "u": "https://en.yna.co.kr/view/AEN20261203002051320",
-   "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120302680001300_P2.jpg",
-   "img_src": "Yonhap",
+   "u": "https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-taiwan-s-ocean-current-threatens-kmt-s-2028-hopes",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F0%2F2%2F3%2F1%2F13521320-1-eng-GB%2F9465509cecbb-20261203-CUC-Shen-Chiang-image.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
    "fresh": true,
-   "n": 6,
-   "lat": 37.27,
-   "lon": 126.7,
-   "place": "Сеул",
-   "place_en": "Seoul",
-   "id": 34,
-   "t_en": "(LEAD) Seoul shares open higher despite U.S. tech losses",
-   "x_en": "SEOUL, Dec. 3 (Yonhap) -- South Korean stocks started higher Thursday despite ov..."
+   "n": 1,
+   "lat": 23.34,
+   "lon": 120.76,
+   "place": "Тайвань",
+   "place_en": "Taiwan",
+   "id": 23,
+   "t_en": "Analysis: Taiwan's 'ocean current' threatens KMT's 2028 hopes",
+   "x_en": ""
   },
   {
-   "t": "Lebanon arrests ex-official who detained missing journalist Austin Tice in Syria",
-   "x": "The former official, Bassam al-Hassan, said Syrian leader Bashar al-Assad ordered the killing of Tice. Hassan was arrested on a French warrant tied to a 2013 attack.",
+   "t": "Силы под руководством США планируют направить 500 военнослужащих в сектор Газа, поскольку генерал армии предупреждает о «невероятно рискованной» миссии",
+   "x": "Генерал-майор Джаспер Джефферс III предупреждает, что миссия в Газе «невероятно рискованна», поскольку в соответствии с планом президента Дональда Трампа в течение 60 дней прибудет до 500 военнослужащих.",
    "r": "Ближний Восток",
    "c": "Конфликты",
    "imp": 59,
-   "ten": 95,
-   "ago": 48,
+   "ten": 65,
+   "ago": 241,
    "s": [
-    "Washington Post"
+    "Fox News",
+    "The Hindu",
+    "AP"
    ],
-   "u": "https://www.washingtonpost.com/world/2026/12/02/lebanon-arrests-ex-official-who-detained-missing-journalist-austin-tice-syria/",
-   "img": "",
-   "img_src": "",
-   "fresh": true,
-   "n": 1,
-   "lat": 34.97,
-   "lon": 39.48,
-   "place": "Сирия",
-   "place_en": "Syria",
-   "id": 35,
-   "t_en": "Lebanon arrests ex-official who detained missing journalist Austin Tice in Syria",
-   "x_en": "The former official, Bassam al-Hassan, said Syrian leader Bashar al-Assad ordered the killing of Tice. Hassan was arrested on a French warrant tied to a 2013 attack."
+   "u": "https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission",
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/10/931/523/israeli-convoy.jpg?ve=1&tl=1",
+   "img_src": "Fox News",
+   "fresh": false,
+   "n": 3,
+   "lat": 31.34,
+   "lon": 34.25,
+   "place": "Газа",
+   "place_en": "Gaza",
+   "id": 24,
+   "t_en": "US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission",
+   "x_en": "Maj. Gen. Jasper Jeffers III warns the Gaza mission is \"incredibly risky\" as up to 500 troops arrive within 60 days under President Donald Trump's plan."
   },
   {
-   "t": "Strike in Kyiv kills 10, damages another European diplomatic building",
-   "x": "The German Embassy was damaged by a strike one day after shrapnel hit the residence of the British ambassador, the latest diplomatic facilities caught in Russia's air assault on Ukraine's capital.",
-   "r": "Европа",
-   "c": "Конфликты",
-   "imp": 59,
-   "ten": 95,
-   "ago": 50,
-   "s": [
-    "Washington Post"
-   ],
-   "u": "https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/",
-   "img": "",
-   "img_src": "",
-   "fresh": true,
-   "n": 1,
-   "lat": 50.24,
-   "lon": 30.65,
-   "place": "Киев",
-   "place_en": "Kyiv",
-   "id": 36,
-   "t_en": "Strike in Kyiv kills 10, damages another European diplomatic building",
-   "x_en": "The German Embassy was damaged by a strike one day after shrapnel hit the residence of the British ambassador, the latest diplomatic facilities caught in Russia's air assault on Ukraine's capital."
-  },
-  {
-   "t": "US court approves $35m payout from Epstein estate to victims",
-   "x": "The deal brings to a close a 2024 lawsuit that accused Epstein's advisers of aiding sex trafficking.",
+   "t": "Генеральный директор Nvidia извинился за роман на фоне расследования Сената о контрабанде чипов в Китае",
+   "x": "Генеральный директор Nvidia Дженсен Хуанг в четверг предстал перед публичным допросом в Сенате по поводу своего романа с предполагаемым китайским шпионом.",
    "r": "Америка",
-   "c": "Политика",
-   "imp": 59,
-   "ten": 36,
-   "ago": 63,
+   "c": "Общее",
+   "imp": 58,
+   "ten": 40,
+   "ago": 198,
    "s": [
     "Al Jazeera",
-    "Reuters"
+    "Euronews",
+    "AP"
    ],
-   "u": "https://www.aljazeera.com/news/2026/12/2/us-court-approves-35m-payout-from-epstein-estate-to-victims?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26294640057464-1796251534.jpg?resize=1920%2C1440",
-   "img_src": "Al Jazeera (og)",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+   "img": "https://images.euronews.com/articles/stories/10/01/94/70/696x392_cmsv2_dfef898b-ae4e-5591-9db2-a832c1cec492-10019470.jpg",
+   "img_src": "Euronews",
    "fresh": false,
-   "n": 2,
-   "lat": 39.56,
-   "lon": -100.04,
+   "n": 3,
+   "lat": 38.99,
+   "lon": -98.09,
    "place": "США",
    "place_en": "United States",
-   "id": 37,
-   "t_en": "US court approves $35m payout from Epstein estate to victims",
-   "x_en": "The deal brings to a close a 2024 lawsuit that accused Epstein's advisers of aiding sex trafficking."
+   "id": 25,
+   "t_en": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+   "x_en": "Nvidia CEO Jensen Huang faced a public Senate questioning on Thursday over his affair with an alleged Chinese spy."
   },
   {
-   "t": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-   "x": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+   "t": "Хотите получить наличные из своего дома? Вот ваши лучшие варианты",
+   "x": "",
    "r": "Мир",
    "c": "Общее",
-   "imp": 59,
+   "imp": 57,
    "ten": 40,
-   "ago": 67,
+   "ago": 1,
    "s": [
-    "CNBC",
-    "Reuters"
+    "CNN"
    ],
-   "u": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-   "img": "https://image.cnbcfm.com/api/v1/image/108363592-1789562853937-gettyimages-2294958190-train0827.jpeg?v=1796241874&w=1920&h=1080",
-   "img_src": "CNBC (og)",
-   "fresh": false,
+   "u": "https://www.lendingtree.com/?splitterid=home-equity&cproduct=he&cchannel=content&csource=cnn&cmethod=heform&ccreative=cashoutoptions_housemoneystack&placement_name=sectionfronts&ad_headline=cashoutoptions&ad_image_name=housemoneystack&ctype=sectionfronts&bdst=revshare&mtaid=AC53E&esourceid=6348616",
+   "img": "https://cdn.cnn.com/cnnnext/dam/assets/221020124036-lendingtree-housemoneystack-super-169.jpg",
+   "img_src": "CNN",
+   "fresh": true,
    "n": 2,
    "lat": null,
    "lon": null,
    "place": "",
    "place_en": "",
-   "id": 38,
-   "t_en": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-   "x_en": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter."
+   "id": 26,
+   "t_en": "Want Cash Out of Your Home? Here Are Your Best Options",
+   "x_en": ""
   },
   {
-   "t": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says",
-   "x": "The sale price was more than double what the auction house had expected for the serving bowl, which was sculpted during the 1730s and weighs about 44 pounds.",
+   "t": "Мечтайте о большем с кредитом под залог собственного капитала",
+   "x": "",
    "r": "Мир",
    "c": "Общее",
-   "imp": 59,
+   "imp": 57,
    "ten": 40,
-   "ago": 74,
+   "ago": 1,
    "s": [
-    "NYT",
-    "ABC News"
+    "CNN"
    ],
-   "u": "https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html",
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-tureen-mvth/02xp-tureen-mvth-mediumSquareAt3X.jpg",
-   "img_src": "NYT",
-   "fresh": false,
-   "n": 2,
+   "u": "https://www.lendingtree.com/?splitterid=home-equity&cproduct=he&cchannel=content&csource=cnn&cmethod=heform&ccreative=dreambighomeequity_housemoneystack&placement_name=sectionfronts&ad_headline=dreambighomeequity&ad_image_name=housemoneystack&ctype=sectionfronts&bdst=revshare&mtaid=AC53E&esourceid=6348616",
+   "img": "",
+   "img_src": "",
+   "fresh": true,
+   "n": 1,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 27,
+   "t_en": "Dream Big with a Home Equity Loan",
+   "x_en": ""
+  },
+  {
+   "t": "Эксперты: это лучшая карта с кэшбэком 2022 года",
+   "x": "",
+   "r": "Мир",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "CNN"
+   ],
+   "u": "https://www.fool.com/the-ascent/credit-cards/landing/wells-fargo-active-cash-card-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-welac2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn",
+   "img": "https://g.foolcdn.com/static/affiliates/project/images/social/credit-cards-social.png",
+   "img_src": "CNN (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 28,
+   "t_en": "Experts: this is the best cash back card of 2022",
+   "x_en": ""
+  },
+  {
+   "t": "Это официально: теперь избегайте процентов по кредитным картам в 2024 году",
+   "x": "",
+   "r": "Мир",
+   "c": "Экономика",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "CNN"
+   ],
+   "u": "https://www.fool.com/the-ascent/credit-cards/landing/citi-simplicity-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-citisimp2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn",
+   "img": "https://g.foolcdn.com/static/affiliates/project/images/social/credit-cards-social.png",
+   "img_src": "CNN (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 29,
+   "t_en": "It's official: now avoid credit card interest into 2024",
+   "x_en": ""
+  },
+  {
+   "t": "Начальная годовая процентная ставка 0% до 2024 года — это 100% безумие.",
+   "x": "",
+   "r": "Мир",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "CNN"
+   ],
+   "u": "https://www.fool.com/the-ascent/credit-cards/landing/wells-fargo-reflect-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-welref2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn",
+   "img": "https://cdn.cnn.com/cnnnext/dam/assets/220722105849-theascent-blackcard722-super-169.jpg",
+   "img_src": "CNN",
+   "fresh": true,
+   "n": 1,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 30,
+   "t_en": "0% intro APR until 2024 is 100% insane",
+   "x_en": ""
+  },
+  {
+   "t": "Япония «положительно меняется» для производителей лекарств, говорит глава отрасли",
+   "x": "",
+   "r": "Азия",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/editor-s-picks/interview/japan-is-positively-changing-for-drugmakers-industry-chief-says",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F1%2F1%2F7%2F13517118-1-eng-GB%2F614ac035505d-pharm.png?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 37.34,
+   "lon": 138.82,
+   "place": "Япония",
+   "place_en": "Japan",
+   "id": 31,
+   "t_en": "Japan is 'positively changing' for drugmakers, industry chief says",
+   "x_en": ""
+  },
+  {
+   "t": "Папуа-Новая Гвинея отвергает стремление Бугенвиля к независимости",
+   "x": "",
+   "r": "Мир",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/politics/papua-new-guinea-rejects-bougainville-s-push-for-independence",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F0%2F8%2F5%2F3%2F13523580-1-eng-GB%2F1ed5263d2906-GettyImages-1383853844c.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": -5.97,
+   "lon": 145.07,
+   "place": "Папуа — Новая Гвинея",
+   "place_en": "Papua New Guinea",
+   "id": 32,
+   "t_en": "Papua New Guinea rejects Bougainville's push for independence",
+   "x_en": ""
+  },
+  {
+   "t": "Инвестиционная культура Уоррена Баффета, созданная в США, оставила наследие Японии",
+   "x": "",
+   "r": "Азия",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/life-arts/obituaries/warren-buffett-s-us-built-investing-culture-leaves-japan-legacy",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F0%2F7%2F2%2F13522707-1-eng-GB%2Fc2fc6d52842d-photo_SXM2026120200002397.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 39.67,
+   "lon": -98.94,
+   "place": "США",
+   "place_en": "United States",
+   "id": 33,
+   "t_en": "Warren Buffett's US-built investing culture leaves Japan legacy",
+   "x_en": ""
+  },
+  {
+   "t": "Singapore Airlines и Tata поддержали Air India новым финансированием в размере 3,2 миллиарда долларов",
+   "x": "",
+   "r": "Азия",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/business/transportation/singapore-airlines-tata-back-air-india-with-fresh-3.2bn-funding",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F7%2F4%2F2%2F13522479-1-eng-GB%2Fc3596002edf6-1d.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 1.3,
+   "lon": 102.84,
+   "place": "Сингапур",
+   "place_en": "Singapore",
+   "id": 34,
+   "t_en": "Singapore Airlines, Tata back Air India with fresh $3.2bn funding",
+   "x_en": ""
+  },
+  {
+   "t": "Как Уоррен Баффет стал оракулом азиатских инвестиций",
+   "x": "",
+   "r": "Мир",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/life-arts/obituaries/how-warren-buffett-became-an-oracle-of-asian-investment",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F0%2F5%2F8%2F2%2F13522850-1-eng-GB%2F60f88c4d97ab-GettyImages-2307754105.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 35,
+   "t_en": "How Warren Buffett became an oracle of Asian investment",
+   "x_en": ""
+  },
+  {
+   "t": "VinFast сообщает об убытке в $1 млрд на фоне расширения заводов по производству электромобилей в Мексике и Филиппинах",
+   "x": "",
+   "r": "Америка",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/business/automobiles/electric-vehicles/vinfast-reports-1bn-loss-amid-expansion-with-mexico-philippine-ev-plants",
+   "img": "",
+   "img_src": "",
+   "fresh": true,
+   "n": 1,
+   "lat": 22.91,
+   "lon": -102.66,
+   "place": "Мексика",
+   "place_en": "Mexico",
+   "id": 36,
+   "t_en": "VinFast reports $1bn loss amid expansion with Mexico, Philippine EV plants",
+   "x_en": ""
+  },
+  {
+   "t": "Пакистан планирует отправить первый грузовой поезд в Россию в январе",
+   "x": "",
+   "r": "Европа",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/politics/international-relations/pakistan-plans-to-send-first-cargo-train-to-russia-in-january",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F3%2F1%2F6%2F13526136-1-eng-GB%2Fc6be50d1ca0d-2026-12-01T150247Z_1103243387_RC22ZOAL7S19_RTRMADP_3_RUSSIA-PAKISTAN.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 30.61,
+   "lon": 70.36,
+   "place": "Пакистан",
+   "place_en": "Pakistan",
+   "id": 37,
+   "t_en": "Pakistan plans to send first cargo train to Russia in January",
+   "x_en": ""
+  },
+  {
+   "t": "Иена упала выше 161 за доллар, так как сильная экономика США стимулирует покупки доллара",
+   "x": "",
+   "r": "Америка",
+   "c": "Экономика",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/business/markets/currencies/yen-falls-past-161-to-dollar-as-strong-us-economy-bolsters-greenback-buying",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F0%2F9%2F5%2F13525908-1-eng-GB%2Fadcdb104e153-20261202N-yen-dollar-notes.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 39.34,
+   "lon": -99.25,
+   "place": "США",
+   "place_en": "United States",
+   "id": 38,
+   "t_en": "Yen falls past 161 to dollar as strong US economy bolsters greenback-buying",
+   "x_en": ""
+  },
+  {
+   "t": "Toyota сократит денежную массу вдвое до $43 млрд за 5 лет",
+   "x": "",
+   "r": "Мир",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/business/automobiles/toyota-to-slash-cash-pile-by-half-to-43bn-over-5-years",
+   "img": "",
+   "img_src": "",
+   "fresh": true,
+   "n": 1,
    "lat": null,
    "lon": null,
    "place": "",
    "place_en": "",
    "id": 39,
-   "t_en": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says",
-   "x_en": "The sale price was more than double what the auction house had expected for the serving bowl, which was sculpted during the 1730s and weighs about 44 pounds."
+   "t_en": "Toyota to slash cash pile by half to $43bn over 5 years",
+   "x_en": ""
   },
   {
-   "t": "Eisenkot ally threatens bid to oust Netanyahu over Arab party support",
-   "x": "Israeli opposition leader Gadi Eisenkot faced a fresh obstacle Wednesday in his bid to unseat Benjamin Netanyahu after key ally Naftali Bennett ruled out backing a minority government reliant on the largest Arab party. The ultimatum threatens to derail coaliti",
-   "r": "Ближний Восток",
-   "c": "Политика",
-   "imp": 59,
-   "ten": 62,
-   "ago": 95,
+   "t": "Снижение налогов Такаичи вытесняет планы по увеличению расходов на оборону",
+   "x": "",
+   "r": "Мир",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
    "s": [
-    "France 24",
-    "NYT"
+    "Nikkei Asia"
    ],
-   "u": "https://www.france24.com/en/middle-east/20261202-eisenkot-ally-threatens-bid-to-oust-netanyahu-over-arab-party-support",
-   "img": "https://s.france24.com/media/display/71177c3e-ee6c-11f1-8b1a-7f8fe5b7a3f8/w:1024/p:16x9/2a5b097598e4f0ae2c04326d40aa9df07314039c.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 2,
-   "lat": 32.21,
-   "lon": 35.05,
-   "place": "Израиль",
-   "place_en": "Israel",
+   "u": "https://asia.nikkei.com/politics/takaichi-s-tax-cut-push-crowds-out-plans-for-more-defense-spending",
+   "img": "",
+   "img_src": "",
+   "fresh": true,
+   "n": 1,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
    "id": 40,
-   "t_en": "Eisenkot ally threatens bid to oust Netanyahu over Arab party support",
-   "x_en": "Israeli opposition leader Gadi Eisenkot faced a fresh obstacle Wednesday in his bid to unseat Benjamin Netanyahu after key ally Naftali Bennett ruled out backing a minority government reliant on the largest Arab party. The ultimatum threatens to derail coaliti"
+   "t_en": "Takaichi's tax cut push crowds out plans for more defense spending",
+   "x_en": ""
   }
  ],
  "history": [
   {
-   "t": 1796178025508,
+   "t": 1796258649247,
    "v": 49
   },
   {
-   "t": 1796258649247,
+   "t": 1796347823567,
    "v": 49
   }
  ],
  "timeline": [
   {
-   "t": 1796172249247,
-   "v": 54,
-   "n": 26
-  },
-  {
-   "t": 1796175849247,
-   "v": 52,
-   "n": 32
-  },
-  {
-   "t": 1796179449247,
-   "v": 49,
-   "n": 32
-  },
-  {
-   "t": 1796183049247,
-   "v": 46,
-   "n": 35
-  },
-  {
-   "t": 1796186649247,
-   "v": 46,
-   "n": 37
-  },
-  {
-   "t": 1796190249247,
+   "t": 1796261423567,
    "v": 43,
-   "n": 49
+   "n": 14
   },
   {
-   "t": 1796193849247,
+   "t": 1796265023567,
    "v": 47,
-   "n": 61
+   "n": 18
   },
   {
-   "t": 1796197449247,
+   "t": 1796268623567,
+   "v": 52,
+   "n": 25
+  },
+  {
+   "t": 1796272223567,
+   "v": 53,
+   "n": 30
+  },
+  {
+   "t": 1796275823567,
+   "v": 52,
+   "n": 33
+  },
+  {
+   "t": 1796279423567,
    "v": 47,
-   "n": 61
+   "n": 55
   },
   {
-   "t": 1796201049247,
+   "t": 1796283023567,
+   "v": 45,
+   "n": 65
+  },
+  {
+   "t": 1796286623567,
+   "v": 44,
+   "n": 72
+  },
+  {
+   "t": 1796290223567,
+   "v": 45,
+   "n": 60
+  },
+  {
+   "t": 1796293823567,
+   "v": 49,
+   "n": 53
+  },
+  {
+   "t": 1796297423567,
    "v": 51,
-   "n": 50
+   "n": 47
   },
   {
-   "t": 1796204649247,
-   "v": 51,
-   "n": 46
-  },
-  {
-   "t": 1796208249247,
-   "v": 48,
-   "n": 45
-  },
-  {
-   "t": 1796211849247,
-   "v": 46,
+   "t": 1796301023567,
+   "v": 52,
    "n": 51
   },
   {
-   "t": 1796215449247,
-   "v": 44,
-   "n": 50
+   "t": 1796304623567,
+   "v": 47,
+   "n": 67
   },
   {
-   "t": 1796219049247,
-   "v": 46,
-   "n": 54
-  },
-  {
-   "t": 1796222649247,
-   "v": 51,
-   "n": 62
-  },
-  {
-   "t": 1796226249247,
-   "v": 54,
-   "n": 69
-  },
-  {
-   "t": 1796229849247,
-   "v": 54,
+   "t": 1796308223567,
+   "v": 48,
    "n": 78
   },
   {
-   "t": 1796233449247,
+   "t": 1796311823567,
+   "v": 48,
+   "n": 83
+  },
+  {
+   "t": 1796315423567,
    "v": 51,
-   "n": 85
+   "n": 78
   },
   {
-   "t": 1796237049247,
-   "v": 49,
-   "n": 87
-  },
-  {
-   "t": 1796240649247,
+   "t": 1796319023567,
    "v": 50,
-   "n": 105
+   "n": 80
   },
   {
-   "t": 1796244249247,
-   "v": 49,
+   "t": 1796322623567,
+   "v": 48,
+   "n": 84
+  },
+  {
+   "t": 1796326223567,
+   "v": 46,
+   "n": 98
+  },
+  {
+   "t": 1796329823567,
+   "v": 46,
    "n": 114
   },
   {
-   "t": 1796247849247,
-   "v": 50,
-   "n": 137
+   "t": 1796333423567,
+   "v": 45,
+   "n": 119
   },
   {
-   "t": 1796251449247,
-   "v": 50,
-   "n": 135
-  },
-  {
-   "t": 1796255049247,
-   "v": 48,
-   "n": 157
-  },
-  {
-   "t": 1796258649247,
+   "t": 1796337023567,
    "v": 46,
-   "n": 106
+   "n": 121
+  },
+  {
+   "t": 1796340623567,
+   "v": 47,
+   "n": 104
+  },
+  {
+   "t": 1796344223567,
+   "v": 45,
+   "n": 130
+  },
+  {
+   "t": 1796347823567,
+   "v": 43,
+   "n": 90
   }
  ],
  "feeds": [
   {
    "n": "BBC",
-   "items": 29
+   "items": 36
   },
   {
    "n": "Al Jazeera",
@@ -1334,7 +1311,7 @@
   },
   {
    "n": "DW",
-   "items": 13
+   "items": 9
   },
   {
    "n": "France 24",
@@ -1342,15 +1319,15 @@
   },
   {
    "n": "The Guardian",
-   "items": 33
+   "items": 38
   },
   {
    "n": "Sky News",
-   "items": 2
+   "items": 4
   },
   {
    "n": "NPR",
-   "items": 4
+   "items": 6
   },
   {
    "n": "UN News",
@@ -1362,19 +1339,19 @@
   },
   {
    "n": "Euronews",
-   "items": 38
+   "items": 33
   },
   {
    "n": "NYT",
-   "items": 40
+   "items": 32
   },
   {
    "n": "Washington Post",
-   "items": 13
+   "items": 12
   },
   {
    "n": "CBS News",
-   "items": 20
+   "items": 17
   },
   {
    "n": "ABC News",
@@ -1386,11 +1363,11 @@
   },
   {
    "n": "Fox News",
-   "items": 17
+   "items": 15
   },
   {
    "n": "ABC Australia",
-   "items": 18
+   "items": 19
   },
   {
    "n": "CNA",
@@ -1402,7 +1379,7 @@
   },
   {
    "n": "Middle East Eye",
-   "items": 20
+   "items": 0
   },
   {
    "n": "Arab News",
@@ -1410,11 +1387,11 @@
   },
   {
    "n": "Africanews",
-   "items": 31
+   "items": 40
   },
   {
    "n": "Kyiv Independent",
-   "items": 15
+   "items": 14
   },
   {
    "n": "Yonhap",
@@ -1426,11 +1403,11 @@
   },
   {
    "n": "The Diplomat",
-   "items": 14
+   "items": 15
   },
   {
    "n": "Dawn",
-   "items": 26
+   "items": 27
   },
   {
    "n": "Times of India",
@@ -1438,7 +1415,7 @@
   },
   {
    "n": "The Hindu",
-   "items": 40
+   "items": 26
   },
   {
    "n": "Politico EU",
@@ -1460,6 +1437,7 @@
  "failed": [
   "UN News",
   "Times of Israel",
+  "Middle East Eye",
   "Arab News"
  ]
 }

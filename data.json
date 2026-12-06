@@ -1,30 +1,30 @@
 {
- "updated": 1796499153874,
+ "updated": 1796519385171,
  "demo": false,
- "total_articles": 653,
+ "total_articles": 579,
  "second_delta": -1,
  "second_label": "Сглаженный индекс",
  "second_note": "среднее за последние 3 часа",
  "sources": [
   {
    "n": "BBC",
-   "v": 53
+   "v": 55
   },
   {
    "n": "Al Jazeera",
-   "v": 49
+   "v": 58
   },
   {
    "n": "DW",
-   "v": 58
+   "v": 62
   },
   {
    "n": "France 24",
-   "v": 54
+   "v": 51
   },
   {
    "n": "The Guardian",
-   "v": 58
+   "v": 63
   },
   {
    "n": "Sky News",
@@ -32,11 +32,7 @@
   },
   {
    "n": "NPR",
-   "v": 64
-  },
-  {
-   "n": "UN News",
-   "v": 64
+   "v": 51
   },
   {
    "n": "CNBC",
@@ -48,19 +44,19 @@
   },
   {
    "n": "NYT",
-   "v": 56
+   "v": 57
   },
   {
    "n": "Washington Post",
-   "v": 49
+   "v": 57
   },
   {
    "n": "CBS News",
-   "v": 52
+   "v": 57
   },
   {
    "n": "ABC News",
-   "v": 52
+   "v": 62
   },
   {
    "n": "CNN",
@@ -68,31 +64,27 @@
   },
   {
    "n": "Fox News",
-   "v": 74
+   "v": 71
   },
   {
    "n": "ABC Australia",
-   "v": 42
-  },
-  {
-   "n": "CNA",
-   "v": 46
-  },
-  {
-   "n": "Middle East Eye",
-   "v": 54
-  },
-  {
-   "n": "Africanews",
    "v": 44
   },
   {
+   "n": "CNA",
+   "v": 49
+  },
+  {
+   "n": "Africanews",
+   "v": 43
+  },
+  {
    "n": "Kyiv Independent",
-   "v": 64
+   "v": 68
   },
   {
    "n": "Yonhap",
-   "v": 40
+   "v": 39
   },
   {
    "n": "Nikkei Asia",
@@ -100,19 +92,19 @@
   },
   {
    "n": "The Diplomat",
-   "v": 40
+   "v": 41
   },
   {
    "n": "Dawn",
-   "v": 51
+   "v": 52
   },
   {
    "n": "Times of India",
-   "v": 42
+   "v": 43
   },
   {
    "n": "The Hindu",
-   "v": 58
+   "v": 56
   },
   {
    "n": "Politico EU",
@@ -120,52 +112,57 @@
   },
   {
    "n": "Japan Times",
-   "v": 43
+   "v": 45
   },
   {
    "n": "Reuters",
-   "v": 47
+   "v": 45
   },
   {
    "n": "AP",
-   "v": 51
+   "v": 48
   }
  ],
  "regions": [
   {
    "n": "Европа",
-   "v": 53
-  },
-  {
-   "n": "Ближний Восток",
    "v": 55
   },
   {
+   "n": "Ближний Восток",
+   "v": 56
+  },
+  {
    "n": "Азия",
-   "v": 52
+   "v": 56
   },
   {
    "n": "Африка",
-   "v": 54
+   "v": 49
   },
   {
    "n": "Америка",
-   "v": 45
+   "v": 47
   }
  ],
  "events": [
   {
    "t": "Американские военные расстреляли нападавшего на Форт-Худ",
-   "x": "Казнь, впервые осуществленная военными США с 1961 года, стала предметом многолетней судебной тяжбы.",
+   "x": "Казнь, первая проведенная военными США с 1961 года, стала предметом многолетней судебной тяжбы.",
    "r": "Америка",
    "c": "Конфликты",
-   "imp": 94,
+   "imp": 88,
    "ten": 63,
-   "ago": 2,
+   "ago": 47,
    "s": [
     "BBC",
+    "Al Jazeera",
     "France 24",
-    "CNBC",
+    "The Guardian",
+    "Euronews",
+    "Dawn",
+    "The Hindu",
+    "Japan Times",
     "Reuters",
     "AP"
    ],
@@ -173,284 +170,117 @@
    "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
    "img_src": "BBC",
    "fresh": true,
-   "n": 5,
+   "n": 12,
    "lat": 40.08,
    "lon": -99.72,
    "place": "США",
    "place_en": "United States",
    "id": 1,
    "t_en": "US military executes Fort Hood attacker by firing squad",
-   "x_en": "The execution, the first carried out by the US military since 1961, has been the subject of a years-long legal battle."
+   "x_en": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
   },
   {
-   "t": "В результате нападения на канадский горнодобывающий проект в Пакистане погибли пять человек",
-   "x": "Богатая ресурсами пакистанская провинция Белуджистан уже давно сталкивается с сепаратистским восстанием, боевики которого обвиняют Исламабад в эксплуатации природных ресурсов за счет местных общин.",
+   "t": "Восемь заложников из 16 убиты при нападении на золотой рудник",
+   "x": "По словам официальных лиц, в результате нападения на золотой рудник на юго-западе Пакистана погибли восемь заложников, семь боевиков и солдат.",
    "r": "Азия",
    "c": "Конфликты",
-   "imp": 93,
-   "ten": 92,
-   "ago": 42,
+   "imp": 88,
+   "ten": 95,
+   "ago": 82,
    "s": [
-    "Euronews",
+    "Sky News",
+    "NPR",
     "NYT",
     "CBS News",
+    "ABC News",
     "The Hindu",
     "AP"
    ],
-   "u": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five",
-   "img": "https://images.euronews.com/articles/stories/10/02/18/21/696x392_cmsv2_dd11eb62-91ad-5fd2-a514-febf87257366-10021821.jpg",
-   "img_src": "Euronews",
-   "fresh": true,
-   "n": 5,
-   "lat": 30.97,
-   "lon": 70.55,
+   "u": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214",
+   "img": "https://e3.365dm.com/26/12/1920x1080/skynews-pakistan-attack_7425624.jpg?20261205204651",
+   "img_src": "Sky News",
+   "fresh": false,
+   "n": 7,
+   "lat": 30.58,
+   "lon": 70.1,
    "place": "Пакистан",
    "place_en": "Pakistan",
    "id": 2,
-   "t_en": "Attack on Canadian-operated mining project in Pakistan kills five",
-   "x_en": "Pakistan's resource-rich Balochistan province has long faced a separatist insurgency, with militants accusing Islamabad of exploiting natural resources at the expense of local communities."
+   "t_en": "Eight hostages among 16 killed after gold mine attack",
+   "x_en": "An attack on a gold mine in southwest Pakistan, has left eight hostages, seven gunmen and a soldier dead, officials have said."
   },
   {
-   "t": "Глава «Хезболлы» обещает политическую кампанию по защите «существования» группировки",
-   "x": "Наим Касем критикует правительство после того, как дело о взрывчатых веществах было передано в Судебный совет, и говорит, что протесты будут продолжаться.",
-   "r": "Ближний Восток",
-   "c": "Политика",
-   "imp": 91,
-   "ten": 63,
-   "ago": 26,
+   "t": "Смотрите: Что мы знаем о нападении на шахту в Пакистане",
+   "x": "По данным властей, трое иностранных граждан и пять пакистанцев были убиты в результате нападения боевиков на горнодобывающий проект в пакистанском регионе Белуджистан.",
+   "r": "Азия",
+   "c": "Конфликты",
+   "imp": 84,
+   "ten": 93,
+   "ago": 120,
    "s": [
-    "Al Jazeera",
-    "NYT",
-    "Middle East Eye",
-    "The Hindu"
+    "BBC",
+    "DW",
+    "The Guardian",
+    "CNA",
+    "Reuters"
    ],
-   "u": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-hezbollah-leader-bqcf/05int-hezbollah-leader-bqcf-mediumSquareAt3X.jpg",
-   "img_src": "NYT",
-   "fresh": true,
-   "n": 4,
-   "lat": 33.99,
-   "lon": 34.87,
-   "place": "Ливан",
-   "place_en": "Lebanon",
+   "u": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3c0f/live/0be493b0-f0f1-11f1-a094-5fdc692f3e33.jpg",
+   "img_src": "BBC",
+   "fresh": false,
+   "n": 6,
+   "lat": 31.06,
+   "lon": 69.5,
+   "place": "Пакистан",
+   "place_en": "Pakistan",
    "id": 3,
-   "t_en": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-   "x_en": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue."
+   "t_en": "Watch: What we know about attack on Pakistan mine",
+   "x_en": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say."
   },
   {
-   "t": "Пилот спасен после крушения американского истребителя в Ормузском проливе",
-   "x": "Дональд Трамп говорит, что пилот \"находится в отличной форме\" и \"никто точно не знает, что случилось с самолетом\".",
-   "r": "Америка",
-   "c": "Конфликты",
-   "imp": 87,
-   "ten": 40,
-   "ago": 28,
-   "s": [
-    "BBC",
-    "DW",
-    "France 24",
-    "CNBC",
-    "Washington Post",
-    "CBS News",
-    "Fox News",
-    "Africanews",
-    "Dawn",
-    "Reuters"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-   "img_src": "BBC",
-   "fresh": true,
-   "n": 11,
-   "lat": 26.7,
-   "lon": 56.32,
-   "place": "Ормузский пролив",
-   "place_en": "Strait of Hormuz",
-   "id": 4,
-   "t_en": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "x_en": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
-  },
-  {
-   "t": "Британская шпионская служба сообщает, что с момента вторжения на Украине погибли более 600 тысяч российских военнослужащих",
-   "x": "Глава МИ-6 заявил, что потери в России составили более 1,6 миллиона человек.",
-   "r": "Европа",
-   "c": "Конфликты",
-   "imp": 86,
-   "ten": 95,
-   "ago": 12,
-   "s": [
-    "ABC News",
-    "The Hindu",
-    "AP"
-   ],
-   "u": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127",
-   "img": "https://s.abcnews.com/images/International/wirestory_21e5dbd1accf1235548f3487fea4590b_16x9_1600.jpg",
-   "img_src": "ABC News",
-   "fresh": true,
-   "n": 3,
-   "lat": 60.85,
-   "lon": 96.05,
-   "place": "Россия",
-   "place_en": "Russia",
-   "id": 5,
-   "t_en": "Over 600,000 Russian troops killed in Ukraine since invasion, UK spy agency says",
-   "x_en": "MI6 chief says Russia has suffered more than 1.6 million casualties."
-  },
-  {
-   "t": "Трое иностранцев из восьми погибли при нападении боевиков на шахту в Пакистане",
-   "x": "Еще десятки человек оказались заложниками в результате нападения на горнодобывающий проект Реко Дик в Белуджистане.",
-   "r": "Азия",
-   "c": "Конфликты",
-   "imp": 81,
-   "ten": 81,
-   "ago": 34,
-   "s": [
-    "BBC",
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-   "img_src": "BBC",
-   "fresh": true,
-   "n": 3,
-   "lat": 31.17,
-   "lon": 69.73,
-   "place": "Пакистан",
-   "place_en": "Pakistan",
-   "id": 6,
-   "t_en": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "x_en": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
-  },
-  {
-   "t": "По меньшей мере пять человек погибли в результате взрыва мины в Пакистане, десятки все еще находятся в заложниках",
-   "x": "Ситуация с заложниками развивается после нападения региональных сепаратистов на горнодобывающий объект в юго-западной пакистанской провинции Белуджистан. Несколько человек были убиты и еще около двух десятков пакистанских и иностранных граждан были взяты в заложники. Белуджи",
-   "r": "Азия",
-   "c": "Конфликты",
-   "imp": 79,
-   "ten": 95,
-   "ago": 188,
-   "s": [
-    "France 24",
-    "Sky News",
-    "NPR",
-    "Fox News"
-   ],
-   "u": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
-   "img": "https://s.france24.com/media/display/a7fd8656-f0c6-11f1-81bb-7347ce762d59/w:1024/p:16x9/EN-20261205-160156-160341-CS.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 4,
-   "lat": 30.19,
-   "lon": 70.57,
-   "place": "Пакистан",
-   "place_en": "Pakistan",
-   "id": 7,
-   "t_en": "At least five killed in Pakistan mine attack, dozens still held hostage",
-   "x_en": "A hostage situation is underway after an attack on a mining facility in Pakistan's southwestern Balochistan province by regional separatists. Several people were killed and around two dozen more Pakistani and foreign nationals have been taken hostage. Balochis"
-  },
-  {
-   "t": "В Гамбии завершились выборы: Адама Бэрроу баллотируется на третий срок",
-   "x": "Экономические трудности и застопорившиеся демократические реформы давят на избирателей.",
-   "r": "Европа",
-   "c": "Политика",
-   "imp": 77,
-   "ten": 41,
-   "ago": 113,
-   "s": [
-    "Al Jazeera",
-    "DW",
-    "ABC News",
-    "Africanews",
-    "The Hindu",
-    "Reuters",
-    "AP"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
-   "img": "https://s.abcnews.com/images/International/wirestory_83fafad617e61a00124e8229472a4306_16x9_1600.jpg",
-   "img_src": "ABC News",
-   "fresh": false,
-   "n": 8,
-   "lat": null,
-   "lon": null,
-   "place": "",
-   "place_en": "",
-   "id": 8,
-   "t_en": "Polls close in The Gambia as Adama Barrow seeks third term",
-   "x_en": "Economic hardship and stalled democratic reforms weigh on voters."
-  },
-  {
-   "t": "Глава МИ-6 предупреждает о «катастрофических рисках» использования ИИ и использования Россией когнитивной войны",
-   "x": "Блез Метревели говорит, что использование искусственного интеллекта приближает линию фронта «все ближе к дому» и призывает людей сохранять свободу действий. Почему глава МИ-6 выступил с предупреждениями о российских кибератаках с использованием искусственного интеллекта? Глава британской внешней разведки предупредил",
+   "t": "Глава МИ-6 предупреждает о «катастрофических рисках» ИИ и призывает к коллективным действиям по преодолению «опасности»",
+   "x": "В своем редком публичном выступлении в Дохе глава британской разведки предупредил о наступающем периоде кибер-разрушений и потенциально катастрофических рисках, связанных с оружием с использованием искусственного интеллекта, одновременно обвинив Россию в эскалации дезинформации по всей Европе.",
    "r": "Европа",
    "c": "Наука",
-   "imp": 77,
-   "ten": 56,
-   "ago": 133,
+   "imp": 83,
+   "ten": 57,
+   "ago": 78,
    "s": [
-    "The Guardian",
+    "France 24",
     "CNBC",
     "CBS News",
     "ABC News",
     "Dawn",
-    "Reuters",
     "AP"
    ],
-   "u": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-   "img": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=700&quality=85&auto=format&fit=max&s=625580b843d5fac74f5f57c6b153b62d",
-   "img_src": "The Guardian",
+   "u": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril",
+   "img": "https://s.france24.com/media/display/d143d59a-f0a5-11f1-a72a-7347ce762d59/w:1024/p:16x9/25e0152e6784427c8317ca8237695f24d8284512.jpg",
+   "img_src": "France 24",
    "fresh": false,
-   "n": 7,
-   "lat": 61.96,
-   "lon": 95.22,
-   "place": "Россия",
-   "place_en": "Russia",
-   "id": 9,
-   "t_en": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-   "x_en": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warne"
-  },
-  {
-   "t": "Коалиция во главе с Саудовской Аравией начинает ответные меры, поскольку хуситы угрожают Эр-Рияду",
-   "x": "Хуситы предупреждают авиакомпании о воздушном пространстве Саудовской Аравии, когда авианалеты коалиции обрушились на столицу Йемена Сану.",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 77,
-   "ten": 78,
-   "ago": 176,
-   "s": [
-    "Al Jazeera",
-    "Fox News",
-    "The Hindu",
-    "Reuters"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/yemen-houthis.jpg?ve=1&tl=1",
-   "img_src": "Fox News",
-   "fresh": false,
-   "n": 4,
-   "lat": 15.48,
-   "lon": 44.05,
-   "place": "Сана",
-   "place_en": "Sanaa",
-   "id": 10,
-   "t_en": "Saudi-led coalition launches response as Houthis threaten Riyadh",
-   "x_en": "Houthis warn airlines over Saudi airspace as coalition air raids hit the Yemeni capital, Sanaa."
+   "n": 6,
+   "lat": 53.65,
+   "lon": -3.2,
+   "place": "Великобритания",
+   "place_en": "United Kingdom",
+   "id": 4,
+   "t_en": "MI6 chief warns of AI's 'catastrophic risks', urges collective action over 'peril'",
+   "x_en": "In a rare public speech in Doha, Britain's spy chief warned of a coming period of cyber disruption and potentially catastrophic AI-enabled weapons risks, while accusing Russia of escalating disinformation across Europe."
   },
   {
    "t": "В результате пожара в тоннеле на автомагистрали в Китае погибли 26 человек, сообщают государственные СМИ",
    "x": "По сообщениям государственных СМИ, в автодорожном туннеле в южной провинции Китая загорелся грузовик.",
    "r": "Азия",
    "c": "Конфликты",
-   "imp": 74,
-   "ten": 66,
-   "ago": 197,
+   "imp": 80,
+   "ten": 70,
+   "ago": 129,
    "s": [
     "BBC",
     "The Guardian",
     "Euronews",
     "CBS News",
     "The Hindu",
-    "Reuters"
+    "Japan Times"
    ],
    "u": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
    "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
@@ -461,123 +291,78 @@
    "lon": 103.64,
    "place": "Китай",
    "place_en": "China",
-   "id": 11,
+   "id": 5,
    "t_en": "Highway tunnel fire in China kills 26, state media reports",
    "x_en": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
   },
   {
-   "t": "Война сделала Иран «сильнее», заявил министр иностранных дел в вызывающей речи на форуме в Дохе",
-   "x": "Министр иностранных дел Ирана предупредил, что напряженность в отношениях с Вашингтоном может выйти из-под контроля, заявив, что Тегеран готов к дальнейшим боевым действиям, но остается открытым для переговоров. Он также коснулся ядерной программы Ирана, безопасности в Персидском заливе и войны в Ливане.",
-   "r": "Ближний Восток",
+   "t": "Сколько самолетов США пострадало в войне с Ираном, когда F-16 был сбит недалеко от Ормуза?",
+   "x": "С момента начала американо-израильской войны с Ираном в феврале было потеряно или повреждено по меньшей мере 82 американских самолета, в основном это беспилотники.",
+   "r": "Америка",
    "c": "Конфликты",
    "imp": 73,
-   "ten": 80,
-   "ago": 11,
+   "ten": 52,
+   "ago": 173,
    "s": [
-    "Euronews",
-    "AP"
-   ],
-   "u": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum",
-   "img": "https://images.euronews.com/articles/stories/10/02/21/64/696x392_cmsv2_f700e177-b424-5cc5-9f4c-4901916c140e-10022164.jpg",
-   "img_src": "Euronews",
-   "fresh": true,
-   "n": 2,
-   "lat": 32.0,
-   "lon": 54.81,
-   "place": "Иран",
-   "place_en": "Iran",
-   "id": 12,
-   "t_en": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum",
-   "x_en": "Iran's foreign minister warned that tensions with Washington could spiral out of control, saying Tehran was prepared for further fighting but remained open to talks. He also addressed Iran's nuclear programme, Gulf security and the war in Lebanon."
-  },
-  {
-   "t": "Саудовская Аравия обвиняет хуситов в нападении на порт и другие новости Ближнего Востока",
-   "x": "Саудовская Аравия и повстанцы-хуситы обменялись ударами, что привело к эскалации напряженности в регионе.",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 71,
-   "ten": 76,
-   "ago": 18,
-   "s": [
-    "ABC News",
-    "AP"
-   ],
-   "u": "https://abcnews.com/International/wireStory/saudi-arabia-accuses-houthis-port-attack-mideast-news-138686983",
-   "img": "https://s.abcnews.com/images/International/wirestory_9e75a295d3fb01036a73ab0c8fd96e6c_16x9_1600.jpg",
-   "img_src": "ABC News",
-   "fresh": true,
-   "n": 2,
-   "lat": 15.55,
-   "lon": 44.34,
-   "place": "Сана",
-   "place_en": "Sanaa",
-   "id": 13,
-   "t_en": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
-   "x_en": "Saudi Arabia and Houthi rebels have traded strikes, escalating tensions in the region"
-  },
-  {
-   "t": "Куба осуждает самолет, сбрасывающий листовки, за «нарушение» ее воздушного пространства",
-   "x": "Президент Мигель Диас Канель заявил, что инцидент в столице Кубы Гаване был «явной контрреволюционной провокацией».",
-   "r": "Америка",
-   "c": "Политика",
-   "imp": 68,
-   "ten": 40,
-   "ago": 217,
-   "s": [
-    "BBC",
-    "The Guardian",
+    "Al Jazeera",
+    "DW",
+    "CNBC",
     "Washington Post",
+    "Fox News",
+    "Dawn",
     "Reuters"
    ],
-   "u": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
-   "img_src": "BBC",
+   "u": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/f-16c-fighting-falcon-nevada-test-training-range.jpg?ve=1&tl=1",
+   "img_src": "Fox News",
    "fresh": false,
-   "n": 4,
-   "lat": 20.71,
-   "lon": -78.92,
-   "place": "Куба",
-   "place_en": "Cuba",
-   "id": 14,
-   "t_en": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-   "x_en": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
+   "n": 7,
+   "lat": 26.93,
+   "lon": 56.43,
+   "place": "Ормузский пролив",
+   "place_en": "Strait of Hormuz",
+   "id": 6,
+   "t_en": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+   "x_en": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones."
   },
   {
-   "t": "Верховный суд США отказался приостановить казнь стрелка на военной базе",
-   "x": "Нидал Хасан должен быть казнен в субботу в Форт-Худе в Техасе, на той же военной базе, где он совершил массовый расстрел в 2009 году.",
-   "r": "Америка",
+   "t": "Глава «Хезболлы» обещает политическую кампанию по защите «существования» группировки",
+   "x": "Наим Касем критикует правительство после того, как дело о взрывчатых веществах было передано в Судебный совет, и говорит, что протесты будут продолжаться.",
+   "r": "Ближний Восток",
    "c": "Политика",
-   "imp": 67,
-   "ten": 48,
-   "ago": 116,
+   "imp": 71,
+   "ten": 61,
+   "ago": 220,
    "s": [
-    "Euronews",
+    "Al Jazeera",
+    "Washington Post",
     "The Hindu",
     "Reuters"
    ],
-   "u": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
-   "img": "https://images.euronews.com/articles/stories/10/02/15/82/696x392_cmsv2_c243f071-04c0-572a-bb0a-c7361d5613b2-10021582.jpg",
-   "img_src": "Euronews",
+   "u": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+   "img": "https://th-i.thgim.com/public/incoming/st6i7j/article71781849.ece/alternates/LANDSCAPE_1200/Hezbollah-rejecG38FP3DUL.4.jpg.jpg",
+   "img_src": "The Hindu",
    "fresh": false,
    "n": 4,
-   "lat": 40.44,
-   "lon": -97.38,
-   "place": "США",
-   "place_en": "United States",
-   "id": 15,
-   "t_en": "US Supreme Court refuses to halt execution of military base shooter",
-   "x_en": "Nidal Hasan is scheduled to be executed on Saturday at Fort Hood in Texas, the same military base where he carried out the 2009 mass shooting."
+   "lat": 33.99,
+   "lon": 34.87,
+   "place": "Ливан",
+   "place_en": "Lebanon",
+   "id": 7,
+   "t_en": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+   "x_en": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue."
   },
   {
    "t": "От «Сигналгейта» до пресс-секретаря Белого дома: кто такой новый пресс-секретарь Трампа Майк Вальц?",
    "x": "Вальц должен вступить во владение в январе, после того как должность осталась вакантной после пятидневного пребывания Кэти Захарии в октябре в должности.",
    "r": "Америка",
    "c": "Политика",
-   "imp": 65,
+   "imp": 69,
    "ten": 40,
-   "ago": 272,
+   "ago": 203,
    "s": [
     "BBC",
+    "Al Jazeera",
     "DW",
     "France 24",
     "Sky News",
@@ -585,8 +370,7 @@
     "Euronews",
     "Dawn",
     "The Hindu",
-    "Japan Times",
-    "AP"
+    "Japan Times"
    ],
    "u": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
    "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
@@ -597,65 +381,216 @@
    "lon": -76.7,
    "place": "Вашингтон",
    "place_en": "Washington",
-   "id": 16,
+   "id": 8,
    "t_en": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
    "x_en": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
   },
   {
-   "t": "Экс-советник Трампа Джон Болтон заключен в тюрьму за неправильное обращение с секретными материалами",
-   "x": "Бывший советник Трампа по национальной безопасности приговорен к шести месяцам лишения свободы за распространение дневниковых записей, посвященных брифингам на высоком уровне и встречам со своей семьей.",
-   "r": "Америка",
-   "c": "Политика",
-   "imp": 63,
-   "ten": 42,
-   "ago": 312,
+   "t": "Девять человек погибли в результате нападения белуджских сепаратистов на шахту в Пакистане",
+   "x": "Девять человек погибли в результате нападения белуджских сепаратистов на золотомедный рудник Реко-Дик в Пакистане.",
+   "r": "Азия",
+   "c": "Конфликты",
+   "imp": 69,
+   "ten": 92,
+   "ago": 352,
    "s": [
-    "BBC",
+    "Al Jazeera",
     "France 24",
     "Euronews",
-    "Kyiv Independent",
-    "The Hindu",
-    "Japan Times",
-    "Reuters"
+    "Fox News"
    ],
-   "u": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
-   "img_src": "BBC",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+   "img": "https://s.france24.com/media/display/a7fd8656-f0c6-11f1-81bb-7347ce762d59/w:1024/p:16x9/EN-20261205-160156-160341-CS.jpg",
+   "img_src": "France 24",
    "fresh": false,
-   "n": 7,
-   "lat": 38.3,
-   "lon": -98.53,
-   "place": "США",
-   "place_en": "United States",
-   "id": 17,
-   "t_en": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-   "x_en": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
+   "n": 4,
+   "lat": 30.0,
+   "lon": 69.35,
+   "place": "Пакистан",
+   "place_en": "Pakistan",
+   "id": 9,
+   "t_en": "Nine killed in Baloch separatist attack on Pakistan mine",
+   "x_en": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan."
   },
   {
-   "t": "Трамп переименовал калифорнийский лес в честь кинозвезды Джона Уэйна",
-   "x": "Переименование Трампом Национального леса Сан-Бернардино произошло после того, как имя актера было удалено из близлежащего аэропорта.",
-   "r": "Америка",
+   "t": "Nvidia проверяет поставки на Тайвань и откладывает отчет о прибылях и убытках",
+   "x": "Задержка произошла на фоне продолжающегося расследования совета директоров в отношении генерального директора Дженсена Хуанга и потенциальных нарушений экспортного контроля.",
+   "r": "Азия",
    "c": "Общее",
-   "imp": 62,
-   "ten": 43,
-   "ago": 153,
+   "imp": 68,
+   "ten": 40,
+   "ago": 1,
    "s": [
-    "BBC",
+    "Nikkei Asia",
+    "Japan Times"
+   ],
+   "u": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/thumbs/400x400/577659.jpg",
+   "img_src": "Japan Times",
+   "fresh": true,
+   "n": 2,
+   "lat": 22.94,
+   "lon": 121.58,
+   "place": "Тайвань",
+   "place_en": "Taiwan",
+   "id": 10,
+   "t_en": "Nvidia probes Taiwan shipments, delays earnings filing",
+   "x_en": "The delay comes amid an ongoing board investigation into CEO Jensen Huang and potential export-control violations."
+  },
+  {
+   "t": "Фанаты «Манчестер Юнайтед» заблокировали командный автобус и отложили матч в Ковентри",
+   "x": "Фанаты «Манчестер Юнайтед» заблокировали выезд автобуса команды с тренировочной базы, что задержало их матч против «Ковентри Сити».",
+   "r": "Мир",
+   "c": "Общее",
+   "imp": 68,
+   "ten": 46,
+   "ago": 230,
+   "s": [
+    "Al Jazeera",
+    "Washington Post",
+    "ABC Australia",
+    "Reuters"
+   ],
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
+   "img": "https://live-production.wcms.abc-cdn.net.au/db854fd0c4607e1affef9bd501ee7cb1?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=252&width=862&height=485",
+   "img_src": "ABC Australia",
+   "fresh": false,
+   "n": 4,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 11,
+   "t_en": "Man United fans block team bus, delaying Coventry match",
+   "x_en": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City."
+  },
+  {
+   "t": "Посольство США выпустило предупреждение об угрозах бандитских нападений в Гватемале",
+   "x": "Посольство США сообщило, что достоверные разведывательные данные указывают на то, что банда MS-13 планировала нападения в нескольких районах столицы Гватемалы.",
+   "r": "Америка",
+   "c": "Конфликты",
+   "imp": 66,
+   "ten": 81,
+   "ago": 185,
+   "s": [
+    "CBS News",
+    "ABC News",
+    "AP"
+   ],
+   "u": "https://www.cbsnews.com/news/guatemala-city-ms-13-gang-attack-warning/",
+   "img": "https://s.abcnews.com/images/Travel/wirestory_3b4cdee771ae98a1ada48b90ffd052af_16x9_1600.jpg",
+   "img_src": "ABC News",
+   "fresh": false,
+   "n": 3,
+   "lat": 39.06,
+   "lon": -98.27,
+   "place": "США",
+   "place_en": "United States",
+   "id": 12,
+   "t_en": "U.S. Embassy issues warning over gang attack threats in Guatemala City",
+   "x_en": "The U.S. Embassy said credible intelligence indicated that the MS-13 gang was plotting attacks in several areas of Guatemala's capital."
+  },
+  {
+   "t": "Война в Иране в прямом эфире: КСИР сообщает, что горят пять танкеров; Протесты Хезболлы в Бейруте",
+   "x": "\"Хезболла\" заявляет, что ее сторонники продолжат протестовать против решения передать дело об оружии в высший суд страны.",
+   "r": "Ближний Восток",
+   "c": "Экономика",
+   "imp": 62,
+   "ten": 60,
+   "ago": 70,
+   "s": [
+    "Al Jazeera",
+    "Times of India"
+   ],
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+   "img": "https://static.toiimg.com/photo/msid-136490300,imgsize-124552.cms",
+   "img_src": "Times of India",
+   "fresh": false,
+   "n": 3,
+   "lat": 33.93,
+   "lon": 35.8,
+   "place": "Бейрут",
+   "place_en": "Beirut",
+   "id": 13,
+   "t_en": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+   "x_en": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country's highest court."
+  },
+  {
+   "t": "Украинские ракеты и дроны нацелены на российский химический завод в Тверской области",
+   "x": "Завод производит топливо для крылатых ракет, а также присадки для дизельного топлива и авиационного керосина, заявили в Вооруженных силах Украины после предыдущего нападения украинской стороны на этот завод 9 октября.",
+   "r": "Европа",
+   "c": "Конфликты",
+   "imp": 61,
+   "ten": 95,
+   "ago": 29,
+   "s": [
+    "Kyiv Independent"
+   ],
+   "u": "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/",
+   "img": "https://assets.kyivindependent.com/content/images/2026/12/Screenshot-2026-12-05-at-7_01_54-PM_20261206-000448_20261206-003602.png",
+   "img_src": "Kyiv Independent",
+   "fresh": true,
+   "n": 1,
+   "lat": 49.93,
+   "lon": 32.17,
+   "place": "Украина",
+   "place_en": "Ukraine",
+   "id": 14,
+   "t_en": "Ukrainian missiles, drones reportedly target Russian chemical plant in Tver Oblast",
+   "x_en": "The site produces cruise missile fuel, as well as additives for diesel and aviation kerosene, Ukraine's Armed Forces said after a previous Ukrainian attack targeted the site on Oct. 9."
+  },
+  {
+   "t": "Офицер ICE застрелил мужчину в Сан-Антонио; Пострадавший в критическом состоянии, сообщили в полиции",
+   "x": "Мужчина с ранением в туловище госпитализирован в критическом состоянии; Сотрудники ICE убили по меньшей мере пять человек в перестрелках с момента начала репрессий против иммиграции",
+   "r": "Мир",
+   "c": "Конфликты",
+   "imp": 61,
+   "ten": 68,
+   "ago": 88,
+   "s": [
     "The Hindu",
     "AP"
    ],
-   "u": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg",
+   "u": "https://www.thehindu.com/news/international/ice-officer-shoots-man-in-san-antonio/article71778969.ece",
+   "img": "https://th-i.thgim.com/public/incoming/kve8d9/article71779178.ece/alternates/LANDSCAPE_1200/ICE_Shooting_San_Antonio_59953.jpg",
+   "img_src": "The Hindu",
+   "fresh": false,
+   "n": 2,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 15,
+   "t_en": "ICE officer shoots man in San Antonio; victim in critical condition, say police",
+   "x_en": "Man shot in the torso, hospitalised in critical condition; ICE officers have killed at least five people in shootings since immigration crackdown began"
+  },
+  {
+   "t": "Пилот спасен после крушения американского истребителя в Ормузском проливе",
+   "x": "Дональд Трамп говорит, что пилот \"находится в отличной форме\" и \"никто точно не знает, что случилось с самолетом\".",
+   "r": "Америка",
+   "c": "Конфликты",
+   "imp": 61,
+   "ten": 40,
+   "ago": 366,
+   "s": [
+    "BBC",
+    "France 24",
+    "Africanews",
+    "The Hindu",
+    "Japan Times"
+   ],
+   "u": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
    "img_src": "BBC",
    "fresh": false,
-   "n": 3,
-   "lat": 33.91,
-   "lon": -118.19,
-   "place": "Лос-Анджелес",
-   "place_en": "Los Angeles",
-   "id": 18,
-   "t_en": "Trump renames California forest after film star John Wayne",
-   "x_en": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport."
+   "n": 5,
+   "lat": 26.7,
+   "lon": 56.32,
+   "place": "Ормузский пролив",
+   "place_en": "Strait of Hormuz",
+   "id": 16,
+   "t_en": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+   "x_en": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
   },
   {
    "t": "Угрозы искусственного интеллекта вызывают рост акций кибербезопасности по всей Азии",
@@ -677,58 +612,87 @@
    "lon": null,
    "place": "",
    "place_en": "",
-   "id": 19,
+   "id": 17,
    "t_en": "AI threats spark cybersecurity stock rally across Asia",
    "x_en": ""
   },
   {
-   "t": "\"Хезболла\" заявляет, что создает политическое движение для защиты своего существования",
-   "x": "Это произошло после нескольких дней протестов сторонников «Хезболлы», ознаменовавших значительную эскалацию политической напряженности в Ливане.",
-   "r": "Ближний Восток",
-   "c": "Общее",
-   "imp": 60,
-   "ten": 91,
-   "ago": 38,
-   "s": [
-    "BBC"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
-   "img_src": "BBC",
-   "fresh": true,
-   "n": 1,
-   "lat": 34.37,
-   "lon": 36.02,
-   "place": "Ливан",
-   "place_en": "Lebanon",
-   "id": 20,
-   "t_en": "Hezbollah says it is launching political movement to defend its existence",
-   "x_en": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon."
-  },
-  {
-   "t": "«Фейковая» стенограмма разговора Макрона и Бёрнема: Чего пытается добиться Москва?",
-   "x": "Франция и Великобритания назвали «грубой подделкой» стенограмму предполагаемого телефонного разговора между их лидерами о необходимости продолжения войны на Украине, обвинив Россию в «новом минимуме», направленном на отвлечение внимания от мирных усилий на Украине. Европейский",
+   "t": "Глава МИ-6 предупреждает о «российской лжи», подкрепленной искусственным интеллектом, который может повлиять на ключевые выборы",
+   "x": "Великобритания ожидает, что в следующем году Россия обрушит шквал вооружённой лжи в попытке посеять раскол и подорвать демократию по всей Европе, дал понять глава МИ-6.",
    "r": "Европа",
-   "c": "Конфликты",
+   "c": "Наука",
    "imp": 60,
-   "ten": 48,
-   "ago": 71,
+   "ten": 44,
+   "ago": 70,
    "s": [
-    "France 24",
+    "Sky News",
     "Kyiv Independent"
    ],
-   "u": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
-   "img": "https://s.france24.com/media/display/b8af1d14-f0c3-11f1-9bbd-7347ce762d59/w:1024/p:16x9/2026-12-05T153042Z-947168927-RC2R1PAXWEVM-RTRMADP-3-RUSSIA-PUTIN-ICEBREAKER.jpg",
-   "img_src": "France 24",
+   "u": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
+   "img": "https://e3.365dm.com/25/11/1920x1080/skynews-kremlin-russia-putin_7084879.jpg?20251118110248",
+   "img_src": "Sky News",
    "fresh": false,
    "n": 2,
-   "lat": 55.88,
-   "lon": 37.56,
-   "place": "Москва",
-   "place_en": "Moscow",
-   "id": 21,
-   "t_en": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
-   "x_en": "France and Britain have dismissed as a \"crude forgery\" a transcript of a purported phone call between their leaders about the need to keep the war in Ukraine going, accusing Russia of a \"new low\" aimed at distracting from peace efforts in Ukraine. The European"
+   "lat": 61.64,
+   "lon": 95.99,
+   "place": "Россия",
+   "place_en": "Russia",
+   "id": 18,
+   "t_en": "MI6 chief warns of 'Russian lies' boosted by AI set to sway key elections",
+   "x_en": "The UK expects Russia to unleash a barrage of weaponised lies next year in an attempt to create division and undermine democracies across Europe, the head of MI6 has signalled."
+  },
+  {
+   "t": "Конвой лидера оппозиции Венесуэлы подвергся нападению во время паломничества к базилике",
+   "x": "По данным Национального союза работников прессы, никто не пострадал после того, как проправительственные протестующие, известные на местном уровне как чависты, повредили автомобили в колонне.",
+   "r": "Америка",
+   "c": "Политика",
+   "imp": 60,
+   "ten": 53,
+   "ago": 80,
+   "s": [
+    "Japan Times",
+    "Reuters"
+   ],
+   "u": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/venezuela-opposition-chief-convoy-attacked/",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577690.jpg",
+   "img_src": "Japan Times",
+   "fresh": false,
+   "n": 2,
+   "lat": 6.74,
+   "lon": -65.31,
+   "place": "Венесуэла",
+   "place_en": "Venezuela",
+   "id": 19,
+   "t_en": "Venezuela opposition leader’s convoy attacked during pilgrimage to basilica",
+   "x_en": "No one was hurt after pro-government protesters, known locally as chavistas, damaged vehicles in the convoy, the National Press Workers' Union said."
+  },
+  {
+   "t": "Бэрроу баллотируется на третий срок на президентских выборах в Гамбии",
+   "x": "Опросы показывают, что действующий президент Адама Бэрроу находится на пути к третьей победе на выборах, несмотря на растущую обеспокоенность избирателей инфляцией и нестабильным электроснабжением страны.",
+   "r": "Европа",
+   "c": "Политика",
+   "imp": 60,
+   "ten": 42,
+   "ago": 394,
+   "s": [
+    "DW",
+    "ABC News",
+    "Africanews",
+    "The Hindu",
+    "Reuters"
+   ],
+   "u": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
+   "img": "https://s.abcnews.com/images/International/wirestory_83fafad617e61a00124e8229472a4306_16x9_1600.jpg",
+   "img_src": "ABC News",
+   "fresh": false,
+   "n": 5,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 20,
+   "t_en": "Barrow seeking third term in Gambia's presidential election",
+   "x_en": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply."
   },
   {
    "t": "Россия: Что на самом деле произошло при взрыве в ядерном исследовательском центре?",
@@ -736,152 +700,56 @@
    "r": "Европа",
    "c": "Наука",
    "imp": 59,
-   "ten": 93,
-   "ago": 1174,
+   "ten": 92,
+   "ago": 1511,
    "s": [
     "DW",
-    "Euronews",
     "NYT",
     "Washington Post",
     "CBS News",
     "Fox News"
    ],
    "u": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
-   "img": "https://images.euronews.com/articles/stories/10/02/01/99/696x392_cmsv2_8e45fa94-0ab1-5d14-9ce1-7f073c3b3e3c-10020199.jpg",
-   "img_src": "Euronews",
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/research-equipment-nuclear-1.jpg?ve=1&tl=1",
+   "img_src": "Fox News",
    "fresh": false,
-   "n": 6,
+   "n": 5,
    "lat": 61.65,
    "lon": 93.26,
    "place": "Россия",
    "place_en": "Russia",
-   "id": 22,
+   "id": 21,
    "t_en": "Russia: What really happened at the nuclear research center blast?",
    "x_en": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain."
   },
   {
-   "t": "Корги в рождественских свитерах наслаждаются прогулкой по Лондону в честь покойной королевы Елизаветы II",
-   "x": "Около 150 корги — и их владельцы-люди — наслаждались приятной прогулкой по некоторым лондонским паркам, чтобы отдать ежегодную рождественскую дань уважения покойной королеве Елизавете II.",
+   "t": "Британская шпионская служба сообщает, что с момента вторжения на Украине погибли более 600 тысяч российских военнослужащих",
+   "x": "Глава МИ-6 заявил, что потери в России составили более 1,6 миллиона человек.",
    "r": "Европа",
-   "c": "Общее",
+   "c": "Конфликты",
    "imp": 58,
-   "ten": 40,
-   "ago": 83,
+   "ten": 95,
+   "ago": 349,
    "s": [
     "ABC News",
+    "The Hindu",
     "AP"
    ],
-   "u": "https://abcnews.com/International/wireStory/corgis-christmas-jumpers-enjoy-london-stroll-honor-late-138691230",
-   "img": "https://s.abcnews.com/images/Weird/wirestory_61888f94beb2b04e1dbb4069a6cd31ce_16x9_1600.jpg",
+   "u": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127",
+   "img": "https://s.abcnews.com/images/International/wirestory_21e5dbd1accf1235548f3487fea4590b_16x9_1600.jpg",
    "img_src": "ABC News",
    "fresh": false,
-   "n": 2,
-   "lat": 51.38,
-   "lon": -0.18,
-   "place": "Лондон",
-   "place_en": "London",
-   "id": 23,
-   "t_en": "Corgis in their Christmas jumpers enjoy London stroll in honor of late Queen Elizabeth II",
-   "x_en": "Around 150 corgis — and their human owners — have enjoyed a nice stroll through some of London’s parks to pay their annual Christmas homage to the late Queen Elizabeth II"
+   "n": 3,
+   "lat": 60.85,
+   "lon": 96.05,
+   "place": "Россия",
+   "place_en": "Russia",
+   "id": 22,
+   "t_en": "Over 600,000 Russian troops killed in Ukraine since invasion, UK spy agency says",
+   "x_en": "MI6 chief says Russia has suffered more than 1.6 million casualties."
   },
   {
-   "t": "Япония стремится удвоить объем корпоративных облигаций до $1,9 трлн, выходя за рамки банковского кредитования",
-   "x": "",
-   "r": "Азия",
-   "c": "Экономика",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/business/markets/bonds/japan-seeks-to-double-corporate-bonds-to-1.9tn-in-move-beyond-bank-lending",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F1%2F3%2F2%2F13532311-2-eng-GB%2F752f7b7c653d-4dbd5915-eda6-42f8-8d48-82c9f8d185b5.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": 36.74,
-   "lon": 137.77,
-   "place": "Япония",
-   "place_en": "Japan",
-   "id": 24,
-   "t_en": "Japan seeks to double corporate bonds to $1.9tn in move beyond bank lending",
-   "x_en": ""
-  },
-  {
-   "t": "Япония продвигает искусственный интеллект в поддерживаемом государством строительстве, чтобы облегчить кризис рабочей силы",
-   "x": "",
-   "r": "Азия",
-   "c": "Наука",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-pushes-ai-in-state-backed-construction-to-ease-labor-crunch",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F4%2F9%2F2%2F2%2F13532294-2-eng-GB%2F7548ca4b7372-photo_SXM2026120300007522.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": 35.77,
-   "lon": 137.31,
-   "place": "Япония",
-   "place_en": "Japan",
-   "id": 25,
-   "t_en": "Japan pushes AI in state-backed construction to ease labor crunch",
-   "x_en": ""
-  },
-  {
-   "t": "Китай пригласит рабочих на съезд Коммунистической партии в качестве делегатов",
-   "x": "",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/politics/china-to-invite-gig-workers-to-communist-party-congress-as-delegates",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F3%2F6%2F5%2F2%2F13532563-2-eng-GB%2F19420ef60925-photo_SXM2026112000012840.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": 35.15,
-   "lon": 104.34,
-   "place": "Китай",
-   "place_en": "China",
-   "id": 26,
-   "t_en": "China to invite gig workers to Communist Party congress as delegates",
-   "x_en": ""
-  },
-  {
-   "t": "Трампу, возможно, придется пройти через Си или Путина, чтобы связаться с Кимом",
-   "x": "",
-   "r": "Европа",
-   "c": "Общее",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/opinion/trump-may-have-to-go-through-xi-or-putin-to-reach-kim",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F2%2F6%2F2%2F13522627-1-eng-GB%2F408d5042eb7a-AP26335588123587.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": 40.47,
-   "lon": -99.39,
-   "place": "США",
-   "place_en": "United States",
-   "id": 27,
-   "t_en": "Trump may have to go through Xi or Putin to reach Kim",
-   "x_en": ""
-  },
-  {
-   "t": "Чипы Nvidia «провозятся контрабандой», заявил Дженсен Хуанг на слушаниях в Сенате",
+   "t": "Хотите получить наличные из своего дома? Вот ваши лучшие варианты",
    "x": "",
    "r": "Мир",
    "c": "Общее",
@@ -889,19 +757,115 @@
    "ten": 40,
    "ago": 1,
    "s": [
-    "Nikkei Asia"
+    "CNN"
    ],
-   "u": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-chips-are-being-smuggled-jensen-huang-tells-senate-hearing",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F3%2F8%2F2%2F13532832-3-eng-GB%2F0986639d9da0-2026-12-03T162025Z_247305660_RC2F0PAQG31Q_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
+   "u": "https://www.lendingtree.com/?splitterid=home-equity&cproduct=he&cchannel=content&csource=cnn&cmethod=heform&ccreative=cashoutoptions_housemoneystack&placement_name=sectionfronts&ad_headline=cashoutoptions&ad_image_name=housemoneystack&ctype=sectionfronts&bdst=revshare&mtaid=AC53E&esourceid=6348616",
+   "img": "https://cdn.cnn.com/cnnnext/dam/assets/221020124036-lendingtree-housemoneystack-super-169.jpg",
+   "img_src": "CNN",
    "fresh": true,
    "n": 2,
-   "lat": 40.02,
-   "lon": -98.76,
-   "place": "США",
-   "place_en": "United States",
-   "id": 28,
-   "t_en": "Nvidia chips 'are being smuggled,' Jensen Huang tells Senate hearing",
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 23,
+   "t_en": "Want Cash Out of Your Home? Here Are Your Best Options",
+   "x_en": ""
+  },
+  {
+   "t": "Мечтайте о большем с кредитом под залог собственного капитала",
+   "x": "",
+   "r": "Мир",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "CNN"
+   ],
+   "u": "https://www.lendingtree.com/?splitterid=home-equity&cproduct=he&cchannel=content&csource=cnn&cmethod=heform&ccreative=dreambighomeequity_housemoneystack&placement_name=sectionfronts&ad_headline=dreambighomeequity&ad_image_name=housemoneystack&ctype=sectionfronts&bdst=revshare&mtaid=AC53E&esourceid=6348616",
+   "img": "",
+   "img_src": "",
+   "fresh": true,
+   "n": 1,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 24,
+   "t_en": "Dream Big with a Home Equity Loan",
+   "x_en": ""
+  },
+  {
+   "t": "Эксперты: это лучшая карта с кэшбэком 2022 года",
+   "x": "",
+   "r": "Мир",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "CNN"
+   ],
+   "u": "https://www.fool.com/the-ascent/credit-cards/landing/wells-fargo-active-cash-card-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-welac2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn",
+   "img": "https://g.foolcdn.com/static/affiliates/project/images/social/credit-cards-social.png",
+   "img_src": "CNN (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 25,
+   "t_en": "Experts: this is the best cash back card of 2022",
+   "x_en": ""
+  },
+  {
+   "t": "Это официально: теперь избегайте процентов по кредитным картам в 2024 году",
+   "x": "",
+   "r": "Мир",
+   "c": "Экономика",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "CNN"
+   ],
+   "u": "https://www.fool.com/the-ascent/credit-cards/landing/citi-simplicity-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-citisimp2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn",
+   "img": "https://g.foolcdn.com/static/affiliates/project/images/social/credit-cards-social.png",
+   "img_src": "CNN (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 26,
+   "t_en": "It's official: now avoid credit card interest into 2024",
+   "x_en": ""
+  },
+  {
+   "t": "Начальная годовая процентная ставка 0% до 2024 года — это 100% безумие.",
+   "x": "",
+   "r": "Мир",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "CNN"
+   ],
+   "u": "https://www.fool.com/the-ascent/credit-cards/landing/wells-fargo-reflect-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-welref2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn",
+   "img": "https://cdn.cnn.com/cnnnext/dam/assets/220722105849-theascent-blackcard722-super-169.jpg",
+   "img_src": "CNN",
+   "fresh": true,
+   "n": 1,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 27,
+   "t_en": "0% intro APR until 2024 is 100% insane",
    "x_en": ""
   },
   {
@@ -924,7 +888,7 @@
    "lon": 139.18,
    "place": "Япония",
    "place_en": "Japan",
-   "id": 29,
+   "id": 28,
    "t_en": "Japan goes small on solar as rest of Asia goes big",
    "x_en": ""
   },
@@ -948,7 +912,7 @@
    "lon": 137.96,
    "place": "Япония",
    "place_en": "Japan",
-   "id": 30,
+   "id": 29,
    "t_en": "Jefferies' Japan venture targets $620mn in revenue: SMBC Nikko head",
    "x_en": ""
   },
@@ -972,7 +936,7 @@
    "lon": null,
    "place": "",
    "place_en": "",
-   "id": 31,
+   "id": 30,
    "t_en": "Renesas set to buy shuttered Sharp LCD plant to make chips for AI servers",
    "x_en": ""
   },
@@ -996,7 +960,7 @@
    "lon": 139.76,
    "place": "Япония",
    "place_en": "Japan",
-   "id": 32,
+   "id": 31,
    "t_en": "Japan eyes higher bar for shareholder proposals as corporate burden grows",
    "x_en": ""
   },
@@ -1020,8 +984,32 @@
    "lon": 137.69,
    "place": "Япония",
    "place_en": "Japan",
-   "id": 33,
+   "id": 32,
    "t_en": "Japan hotel rates reach new high as visitors explore country",
+   "x_en": ""
+  },
+  {
+   "t": "Показания Дженсена Хуанга в Сенате: основные выводы и что дальше",
+   "x": "",
+   "r": "Мир",
+   "c": "Общее",
+   "imp": 57,
+   "ten": 40,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/business/tech/semiconductors/jensen-huang-s-senate-testimony-key-takeaways-and-what-s-next",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F0%2F8%2F7%2F3%2F13533780-1-eng-GB%2Fd46fac896996-AP26337670084769.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 39.67,
+   "lon": -96.96,
+   "place": "США",
+   "place_en": "United States",
+   "id": 33,
+   "t_en": "Jensen Huang's Senate testimony: Key takeaways and what's next",
    "x_en": ""
   },
   {
@@ -1108,8 +1096,8 @@
     "Nikkei Asia"
    ],
    "u": "https://asia.nikkei.com/spotlight/comment/south-korea-s-rise-poses-a-question-can-japan-accept-an-equal-partner",
-   "img": "",
-   "img_src": "",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F7%2F0%2F3%2F13533072-2-eng-GB%2Fc3d872ba9c64-photo_SXM2026113000014362.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
    "fresh": true,
    "n": 1,
    "lat": 36.32,
@@ -1195,10 +1183,6 @@
  ],
  "history": [
   {
-   "t": 1796420271105,
-   "v": 49
-  },
-  {
    "t": 1796439817134,
    "v": 49
   },
@@ -1209,139 +1193,143 @@
   {
    "t": 1796499153874,
    "v": 51
+  },
+  {
+   "t": 1796519385171,
+   "v": 51
   }
  ],
  "timeline": [
   {
-   "t": 1796412753874,
-   "v": 49,
-   "n": 37
-  },
-  {
-   "t": 1796416353874,
-   "v": 47,
-   "n": 27
-  },
-  {
-   "t": 1796419953874,
-   "v": 45,
-   "n": 31
-  },
-  {
-   "t": 1796423553874,
-   "v": 47,
-   "n": 28
-  },
-  {
-   "t": 1796427153874,
-   "v": 45,
-   "n": 36
-  },
-  {
-   "t": 1796430753874,
+   "t": 1796432985171,
    "v": 43,
-   "n": 37
+   "n": 35
   },
   {
-   "t": 1796434353874,
-   "v": 41,
-   "n": 42
+   "t": 1796436585171,
+   "v": 42,
+   "n": 30
   },
   {
-   "t": 1796437953874,
-   "v": 41,
-   "n": 34
+   "t": 1796440185171,
+   "v": 44,
+   "n": 32
   },
   {
-   "t": 1796441553874,
-   "v": 46,
-   "n": 46
-  },
-  {
-   "t": 1796445153874,
+   "t": 1796443785171,
    "v": 47,
-   "n": 39
+   "n": 32
   },
   {
-   "t": 1796448753874,
-   "v": 49,
-   "n": 42
-  },
-  {
-   "t": 1796452353874,
-   "v": 46,
+   "t": 1796447385171,
+   "v": 48,
    "n": 33
   },
   {
-   "t": 1796455953874,
-   "v": 52,
-   "n": 37
+   "t": 1796450985171,
+   "v": 51,
+   "n": 33
   },
   {
-   "t": 1796459553874,
+   "t": 1796454585171,
+   "v": 51,
+   "n": 36
+  },
+  {
+   "t": 1796458185171,
    "v": 55,
-   "n": 37
+   "n": 27
   },
   {
-   "t": 1796463153874,
+   "t": 1796461785171,
+   "v": 55,
+   "n": 23
+  },
+  {
+   "t": 1796465385171,
+   "v": 57,
+   "n": 29
+  },
+  {
+   "t": 1796468985171,
    "v": 56,
    "n": 43
   },
   {
-   "t": 1796466753874,
+   "t": 1796472585171,
+   "v": 57,
+   "n": 49
+  },
+  {
+   "t": 1796476185171,
+   "v": 53,
+   "n": 54
+  },
+  {
+   "t": 1796479785171,
+   "v": 51,
+   "n": 59
+  },
+  {
+   "t": 1796483385171,
+   "v": 55,
+   "n": 71
+  },
+  {
+   "t": 1796486985171,
+   "v": 54,
+   "n": 71
+  },
+  {
+   "t": 1796490585171,
+   "v": 56,
+   "n": 62
+  },
+  {
+   "t": 1796494185171,
    "v": 54,
    "n": 62
   },
   {
-   "t": 1796470353874,
-   "v": 54,
-   "n": 77
+   "t": 1796497785171,
+   "v": 57,
+   "n": 70
   },
   {
-   "t": 1796473953874,
-   "v": 54,
-   "n": 87
-  },
-  {
-   "t": 1796477553874,
-   "v": 51,
-   "n": 85
-  },
-  {
-   "t": 1796481153874,
-   "v": 51,
-   "n": 91
-  },
-  {
-   "t": 1796484753874,
-   "v": 52,
-   "n": 103
-  },
-  {
-   "t": 1796488353874,
-   "v": 54,
-   "n": 103
-  },
-  {
-   "t": 1796491953874,
-   "v": 54,
-   "n": 89
-  },
-  {
-   "t": 1796495553874,
-   "v": 49,
-   "n": 104
-  },
-  {
-   "t": 1796499153874,
-   "v": 47,
+   "t": 1796501385171,
+   "v": 57,
    "n": 75
+  },
+  {
+   "t": 1796504985171,
+   "v": 55,
+   "n": 71
+  },
+  {
+   "t": 1796508585171,
+   "v": 54,
+   "n": 68
+  },
+  {
+   "t": 1796512185171,
+   "v": 52,
+   "n": 69
+  },
+  {
+   "t": 1796515785171,
+   "v": 47,
+   "n": 94
+  },
+  {
+   "t": 1796519385171,
+   "v": 46,
+   "n": 68
   }
  ],
  "feeds": [
   {
    "n": "BBC",
-   "items": 24
+   "items": 23
   },
   {
    "n": "Al Jazeera",
@@ -1349,7 +1337,7 @@
   },
   {
    "n": "DW",
-   "items": 12
+   "items": 11
   },
   {
    "n": "France 24",
@@ -1357,7 +1345,7 @@
   },
   {
    "n": "The Guardian",
-   "items": 31
+   "items": 32
   },
   {
    "n": "Sky News",
@@ -1365,27 +1353,27 @@
   },
   {
    "n": "NPR",
-   "items": 7
-  },
-  {
-   "n": "UN News",
    "items": 5
   },
   {
+   "n": "UN News",
+   "items": 0
+  },
+  {
    "n": "CNBC",
-   "items": 23
+   "items": 22
   },
   {
    "n": "Euronews",
-   "items": 28
+   "items": 24
   },
   {
    "n": "NYT",
-   "items": 27
+   "items": 22
   },
   {
    "n": "Washington Post",
-   "items": 11
+   "items": 13
   },
   {
    "n": "CBS News",
@@ -1393,7 +1381,7 @@
   },
   {
    "n": "ABC News",
-   "items": 24
+   "items": 17
   },
   {
    "n": "CNN",
@@ -1401,15 +1389,15 @@
   },
   {
    "n": "Fox News",
-   "items": 8
+   "items": 9
   },
   {
    "n": "ABC Australia",
-   "items": 14
+   "items": 17
   },
   {
    "n": "CNA",
-   "items": 8
+   "items": 6
   },
   {
    "n": "Times of Israel",
@@ -1417,7 +1405,7 @@
   },
   {
    "n": "Middle East Eye",
-   "items": 20
+   "items": 0
   },
   {
    "n": "Arab News",
@@ -1425,15 +1413,15 @@
   },
   {
    "n": "Africanews",
-   "items": 32
+   "items": 21
   },
   {
    "n": "Kyiv Independent",
-   "items": 15
+   "items": 14
   },
   {
    "n": "Yonhap",
-   "items": 33
+   "items": 14
   },
   {
    "n": "Nikkei Asia",
@@ -1441,7 +1429,7 @@
   },
   {
    "n": "The Diplomat",
-   "items": 12
+   "items": 9
   },
   {
    "n": "Dawn",
@@ -1473,7 +1461,9 @@
   }
  ],
  "failed": [
+  "UN News",
   "Times of Israel",
+  "Middle East Eye",
   "Arab News"
  ]
 }

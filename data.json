@@ -1,46 +1,46 @@
 {
- "updated": 1796705888415,
+ "updated": 1796746670042,
  "demo": false,
- "total_articles": 671,
- "second_delta": 2,
+ "total_articles": 698,
+ "second_delta": -1,
  "second_label": "Сглаженный индекс",
  "second_note": "среднее за последние 3 часа",
  "sources": [
   {
    "n": "BBC",
-   "v": 45
+   "v": 47
   },
   {
    "n": "Al Jazeera",
-   "v": 48
+   "v": 56
   },
   {
    "n": "DW",
-   "v": 51
-  },
-  {
-   "n": "France 24",
-   "v": 54
-  },
-  {
-   "n": "The Guardian",
    "v": 52
   },
   {
+   "n": "France 24",
+   "v": 49
+  },
+  {
+   "n": "The Guardian",
+   "v": 47
+  },
+  {
    "n": "Sky News",
-   "v": 42
-  },
-  {
-   "n": "NPR",
-   "v": 48
-  },
-  {
-   "n": "UN News",
    "v": 60
   },
   {
+   "n": "NPR",
+   "v": 46
+  },
+  {
+   "n": "UN News",
+   "v": 63
+  },
+  {
    "n": "CNBC",
-   "v": 41
+   "v": 46
   },
   {
    "n": "Euronews",
@@ -48,19 +48,19 @@
   },
   {
    "n": "NYT",
-   "v": 43
+   "v": 44
   },
   {
    "n": "Washington Post",
-   "v": 49
+   "v": 48
   },
   {
    "n": "CBS News",
-   "v": 43
+   "v": 44
   },
   {
    "n": "ABC News",
-   "v": 54
+   "v": 56
   },
   {
    "n": "CNN",
@@ -68,51 +68,51 @@
   },
   {
    "n": "Fox News",
-   "v": 64
+   "v": 63
   },
   {
    "n": "ABC Australia",
-   "v": 40
-  },
-  {
-   "n": "CNA",
-   "v": 45
-  },
-  {
-   "n": "Africanews",
-   "v": 47
-  },
-  {
-   "n": "Kyiv Independent",
-   "v": 52
-  },
-  {
-   "n": "Yonhap",
-   "v": 40
-  },
-  {
-   "n": "Nikkei Asia",
    "v": 41
   },
   {
-   "n": "The Diplomat",
+   "n": "CNA",
    "v": 49
   },
   {
-   "n": "Dawn",
-   "v": 52
+   "n": "Africanews",
+   "v": 50
   },
   {
-   "n": "Times of India",
+   "n": "Kyiv Independent",
+   "v": 60
+  },
+  {
+   "n": "Yonhap",
    "v": 43
   },
   {
+   "n": "Nikkei Asia",
+   "v": 42
+  },
+  {
+   "n": "The Diplomat",
+   "v": 48
+  },
+  {
+   "n": "Dawn",
+   "v": 51
+  },
+  {
+   "n": "Times of India",
+   "v": 42
+  },
+  {
    "n": "The Hindu",
-   "v": 53
+   "v": 56
   },
   {
    "n": "Politico EU",
-   "v": 40
+   "v": 44
   },
   {
    "n": "Japan Times",
@@ -120,321 +120,198 @@
   },
   {
    "n": "Reuters",
-   "v": 42
+   "v": 45
   },
   {
    "n": "AP",
-   "v": 45
+   "v": 46
   }
  ],
  "regions": [
   {
    "n": "Европа",
-   "v": 48
+   "v": 51
   },
   {
    "n": "Ближний Восток",
-   "v": 55
+   "v": 56
   },
   {
    "n": "Азия",
-   "v": 45
+   "v": 49
   },
   {
    "n": "Африка",
-   "v": 57
+   "v": 51
   },
   {
    "n": "Америка",
-   "v": 48
+   "v": 50
   }
  ],
  "events": [
   {
-   "t": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-   "x": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
-   "r": "Америка",
-   "c": "Политика",
-   "imp": 90,
-   "ten": 66,
-   "ago": 34,
-   "s": [
-    "Al Jazeera",
-    "France 24",
-    "Euronews",
-    "Kyiv Independent",
-    "Japan Times"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
-   "img": "https://s.france24.com/media/display/2565785c-f2ba-11f1-bed9-dbc46eed09f8/w:1024/p:16x9/AP26341731115617.jpg",
-   "img_src": "France 24",
-   "fresh": true,
-   "n": 6,
-   "lat": 39.43,
-   "lon": -98.93,
-   "place": "США",
-   "place_en": "United States",
-   "id": 1,
-   "t_en": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-   "x_en": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations."
-  },
-  {
-   "t": "New York subway teens face murder over Chinese immigrant death",
-   "x": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.",
-   "r": "Америка",
+   "t": "Крайне правые приходят к власти в Германии впервые со времен Второй мировой войны",
+   "x": "Канцлер Германии предупреждает о «глубоком поворотном моменте» после того, как Ульрих Зигмунд из АдГ станет лидером Саксонии-Анхальт.",
+   "r": "Европа",
    "c": "Конфликты",
-   "imp": 89,
-   "ten": 74,
-   "ago": 50,
-   "s": [
-    "Al Jazeera",
-    "France 24",
-    "The Guardian",
-    "The Hindu",
-    "AP"
-   ],
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
-   "img": "https://s.france24.com/media/display/0172a3a2-f283-11f1-b370-dbc46eed09f8/w:1024/p:16x9/2026-12-07T200749Z-1527541098-RC253PAXCUCR-RTRMADP-3-USA-CRIME-NEW-YORK.jpg",
-   "img_src": "France 24",
-   "fresh": true,
-   "n": 7,
-   "lat": 40.86,
-   "lon": -73.64,
-   "place": "Нью-Йорк",
-   "place_en": "New York",
-   "id": 2,
-   "t_en": "New York subway teens face murder over Chinese immigrant death",
-   "x_en": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’."
-  },
-  {
-   "t": "White House uses $300m in settlement funds for Trump's DC projects",
-   "x": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-   "r": "Америка",
-   "c": "Политика",
-   "imp": 88,
-   "ten": 40,
-   "ago": 17,
+   "imp": 93,
+   "ten": 60,
+   "ago": 6,
    "s": [
     "BBC",
-    "Euronews",
+    "France 24",
+    "The Guardian",
+    "Sky News",
+    "NPR",
+    "NYT",
     "The Hindu",
     "Reuters",
     "AP"
    ],
-   "u": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/35c3/live/f12802f0-f276-11f1-99b6-a35a62fa4264.jpg",
+   "u": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
+   "img_src": "BBC",
+   "fresh": true,
+   "n": 13,
+   "lat": 51.63,
+   "lon": 10.4,
+   "place": "Германия",
+   "place_en": "Germany",
+   "id": 1,
+   "t_en": "Far right takes power in German state for first time since World War Two",
+   "x_en": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt."
+  },
+  {
+   "t": "Эфиопский спортсмен Фрехивот Гесесе найден убитым дома",
+   "x": "20-летняя Гезезе приобрела национальную известность в 2024 году, когда завоевала бронзу в беге на 3000 метров с препятствиями на чемпионате мира по легкой атлетике среди юношей до 20 лет в Перу.",
+   "r": "Африка",
+   "c": "Конфликты",
+   "imp": 93,
+   "ten": 77,
+   "ago": 25,
+   "s": [
+    "BBC",
+    "The Guardian",
+    "ABC News",
+    "Africanews",
+    "Reuters"
+   ],
+   "u": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg",
    "img_src": "BBC",
    "fresh": true,
    "n": 5,
-   "lat": 38.73,
-   "lon": -76.97,
-   "place": "Вашингтон",
-   "place_en": "Washington",
-   "id": 3,
-   "t_en": "White House uses $300m in settlement funds for Trump's DC projects",
-   "x_en": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move."
+   "lat": 8.3,
+   "lon": 39.93,
+   "place": "Эфиопия",
+   "place_en": "Ethiopia",
+   "id": 2,
+   "t_en": "Ethiopian athlete Frehiwot Gesese found killed at home",
+   "x_en": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru."
   },
   {
-   "t": "Небоскреб в столице Саудовской Аравии пострадал в результате нападения поддерживаемых Ираном хуситов",
-   "x": "Небоскреб в столице Саудовской Аравии был атакован в воскресенье поддерживаемыми Ираном хуситами, базирующимися в соседнем Йемене, в результате последнего громкого нападения повстанцев на последнем фронте иранской войны.",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 84,
-   "ten": 88,
-   "ago": 113,
-   "s": [
-    "NPR",
-    "NYT",
-    "ABC News",
-    "Dawn",
-    "The Hindu"
-   ],
-   "u": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1666+0+0/resize/2500x1666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F55%2F0e1f00e24e7d958922104540c7bb%2Fap26340598133361.jpg",
-   "img_src": "NPR",
-   "fresh": false,
-   "n": 6,
-   "lat": 15.44,
-   "lon": 44.06,
-   "place": "Сана",
-   "place_en": "Sanaa",
-   "id": 4,
-   "t_en": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-   "x_en": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war."
-  },
-  {
-   "t": "German parties back unified candidate in state vote to block far-right AfD",
-   "x": "Germany's mainstream parties have long maintained a political 'firewall' to keep the far right out of power.",
-   "r": "Европа",
+   "t": "Александрия Окасио-Кортес будет баллотироваться в Сенат в 2028 году",
+   "x": "Она стремится заменить лидера сенатского меньшинства Чака Шумера, который недавно объявил о своем уходе в отставку.",
+   "r": "Америка",
    "c": "Политика",
-   "imp": 83,
-   "ten": 40,
-   "ago": 58,
+   "imp": 89,
+   "ten": 39,
+   "ago": 13,
    "s": [
-    "Al Jazeera",
+    "BBC",
+    "France 24",
     "The Guardian",
-    "NPR",
+    "Times of India",
+    "Reuters",
     "AP"
    ],
-   "u": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
-   "img": "https://i.guim.co.uk/img/media/44b114bde734b20727672a86ac8d28919d2cdad9/530_0_5304_4243/master/5304.jpg?width=700&quality=85&auto=format&fit=max&s=1cb364d4548d339c868f1aa2d94659b9",
-   "img_src": "The Guardian",
+   "u": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg",
+   "img_src": "BBC",
    "fresh": true,
-   "n": 4,
-   "lat": 51.87,
-   "lon": 9.8,
+   "n": 7,
+   "lat": 38.77,
+   "lon": -98.88,
+   "place": "США",
+   "place_en": "United States",
+   "id": 3,
+   "t_en": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "x_en": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
+  },
+  {
+   "t": "Пентагон готовится вывести войска из Европы и прекратить помощь Украине, если правительство США закроется",
+   "x": "Этот шаг призван оказать давление на демократов и республиканцев, чтобы они пришли к соглашению по бюджету к крайнему сроку 11 декабря.",
+   "r": "Америка",
+   "c": "Конфликты",
+   "imp": 85,
+   "ten": 60,
+   "ago": 63,
+   "s": [
+    "BBC",
+    "Al Jazeera",
+    "France 24",
+    "CNBC",
+    "Euronews",
+    "Japan Times",
+    "AP"
+   ],
+   "u": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+   "img_src": "BBC",
+   "fresh": false,
+   "n": 7,
+   "lat": 39.63,
+   "lon": -96.95,
+   "place": "США",
+   "place_en": "United States",
+   "id": 4,
+   "t_en": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "x_en": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
+  },
+  {
+   "t": "🔴Прямой эфир: Тысячи протестующих в восточногерманской земле после прихода к власти крайне правой АдГ",
+   "x": "Государство может стать магнитом для больших, социально консервативных семей немецкого происхождения и враждебной средой для многих иммигрантов.",
+   "r": "Европа",
+   "c": "Политика",
+   "imp": 84,
+   "ten": 39,
+   "ago": 46,
+   "s": [
+    "France 24",
+    "NYT",
+    "CBS News",
+    "Times of India",
+    "Japan Times",
+    "Reuters"
+   ],
+   "u": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power",
+   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-platform-VERSION-01-gcbv/08int-germany-afd-platform-VERSION-01-gcbv-mediumSquareAt3X.jpg",
+   "img_src": "NYT",
+   "fresh": true,
+   "n": 7,
+   "lat": 50.37,
+   "lon": 10.15,
    "place": "Германия",
    "place_en": "Germany",
    "id": 5,
-   "t_en": "German parties back unified candidate in state vote to block far-right AfD",
-   "x_en": "Germany's mainstream parties have long maintained a political 'firewall' to keep the far right out of power."
+   "t_en": "🔴Live: Thousands protest in eastern German state as far-right AfD takes power",
+   "x_en": "The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants."
   },
   {
-   "t": "Начинаются новые круглосуточные торги на Уолл-стрит",
-   "x": "Инвесторы в ключевых азиатских финансовых центрах теперь могут легче торговать акциями США в течение своего рабочего дня.",
-   "r": "Америка",
-   "c": "Экономика",
-   "imp": 80,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "BBC",
-    "Nikkei Asia",
-    "Japan Times"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
-   "img_src": "BBC",
-   "fresh": true,
-   "n": 3,
-   "lat": 40.48,
-   "lon": -74.35,
-   "place": "Нью-Йорк",
-   "place_en": "New York",
-   "id": 6,
-   "t_en": "New 23-hour-a-day Wall Street trading kicks off",
-   "x_en": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day."
-  },
-  {
-   "t": "Australian police arrest citizen accused of spying for China",
-   "x": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 79,
-   "ten": 51,
-   "ago": 13,
-   "s": [
-    "Al Jazeera",
-    "NYT",
-    "Reuters"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
-   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-Oz-spying-fkvj/08int-Oz-spying-fkvj-mediumSquareAt3X.jpg",
-   "img_src": "NYT",
-   "fresh": true,
-   "n": 3,
-   "lat": -25.02,
-   "lon": 132.79,
-   "place": "Австралия",
-   "place_en": "Australia",
-   "id": 7,
-   "t_en": "Australian police arrest citizen accused of spying for China",
-   "x_en": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security."
-  },
-  {
-   "t": "UK to enforce under-16 social media ban from May 2027",
-   "x": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
+   "t": "Бельгийский убийца поменялся одеждой с дочерью, чтобы сбежать из тюрьмы",
+   "x": "Джессика Ланчини отбывала 30 лет тюрьмы под Брюсселем за убийство бывшего мужа в 2019 году.",
    "r": "Европа",
-   "c": "Политика",
-   "imp": 79,
-   "ten": 40,
-   "ago": 92,
-   "s": [
-    "Al Jazeera",
-    "France 24",
-    "The Guardian",
-    "Reuters"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
-   "img": "https://s.france24.com/media/display/b94d4b0e-e549-11f1-9034-1bac47ab2f5d/w:1024/p:16x9/d13615008b57d94a226f74a7421468ebd77d149f.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 4,
-   "lat": 54.75,
-   "lon": -2.0,
-   "place": "Великобритания",
-   "place_en": "United Kingdom",
-   "id": 8,
-   "t_en": "UK to enforce under-16 social media ban from May 2027",
-   "x_en": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue."
-  },
-  {
-   "t": "Айзенкот ведет переговоры о расширении коалиции перед голосованием, которое свергнет Нетаньяху с поста премьер-министра Израиля",
-   "x": "Гади Айзенкот уже несколько недель ведет переговоры с бывшими партнерами Биньямина Нетаньяху по коалиции.",
-   "r": "Ближний Восток",
-   "c": "Политика",
-   "imp": 79,
-   "ten": 46,
-   "ago": 103,
+   "c": "Общее",
+   "imp": 81,
+   "ten": 43,
+   "ago": 78,
    "s": [
     "BBC",
-    "Euronews",
+    "Al Jazeera",
+    "Sky News",
     "NYT",
     "Washington Post",
-    "Dawn",
-    "The Hindu"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
-   "img_src": "BBC",
-   "fresh": false,
-   "n": 8,
-   "lat": 31.21,
-   "lon": 33.77,
-   "place": "Израиль",
-   "place_en": "Israel",
-   "id": 9,
-   "t_en": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-   "x_en": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks."
-  },
-  {
-   "t": "Tesla и SpaceX Илона Маска прекращают переговоры о мегаслиянии",
-   "x": "Объединение двух компаний стало бы одним из крупнейших слияний в истории.",
-   "r": "Азия",
-   "c": "Политика",
-   "imp": 78,
-   "ten": 29,
-   "ago": 1,
-   "s": [
-    "BBC",
-    "CNBC",
-    "Nikkei Asia"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg",
-   "img_src": "BBC",
-   "fresh": true,
-   "n": 3,
-   "lat": 34.5,
-   "lon": 103.16,
-   "place": "Китай",
-   "place_en": "China",
-   "id": 10,
-   "t_en": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-   "x_en": "A combination of the two companies would have marked one of the largest mergers in history."
-  },
-  {
-   "t": "Belgian murderer swaps clothes with daughter to escape prison",
-   "x": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-   "r": "Европа",
-   "c": "Конфликты",
-   "imp": 78,
-   "ten": 44,
-   "ago": 110,
-   "s": [
-    "BBC",
-    "The Guardian",
-    "NYT",
     "CBS News",
     "ABC News",
     "Dawn"
@@ -443,73 +320,198 @@
    "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2528/live/f7916510-f25c-11f1-a094-5fdc692f3e33.png",
    "img_src": "BBC",
    "fresh": false,
-   "n": 6,
+   "n": 8,
    "lat": 51.52,
    "lon": 3.62,
    "place": "Бельгия",
    "place_en": "Belgium",
-   "id": 11,
+   "id": 6,
    "t_en": "Belgian murderer swaps clothes with daughter to escape prison",
    "x_en": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019."
   },
   {
-   "t": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-   "x": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-   "r": "Ближний Восток",
-   "c": "Общее",
+   "t": "Кенийский суд аннулировал сделку по здравоохранению «Америка прежде всего» на сумму 2,5 миллиарда долларов",
+   "x": "Высокий суд Кении во вторник аннулировал многомиллионное соглашение о здравоохранении между правительствами США и Кении, постановив, что это соглашение нарушает Конституцию Кении.",
+   "r": "Америка",
+   "c": "Политика",
    "imp": 77,
-   "ten": 40,
-   "ago": 117,
+   "ten": 25,
+   "ago": 87,
    "s": [
-    "BBC",
-    "Sky News",
-    "Washington Post",
-    "CBS News",
     "ABC News",
-    "Dawn"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg",
-   "img_src": "BBC",
-   "fresh": false,
-   "n": 6,
-   "lat": 4.7,
-   "lon": 101.78,
-   "place": "Малайзия",
-   "place_en": "Malaysia",
-   "id": 12,
-   "t_en": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-   "x_en": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history."
-  },
-  {
-   "t": "China's trade surplus hits record US$1.16 trillion as exports stay strong",
-   "x": "Strong exports, fuelled by the global AI boom, have helped shield China's economy from weak consumer demand and a prolonged investment slump.",
-   "r": "Азия",
-   "c": "Экономика",
-   "imp": 70,
-   "ten": 40,
-   "ago": 74,
-   "s": [
-    "CNA",
+    "Africanews",
     "Reuters",
     "AP"
    ],
-   "u": "https://www.channelnewsasia.com/east-asia/china-trade-record-surplus-exports-strong-6621086",
-   "img": "https://dam.mediacorp.sg/image/upload/s--_nOFHVKO--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-08T024420Z_1_LYNXMPEMB706N_RTROPTP_3_APEC-SUMMIT.JPG?itok=h17VtuAw",
-   "img_src": "CNA",
+   "u": "https://abcnews.com/International/wireStory/kenyan-court-nullifies-25bn-america-health-deal-138747785",
+   "img": "https://s.abcnews.com/images/US/wirestory_5a425c813ff3891261a349809506328f_16x9_1600.jpg",
+   "img_src": "ABC News",
    "fresh": false,
-   "n": 3,
-   "lat": 34.8,
-   "lon": 101.64,
-   "place": "Китай",
-   "place_en": "China",
-   "id": 13,
-   "t_en": "China's trade surplus hits record US$1.16 trillion as exports stay strong",
-   "x_en": "Strong exports, fuelled by the global AI boom, have helped shield China's economy from weak consumer demand and a prolonged investment slump."
+   "n": 5,
+   "lat": -0.38,
+   "lon": 37.1,
+   "place": "Кения",
+   "place_en": "Kenya",
+   "id": 7,
+   "t_en": "A Kenyan court nullifies a $2.5bn 'America First' health deal",
+   "x_en": "Kenya’s High Court on Tuesday nullified a multimillion-dollar health agreement between the governments of the United States and Kenya, ruling that the deal violated the Kenyan Constitution"
   },
   {
-   "t": "China taps vice premier to lead Shanghai after shock investigation of party chief",
-   "x": "Chinese Vice Premier and Politburo member Zhang Guoqing, 62, will concurrently serve as Shanghai party boss, said state news agency Xinhua. He replaces Chen Jining, who has been placed under investigation.",
+   "t": "Сотни людей митингуют в Гааге, поскольку МУС сталкивается с санкциями США",
+   "x": "«Руки прочь от МУС!» Это скандирование эхом разносилось по улицам Гааги, когда сотни людей маршировали в поддержку Международного уголовного суда. Демонстрация проходит в то время, когда учреждению грозят санкции со стороны администрации Трампа.",
+   "r": "Америка",
+   "c": "Политика",
+   "imp": 72,
+   "ten": 66,
+   "ago": 1,
+   "s": [
+    "Africanews",
+    "Nikkei Asia"
+   ],
+   "u": "http://www.africanews.com/2026/12/07/hundreds-rally-in-the-hague-as-icc-faces-us-sanctions/",
+   "img": "https://images.euronews.com/articles/stories/10/02/40/20/640x360_cmsv2_5533d468-18b0-56ac-afd6-c7f1e56cbcac-10024020.jpg?1796653893",
+   "img_src": "Africanews",
+   "fresh": true,
+   "n": 2,
+   "lat": 51.81,
+   "lon": 4.74,
+   "place": "Гаага",
+   "place_en": "The Hague",
+   "id": 8,
+   "t_en": "Hundreds rally in The Hague as ICC faces US sanctions",
+   "x_en": "\"Hands off the ICC!\" That was the chant echoing through the streets of The Hague, as hundreds marched in support of the International Criminal Court. The demonstration comes as the institution faces sanctions from the Trump administration."
+  },
+  {
+   "t": "Конгрессмен США отказался называть войну Израиля в Газе «геноцидом»",
+   "x": "Законодатель-демократ Джерри Надлер сделал это заявление в выездном интервью, готовясь покинуть Конгресс США.",
+   "r": "Ближний Восток",
+   "c": "Конфликты",
+   "imp": 71,
+   "ten": 91,
+   "ago": 38,
+   "s": [
+    "Al Jazeera",
+    "Africanews"
+   ],
+   "u": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss",
+   "img": "https://images.euronews.com/articles/stories/10/02/52/85/640x360_cmsv2_0498ab98-65b0-551c-a08b-b990dd6f44a7-10025285.jpg?1796729807",
+   "img_src": "Africanews",
+   "fresh": true,
+   "n": 2,
+   "lat": 31.43,
+   "lon": 34.81,
+   "place": "Газа",
+   "place_en": "Gaza",
+   "id": 9,
+   "t_en": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
+   "x_en": "Democratic lawmaker Jerry Nadler made the remarks in an exit interview as he prepares to leave the US Congress."
+  },
+  {
+   "t": "Сирийцы отмечают годовщину свержения Асада",
+   "x": "Президент Сирии возглавил молитву в мечети в Хомсе в ознаменование двухлетия падения режима Башара Асада.",
+   "r": "Мир",
+   "c": "Политика",
+   "imp": 71,
+   "ten": 37,
+   "ago": 60,
+   "s": [
+    "Al Jazeera",
+    "France 24",
+    "Africanews"
+   ],
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/syrians-celebrate-anniversary-of-assads-toppling?traffic_source=rss",
+   "img": "https://s.france24.com/media/display/7736b780-f31a-11f1-ad75-bb901a9e300d/w:1024/p:16x9/8c380b6773902aff7dd0d46760c3e32550c16378.jpg",
+   "img_src": "France 24",
+   "fresh": false,
+   "n": 3,
+   "lat": 33.52,
+   "lon": 35.92,
+   "place": "Дамаск",
+   "place_en": "Damascus",
+   "id": 10,
+   "t_en": "Syrians celebrate anniversary of Assad’s toppling",
+   "x_en": "Syrian President led prayers at a mosque in Homs to commemorate two years since the fall of Bashar al-Assad's regime."
+  },
+  {
+   "t": "В результате авиаудара Пакистана в Афганистане погибли десятки террористов, в том числе важные цели, «связанные» с атакой на Реко-Дик",
+   "x": "Пакистан успешно атаковал «комплекс планирования и содействия терроризму» в афганской провинции Нимроз, убив более трех десятков террористов, включая «несколько особо важных целей», заявил министр информации во вторник. В сообщении на X, Информация",
+   "r": "Азия",
+   "c": "Конфликты",
+   "imp": 70,
+   "ten": 88,
+   "ago": 39,
+   "s": [
+    "Dawn",
+    "Reuters"
+   ],
+   "u": "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack",
+   "img": "https://i.dawn.com/large/2026/12/08142011d73c988.webp",
+   "img_src": "Dawn",
+   "fresh": true,
+   "n": 2,
+   "lat": 29.43,
+   "lon": 69.67,
+   "place": "Пакистан",
+   "place_en": "Pakistan",
+   "id": 11,
+   "t_en": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
+   "x_en": "Pakistan successfully targeted a “terrorist planning and facilitation complex” in Afghanistan’s Nimroz province, killing more than three dozen terrorists, including a “few high-value targets”, the information minister said on Tuesday. In a post on X, Informati"
+  },
+  {
+   "t": "Великобритания с мая запретит социальные сети для детей до 16 лет",
+   "x": "Правительство Великобритании заявило, что запрет на социальные сети для детей до 16 лет вступит в силу в мае следующего года, поскольку все больше стран предпринимают меры по ограничению доступа молодых людей к платформам. Под запрет распространяются YouTube, X, Facebook, Instagram, Snapchat,",
+   "r": "Европа",
+   "c": "Политика",
+   "imp": 70,
+   "ten": 40,
+   "ago": 75,
+   "s": [
+    "Dawn",
+    "Reuters",
+    "AP"
+   ],
+   "u": "https://www.dawn.com/news/2049867/uk-to-ban-social-media-for-under-16s-from-may",
+   "img": "https://i.dawn.com/large/2026/12/08154414c0db6af.webp",
+   "img_src": "Dawn",
+   "fresh": false,
+   "n": 3,
+   "lat": 53.06,
+   "lon": -2.11,
+   "place": "Великобритания",
+   "place_en": "United Kingdom",
+   "id": 12,
+   "t_en": "UK to ban social media for under-16s from May",
+   "x_en": "A UK social media ban for children under 16 is to come into force in May next year, the government has said, as a growing number of countries move to curb young people’s access to the platforms. The ban is to include YouTube, X, Facebook, Instagram, Snapchat, "
+  },
+  {
+   "t": "Amazon и Microsoft приказали соблюдать правила ЕС для крупных технологических компаний",
+   "x": "Антимонопольные органы ЕС назвали сервисы облачных вычислений Amazon и Microsoft «привратниками», наложив на них правила, призванные обуздать крупные технологические компании.",
+   "r": "Европа",
+   "c": "Общее",
+   "imp": 69,
+   "ten": 40,
+   "ago": 83,
+   "s": [
+    "CNBC",
+    "Politico EU",
+    "Reuters"
+   ],
+   "u": "https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html",
+   "img": "https://image.cnbcfm.com/api/v1/image/107405631-1713958507679-gettyimages-1708407756-kokovlis-notitle231005_npndv.jpeg?v=1715603395&w=1920&h=1080",
+   "img_src": "CNBC (og)",
+   "fresh": false,
+   "n": 3,
+   "lat": 50.75,
+   "lon": 4.64,
+   "place": "Брюссель",
+   "place_en": "Brussels",
+   "id": 13,
+   "t_en": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
+   "x_en": "EU antitrust regulators designated Amazon's and Microsoft's cloud computing services as \"gatekeepers\", subjecting them to rules to rein in Big Tech."
+  },
+  {
+   "t": "Китай назначает вице-премьера руководителем Шанхая после шокирующего расследования в отношении руководителя партии",
+   "x": "62-летний вице-премьер Китая и член Политбюро Чжан Гоцин будет одновременно исполнять обязанности партийного руководителя Шанхая, сообщило государственное информационное агентство Синьхуа. Он заменит Чэнь Цзинина, находящегося под следствием.",
    "r": "Азия",
    "c": "Общее",
    "imp": 68,
@@ -533,44 +535,43 @@
    "x_en": "Chinese Vice Premier and Politburo member Zhang Guoqing, 62, will concurrently serve as Shanghai party boss, said state news agency Xinhua. He replaces Chen Jining, who has been placed under investigation."
   },
   {
-   "t": "U.S. State Department payment system hacked, shut down: NBC",
-   "x": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
-   "r": "Америка",
-   "c": "Общее",
+   "t": "США угрожают Ирану «разрушительным ответом», поскольку он нацелен на нефтяную сеть",
+   "x": "Глава Казначейства США предсказывает, что экономический коллапс вынудит Тегеран пойти на уступки, в то время как иранские официальные лица высмеивают министра финансов за то, что он живет в \"убежище\".",
+   "r": "Ближний Восток",
+   "c": "Экономика",
    "imp": 68,
-   "ten": 46,
-   "ago": 96,
+   "ten": 66,
+   "ago": 32,
    "s": [
-    "CNBC",
-    "The Hindu",
+    "Euronews",
     "Reuters"
    ],
-   "u": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-   "img": "https://th-i.thgim.com/public/incoming/7nmdu4/article71789934.ece/alternates/LANDSCAPE_1200/iStock-1028630342.jpg",
-   "img_src": "The Hindu",
-   "fresh": false,
-   "n": 3,
-   "lat": 40.57,
-   "lon": -98.6,
+   "u": "https://www.euronews.com/2026/12/08/bessent-threatens-iran-with-devastating-response-as-us-targets-oil-network",
+   "img": "https://images.euronews.com/articles/stories/10/02/46/29/696x392_cmsv2_0707b165-2a6e-5f48-a66a-afdfa9e5e771-10024629.jpg",
+   "img_src": "Euronews",
+   "fresh": true,
+   "n": 2,
+   "lat": 40.54,
+   "lon": -98.21,
    "place": "США",
    "place_en": "United States",
    "id": 15,
-   "t_en": "U.S. State Department payment system hacked, shut down: NBC",
-   "x_en": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported."
+   "t_en": "US threatens Iran with 'devastating response' as it targets oil network",
+   "x_en": "The US Treasury chief predicts economic collapse will force Tehran into concessions, while Iranian officials mock the treasury secretary for living in a \"hideout\"."
   },
   {
-   "t": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
-   "x": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would ",
+   "t": "Вьетнам представил планы строительства 86-этажной башни Трампа в Ханое, которая сделает ее самым высоким небоскребом города.",
+   "x": "О строительстве 86-этажного небоскреба высотой 360 метров было объявлено, поскольку страна пытается заключить новое торговое соглашение с США, чтобы избежать последнего раунда тарифов. Правительство Вьетнама обнародовало планы строительства 86-этажной Башни Трампа в Ханое, которая",
    "r": "Америка",
    "c": "Экономика",
    "imp": 68,
-   "ten": 38,
-   "ago": 218,
+   "ten": 40,
+   "ago": 228,
    "s": [
     "The Guardian",
     "NYT",
-    "Washington Post",
-    "The Hindu"
+    "The Hindu",
+    "AP"
    ],
    "u": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
    "img": "https://i.guim.co.uk/img/media/207473417d6d31e17acb61090ab7c19bab0bdbe1/502_0_4933_3946/master/4933.jpg?width=700&quality=85&auto=format&fit=max&s=8402a2bdb2b951295b665021c4d197a0",
@@ -586,56 +587,254 @@
    "x_en": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would "
   },
   {
-   "t": "NASA reveals breathtaking first images from Roman Space Telescope",
-   "x": "NASA has released the first images from its Roman Space Telescope, showing the Milky Way's heart and distant galaxies.",
-   "r": "Мир",
-   "c": "Наука",
-   "imp": 64,
-   "ten": 36,
-   "ago": 272,
+   "t": "Tesla находится под давлением, чтобы найти новый драйвер роста, поскольку переговоры о слиянии SpaceX зашли в тупик",
+   "x": "Поскольку слияние SpaceX, по крайней мере, на данный момент не обсуждается, инвесторам Tesla нужны другие причины для покупки автопроизводителя Илона Маска.",
+   "r": "Азия",
+   "c": "Политика",
+   "imp": 67,
+   "ten": 28,
+   "ago": 1,
+   "s": [
+    "CNBC",
+    "Nikkei Asia"
+   ],
+   "u": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+   "img": "https://image.cnbcfm.com/api/v1/image/108408835-1791987962972-gettyimages-2297261280-TRUMP_AMERICAGOV.jpeg?v=1791987994&w=1920&h=1080",
+   "img_src": "CNBC (og)",
+   "fresh": true,
+   "n": 2,
+   "lat": 35.26,
+   "lon": 103.18,
+   "place": "Китай",
+   "place_en": "China",
+   "id": 17,
+   "t_en": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+   "x_en": "With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker."
+  },
+  {
+   "t": "В Нигерии боевики убили десятки человек в результате скоординированных нападений",
+   "x": "Вооруженные люди убили по меньшей мере 80 человек, проходя через деревни в штате Плато в Нигерии.",
+   "r": "Африка",
+   "c": "Конфликты",
+   "imp": 67,
+   "ten": 95,
+   "ago": 69,
    "s": [
     "Al Jazeera",
-    "France 24",
+    "Africanews"
+   ],
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss",
+   "img": "https://images.euronews.com/articles/stories/10/02/45/90/640x360_cmsv2_b724be99-6ec7-58f1-83e3-217b1423e003-10024590.jpg?1796707742",
+   "img_src": "Africanews",
+   "fresh": false,
+   "n": 2,
+   "lat": 8.94,
+   "lon": 7.92,
+   "place": "Нигерия",
+   "place_en": "Nigeria",
+   "id": 18,
+   "t_en": "Gunmen kill dozens in coordinated attacks in Nigeria",
+   "x_en": "Gunmen have killed at least 80 people as they swept through villages in Nigeria’s Plateau state."
+  },
+  {
+   "t": "Смерть китайского шеф-повара в США вызвала возмущение в Китае, поскольку азиатские звезды отдают дань уважения",
+   "x": "Многие выразили обеспокоенность по поводу расовой дискриминации и безопасности в США. Йео поделилась соболезнованиями в Instagram, назвав Ляна преданным отцом.",
+   "r": "Америка",
+   "c": "Конфликты",
+   "imp": 67,
+   "ten": 68,
+   "ago": 138,
+   "s": [
+    "NPR",
+    "The Hindu",
+    "AP"
+   ],
+   "u": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7f%2F60%2F03c3684a48d3800097de3a13b6dd%2Fap26341686091986.jpg",
+   "img_src": "NPR",
+   "fresh": false,
+   "n": 3,
+   "lat": 35.29,
+   "lon": 103.5,
+   "place": "Китай",
+   "place_en": "China",
+   "id": 19,
+   "t_en": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+   "x_en": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father."
+  },
+  {
+   "t": "Индонезийские военные эвакуируют тысячи людей из Папуа после беспорядков",
+   "x": "Тысячи людей были эвакуированы из папуасского города Вамена после того, как по меньшей мере 60 человек погибли в беспорядках на прошлой неделе.",
+   "r": "Азия",
+   "c": "Конфликты",
+   "imp": 66,
+   "ten": 87,
+   "ago": 73,
+   "s": [
+    "Al Jazeera",
+    "CNA"
+   ],
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
+   "img": "https://dam.mediacorp.sg/image/upload/s--c51Glqd0--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/08/indonesia_papua_riots_1.jpg?itok=jPWaEZRp",
+   "img_src": "CNA",
+   "fresh": false,
+   "n": 3,
+   "lat": -2.33,
+   "lon": 118.28,
+   "place": "Индонезия",
+   "place_en": "Indonesia",
+   "id": 20,
+   "t_en": "Indonesia’s military evacuates thousands from Papua after riots",
+   "x_en": "Thousands were evacuated from the Papuan city of Wamena after at least 60 people died in riots last week."
+  },
+  {
+   "t": "Самолет правительства США вернулся в Лондон после второго за три дня рейса в Россию",
+   "x": "Рейтер",
+   "r": "Европа",
+   "c": "Политика",
+   "imp": 65,
+   "ten": 40,
+   "ago": 21,
+   "s": [
     "Reuters",
     "AP"
    ],
-   "u": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
-   "img": "https://s.france24.com/media/display/e85fa390-f28e-11f1-804a-39135063a4e7/w:1024/p:16x9/AP26341764512907.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 4,
-   "lat": null,
-   "lon": null,
-   "place": "",
-   "place_en": "",
-   "id": 17,
-   "t_en": "NASA reveals breathtaking first images from Roman Space Telescope",
-   "x_en": "NASA has released the first images from its Roman Space Telescope, showing the Milky Way's heart and distant galaxies."
-  },
-  {
-   "t": "Australia charges man who allegedly hired private investigator to spy for China",
-   "x": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 61,
-   "ten": 40,
-   "ago": 56,
-   "s": [
-    "CNBC",
-    "CNA"
-   ],
-   "u": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-   "img": "https://dam.mediacorp.sg/image/upload/s--ofwhTPyW--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-08T001529Z_1_LYNXMPEMB700V_RTROPTP_3_AUSTRALIA-CHINA.JPG?itok=UrqXWERq",
-   "img_src": "CNA",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVjJ5MUxqdGprWXB6TnZzRUlDWUxyUldQT1RWbmloY2drNGU5THJYbFFnclk4alc5TFBnRlhZVWpXdXV6SmhxVEp4am5yR3lsQzlwaTQzNXZqQU4yNnRjanNfNV9fd0FwSldOUml0UUdwZUNXbGI1dXY0YkI1QWVWTUNCZjVUbmhrX0gyZm9IdjRCNFdBdGRUUHp6QV9Rc21NdE9ScjV4MkpZRDVWVmpLMGpYQnRlMm1QaXVNeFBaUFdQWC13MUh2dQ?oc=5",
+   "img": "",
+   "img_src": "",
    "fresh": true,
    "n": 2,
-   "lat": -24.8,
-   "lon": 133.06,
-   "place": "Австралия",
-   "place_en": "Australia",
-   "id": 18,
-   "t_en": "Australia charges man who allegedly hired private investigator to spy for China",
-   "x_en": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security."
+   "lat": 51.27,
+   "lon": -0.08,
+   "place": "Лондон",
+   "place_en": "London",
+   "id": 21,
+   "t_en": "US government plane returns to London after second Russia trip in three days",
+   "x_en": "Reuters"
+  },
+  {
+   "t": "Индекс FTSE 100 достиг нового исторического максимума; Торговый дефицит США увеличивается – как это произошло",
+   "x": "Постоянное освещение последних экономических и финансовых новостей ИИ вызывает обеспокоенность по поводу цифровой безопасности: расскажите нам, как вы реагируете. Другие европейские фондовые индексы сегодня утром также растут, подняв общеевропейский Stoxx 600 на 0,45%. Дэн Коутсворт, руководитель",
+   "r": "Америка",
+   "c": "Экономика",
+   "imp": 65,
+   "ten": 48,
+   "ago": 32,
+   "s": [
+    "The Guardian",
+    "Reuters"
+   ],
+   "u": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+   "img": "https://i.guim.co.uk/img/media/d94b469c1981cebf947e7879da7b35be43372d0b/0_0_4873_3899/master/4873.jpg?width=700&quality=85&auto=format&fit=max&s=528286cc726906b6337591ed8857cccd",
+   "img_src": "The Guardian",
+   "fresh": true,
+   "n": 2,
+   "lat": 39.54,
+   "lon": -99.86,
+   "place": "США",
+   "place_en": "United States",
+   "id": 22,
+   "t_en": "FTSE 100 hits new all-time high; US trade deficit widens – as it happened",
+   "x_en": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head"
+  },
+  {
+   "t": "В результате авиаудара Пакистана по посту безопасности в Афганистане трое убиты и четверо ранены, сообщил чиновник",
+   "x": "Пакистан заявляет, что он нанес ночной авиаудар по юго-западной провинции Афганистана Нимроз, в результате которого погибло более трех десятков боевиков на территории, которую он связывает со смертельным нападением на горнодобывающий проект Реко-Дик на юго-западе Пакистана.",
+   "r": "Азия",
+   "c": "Конфликты",
+   "imp": 65,
+   "ten": 94,
+   "ago": 217,
+   "s": [
+    "ABC News",
+    "CNA",
+    "The Hindu"
+   ],
+   "u": "https://abcnews.com/International/wireStory/pakistan-airstrike-afghanistan-security-post-kills-3-wounds-138746405",
+   "img": "https://s.abcnews.com/images/International/wirestory_3b46ec5144c666b121045d68fcf2bde4_16x9_1600.jpg",
+   "img_src": "ABC News",
+   "fresh": false,
+   "n": 3,
+   "lat": 29.9,
+   "lon": 69.03,
+   "place": "Пакистан",
+   "place_en": "Pakistan",
+   "id": 23,
+   "t_en": "Pakistan airstrike on Afghanistan security post kills 3 and wounds 4, official says",
+   "x_en": "Pakistan says that it carried out an overnight airstrike in Afghanistan’s southwestern Nimroz province that killed more than three dozen militants at a compound it linked to the deadly attack on the Reko Diq mining project in southwest Pakistan"
+  },
+  {
+   "t": "Может ли Китай стать ключом к прекращению российско-украинской войны?",
+   "x": "Рейтер",
+   "r": "Европа",
+   "c": "Конфликты",
+   "imp": 64,
+   "ten": 62,
+   "ago": 53,
+   "s": [
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/katrina-horizontal-thumb-1796743415.jpg?resize=1920%2C1080&quality=80",
+   "img_src": "Al Jazeera (og)",
+   "fresh": true,
+   "n": 2,
+   "lat": 34.61,
+   "lon": 103.02,
+   "place": "Китай",
+   "place_en": "China",
+   "id": 24,
+   "t_en": "Could China hold the key to ending the Russia-Ukraine war?",
+   "x_en": "Reuters"
+  },
+  {
+   "t": "Украина заявляет, что беспилотник с искусственным интеллектом сбил «Геран-5» в лоб",
+   "x": "Украина утверждает, что дрон-перехватчик с искусственным наведением сбил российский реактивный «Геран-5» в лоб, вместо того, чтобы преследовать цель и наносить удары по ней сзади, как обычно действуют дроны-перехватчики.",
+   "r": "Европа",
+   "c": "Конфликты",
+   "imp": 63,
+   "ten": 91,
+   "ago": 13,
+   "s": [
+    "Kyiv Independent"
+   ],
+   "u": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says/",
+   "img": "https://assets.kyivindependent.com/content/images/2026/12/PERENNIAL-HEAD-ON-HORISONTAL_00_00_10_04_Still010_20261208-155714.jpg",
+   "img_src": "Kyiv Independent",
+   "fresh": true,
+   "n": 1,
+   "lat": 49.43,
+   "lon": 31.71,
+   "place": "Украина",
+   "place_en": "Ukraine",
+   "id": 25,
+   "t_en": "AI-guided drone takes down Geran-5 head-on, Ukraine says",
+   "x_en": "Ukraine says an AI-guided interceptor drone has downed a Russian jet-powered Geran-5 head-on, instead of chasing the target and striking it from behind, as interceptor drones typically operate."
+  },
+  {
+   "t": "Бессент говорит, что «Иран находится в депрессии», поскольку США усиливают экономическое давление",
+   "x": "Бессент предупредил, что Иран столкнется с «разрушительным ответом», если он решит наброситься на силы США, поскольку его экономическое давление возрастает на фоне продолжающейся войны.",
+   "r": "Ближний Восток",
+   "c": "Конфликты",
+   "imp": 61,
+   "ten": 74,
+   "ago": 8,
+   "s": [
+    "CNBC"
+   ],
+   "u": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+   "img": "https://image.cnbcfm.com/api/v1/image/108566421-17967413102026-12-08t144334z_1669743115_rc2q3payw8z6_rtrmadp_0_iran-crisis-usa-sanctions.jpeg?v=1796741330&w=1920&h=1080",
+   "img_src": "CNBC (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 31.57,
+   "lon": 52.99,
+   "place": "Иран",
+   "place_en": "Iran",
+   "id": 26,
+   "t_en": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+   "x_en": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war."
   },
   {
    "t": "Антропный, OpenAI: непосредственной угрозы со стороны слабостей Интернета нет, как и у США",
@@ -657,7 +856,7 @@
    "lon": -97.83,
    "place": "США",
    "place_en": "United States",
-   "id": 19,
+   "id": 27,
    "t_en": "Anthropic, OpenAI: No immediate threat from internet weaknesses shared with US",
    "x_en": ""
   },
@@ -681,12 +880,12 @@
    "lon": 137.84,
    "place": "Япония",
    "place_en": "Japan",
-   "id": 20,
+   "id": 28,
    "t_en": "Japan to let drone developers use defense training sites for testing",
    "x_en": ""
   },
   {
-   "t": "China to commission 'light aircraft carrier' able to launch stealth drones",
+   "t": "Китай введет в эксплуатацию «легкий авианосец», способный запускать беспилотники-невидимки",
    "x": "",
    "r": "Азия",
    "c": "Общее",
@@ -705,12 +904,12 @@
    "lon": 104.37,
    "place": "Китай",
    "place_en": "China",
-   "id": 21,
+   "id": 29,
    "t_en": "China to commission 'light aircraft carrier' able to launch stealth drones",
    "x_en": ""
   },
   {
-   "t": "Japan to require domestic rockets for launching state-funded satellites",
+   "t": "Япония потребует отечественные ракеты для запуска финансируемых государством спутников",
    "x": "",
    "r": "Азия",
    "c": "Общее",
@@ -729,34 +928,135 @@
    "lon": 138.05,
    "place": "Япония",
    "place_en": "Japan",
-   "id": 22,
+   "id": 30,
    "t_en": "Japan to require domestic rockets for launching state-funded satellites",
    "x_en": ""
   },
   {
-   "t": "(2nd LD) Justice ministry to lower minimum age of criminal responsibility by one year to 13",
-   "x": "SEOUL, Dec. 8 (Yonhap) -- The justice ministry will seek to revise the law to lo...",
-   "r": "Азия",
-   "c": "Общее",
+   "t": "Почему США снимают санкции с некоторых «теневых» флотов Ирана?",
+   "x": "Эксперты предупреждают, что снятие санкций может принести пользу странам-экспортерам нефти без существенного снижения цен на энергоносители.",
+   "r": "Ближний Восток",
+   "c": "Экономика",
    "imp": 60,
-   "ten": 40,
-   "ago": 107,
+   "ten": 82,
+   "ago": 26,
    "s": [
-    "Yonhap",
+    "Al Jazeera"
+   ],
+   "u": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-24T114809Z_325563367_RC2L3LAZPF22_RTRMADP_3_IRAN-CRISIS-TANKERS-CMBTECH-1795731128.jpg?resize=1920%2C1440",
+   "img_src": "Al Jazeera (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 39.53,
+   "lon": -97.22,
+   "place": "США",
+   "place_en": "United States",
+   "id": 31,
+   "t_en": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+   "x_en": "Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices."
+  },
+  {
+   "t": "Атака на Реко-Дик и меняющаяся ситуация в сфере безопасности Пакистана",
+   "x": "Год назад BLF предупредил о нападениях на китайские и западные компании, инвестирующие в горнодобывающий сектор Белуджистана. Почему пакистанские власти бездействовали?",
+   "r": "Азия",
+   "c": "Конфликты",
+   "imp": 60,
+   "ten": 88,
+   "ago": 127,
+   "s": [
+    "The Diplomat",
+    "Dawn"
+   ],
+   "u": "https://thediplomat.com/2026/12/the-reko-diq-attack-and-pakistans-evolving-security-landscape/",
+   "img": "https://images.thediplomat.com/v1/td-list-l-2/2025/09/thediplomat_2025-09-05-154424.jpg",
+   "img_src": "The Diplomat",
+   "fresh": false,
+   "n": 2,
+   "lat": 29.48,
+   "lon": 69.96,
+   "place": "Пакистан",
+   "place_en": "Pakistan",
+   "id": 32,
+   "t_en": "The Reko Diq Attack and Pakistan’s Evolving Security Landscape",
+   "x_en": "A year ago, the BLF had warned of attacks on Chinese and Western companies investing in Balochistan’s mining sector. Why did Pakistani authorities not act?"
+  },
+  {
+   "t": "Президент Microsoft говорит, что искусственный интеллект «выходит из-под нашего контроля», и призывает к регулированию безопасности",
+   "x": "Правительства неизбежно вмешаются и защитят людей от небезопасного искусственного интеллекта, утверждает Смит.",
+   "r": "Мир",
+   "c": "Наука",
+   "imp": 59,
+   "ten": 40,
+   "ago": 70,
+   "s": [
+    "CNBC",
     "Reuters"
    ],
-   "u": "https://en.yna.co.kr/view/AEN20261208002852315",
-   "img": "https://img.yna.co.kr/etc/inner/EN/2026/12/08/AEN20261208002852315_01_i_P2.jpg",
-   "img_src": "Yonhap",
+   "u": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+   "img": "https://image.cnbcfm.com/api/v1/image/108566379-1796738524716-gettyimages-2308306938-AFP_D9UV939.jpeg?v=1796738546&w=1920&h=1080",
+   "img_src": "CNBC (og)",
    "fresh": false,
-   "n": 5,
-   "lat": 37.26,
-   "lon": 126.92,
-   "place": "Сеул",
-   "place_en": "Seoul",
-   "id": 23,
-   "t_en": "(2nd LD) Justice ministry to lower minimum age of criminal responsibility by one year to 13",
-   "x_en": "SEOUL, Dec. 8 (Yonhap) -- The justice ministry will seek to revise the law to lo..."
+   "n": 2,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 33,
+   "t_en": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "x_en": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued."
+  },
+  {
+   "t": "Пакистан нанес смертоносные удары по афганской границе после минной атаки",
+   "x": "Пакистан нанес крупные удары в юго-западной приграничной провинции Афганистана Нимроз, в результате чего погибло «более трех десятков» человек, связанных со смертоносным нападением на шахту Реко Дик, получившую международную поддержку, заявил во вторник министр информации Пакистана. Афганистан",
+   "r": "Азия",
+   "c": "Конфликты",
+   "imp": 59,
+   "ten": 76,
+   "ago": 119,
+   "s": [
+    "France 24",
+    "Reuters"
+   ],
+   "u": "https://www.france24.com/en/asia-pacific/20261208-pakistan-launches-deadly-attack-on-afghanistan-border-site",
+   "img": "https://s.france24.com/media/display/4f3cb1b4-f2f5-11f1-854b-6f4f4903fd92/w:1024/p:16x9/f0e711fc778da05ed00072ade75cb3e622d83ca2.jpg",
+   "img_src": "France 24",
+   "fresh": false,
+   "n": 2,
+   "lat": 30.22,
+   "lon": 70.82,
+   "place": "Пакистан",
+   "place_en": "Pakistan",
+   "id": 34,
+   "t_en": "Pakistan launches deadly strikes on Afghan border site after mine attack",
+   "x_en": "Pakistan conducted major strikes in Afghanistan's southwestern border province of Nimroz, killing \"more than three dozen\" people linked to last week's deadly attack on the internationally backed Reko Diq mine, Pakistan's information minister said Tuesday. Afgh"
+  },
+  {
+   "t": "Австралия предъявила обвинения мужчине, который предположительно нанял частного детектива для шпионажа в пользу Китая",
+   "x": "Власти Австралии предъявили обвинение 40-летнему мужчине, обвиняемому в сборе информации для Министерства государственной безопасности Китая.",
+   "r": "Азия",
+   "c": "Общее",
+   "imp": 59,
+   "ten": 46,
+   "ago": 432,
+   "s": [
+    "CNBC",
+    "ABC News",
+    "CNA",
+    "AP"
+   ],
+   "u": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
+   "img": "https://s.abcnews.com/images/International/wirestory_30d0b0da6ee52a397a0816ee1741185a_16x9_1600.jpg",
+   "img_src": "ABC News",
+   "fresh": false,
+   "n": 4,
+   "lat": -24.8,
+   "lon": 133.06,
+   "place": "Австралия",
+   "place_en": "Australia",
+   "id": 35,
+   "t_en": "Australia charges man who allegedly hired private investigator to spy for China",
+   "x_en": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security."
   },
   {
    "t": "Инфляция в Китае стала отрицательной, показывают исследования МВФ",
@@ -778,7 +1078,7 @@
    "lon": 103.49,
    "place": "Китай",
    "place_en": "China",
-   "id": 24,
+   "id": 36,
    "t_en": "China's trend inflation turns negative, IMF research shows",
    "x_en": ""
   },
@@ -802,12 +1102,12 @@
    "lon": 138.5,
    "place": "Япония",
    "place_en": "Japan",
-   "id": 25,
+   "id": 37,
    "t_en": "Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers",
    "x_en": ""
   },
   {
-   "t": "ICC to form negotiation framework to address US sanctions",
+   "t": "МУС сформирует переговорный механизм по решению санкций США",
    "x": "",
    "r": "Америка",
    "c": "Политика",
@@ -826,352 +1126,61 @@
    "lon": 4.53,
    "place": "Гаага",
    "place_en": "The Hague",
-   "id": 26,
+   "id": 38,
    "t_en": "ICC to form negotiation framework to address US sanctions",
    "x_en": ""
   },
   {
-   "t": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-   "x": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors.",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 58,
-   "ten": 57,
-   "ago": 10,
-   "s": [
-    "CNBC"
-   ],
-   "u": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
-   "img": "https://image.cnbcfm.com/api/v1/image/108566103-1796701703570-gettyimages-1850679432-kachroo-notitle231213_npjs3.jpeg?v=1796701718&w=1920&h=1080",
-   "img_src": "CNBC (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": 21.8,
-   "lon": 79.5,
-   "place": "Индия",
-   "place_en": "India",
-   "id": 27,
-   "t_en": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-   "x_en": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors."
-  },
-  {
-   "t": "Perversely solvent",
-   "x": "HOW does our economy, buried under a mountain of debt, pay its bills? Perversely, by eroding future prosperity, productivity, and solvency. Our debt is more onerous than our low debt-to-GDP ratio of 69 per cent suggests. War-torn Sudan tops with 300pc; even ri",
-   "r": "Африка",
-   "c": "Экономика",
-   "imp": 58,
-   "ten": 66,
-   "ago": 24,
-   "s": [
-    "Dawn"
-   ],
-   "u": "https://www.dawn.com/news/2049819/perversely-solvent",
-   "img": "https://i.dawn.com/large/2025/04/67fdcea354cd2.jpg",
-   "img_src": "Dawn",
-   "fresh": true,
-   "n": 1,
-   "lat": 15.69,
-   "lon": 30.52,
-   "place": "Судан",
-   "place_en": "Sudan",
-   "id": 28,
-   "t_en": "Perversely solvent",
-   "x_en": "HOW does our economy, buried under a mountain of debt, pay its bills? Perversely, by eroding future prosperity, productivity, and solvency. Our debt is more onerous than our low debt-to-GDP ratio of 69 per cent suggests. War-torn Sudan tops with 300pc; even ri"
-  },
-  {
-   "t": "South Korea's public-private push brings 'resting' youth back to work",
-   "x": "",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/business/transportation/south-korea-s-public-private-push-brings-resting-youth-back-to-work",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F3%2F2%2F8%2F13528238-1-eng-GB%2F98d77889f8a0-photo_SXM2026120100009337.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": 35.4,
-   "lon": 127.88,
-   "place": "Южная Корея",
-   "place_en": "South Korea",
-   "id": 29,
-   "t_en": "South Korea's public-private push brings 'resting' youth back to work",
-   "x_en": ""
-  },
-  {
-   "t": "Mitsubishi, Sega and Tomy to launch US capsule toy business",
+   "t": "Американский фонд активистов ValueAct ответил на спор пивовара саке о членстве в совете директоров",
    "x": "",
    "r": "Америка",
    "c": "Общее",
-   "imp": 57,
-   "ten": 40,
+   "imp": 58,
+   "ten": 48,
    "ago": 1,
    "s": [
     "Nikkei Asia"
    ],
-   "u": "https://asia.nikkei.com/business/media-entertainment/mitsubishi-sega-and-tomy-to-launch-us-capsule-toy-business",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F0%2F1%2F9%2F13539108-1-eng-GB%2F23c5234d8bf9-photo_SXM2026112000009283.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
+   "u": "https://asia.nikkei.com/business/food-beverage/us-activist-fund-valueact-responds-to-sake-brewer-on-board-member-dispute",
+   "img": "",
+   "img_src": "",
    "fresh": true,
    "n": 1,
-   "lat": 39.43,
-   "lon": -99.35,
+   "lat": 38.24,
+   "lon": -98.3,
    "place": "США",
    "place_en": "United States",
-   "id": 30,
-   "t_en": "Mitsubishi, Sega and Tomy to launch US capsule toy business",
+   "id": 39,
+   "t_en": "US activist fund ValueAct responds to sake brewer on board member dispute",
    "x_en": ""
   },
   {
-   "t": "Japan's Watami bets on Subway expansion in pivot away from pubs",
-   "x": "",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/business/food-beverage/japan-s-watami-bets-on-subway-expansion-in-pivot-away-from-pubs",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F7%2F1%2F9%2F13539171-1-eng-GB%2F74e87e7ffb93-photo_SXM2026120300012235.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": 36.04,
-   "lon": 137.95,
-   "place": "Япония",
-   "place_en": "Japan",
-   "id": 31,
-   "t_en": "Japan's Watami bets on Subway expansion in pivot away from pubs",
-   "x_en": ""
-  },
-  {
-   "t": "Nintendo and other Japanese game makers have a way to go to beat GTA VI",
-   "x": "",
+   "t": "Что означает третий срок Барроу для Гамбии",
+   "x": "Спустя десять лет после свержения давнего правителя Яхьи Джамме президент Гамбии Адама Барроу теперь прочно стал частью истеблишмента. Его третий срок может изменить политику Гамбии, поскольку сохраняются такие проблемы, как безработица среди молодежи.",
    "r": "Мир",
-   "c": "Общее",
-   "imp": 57,
+   "c": "Политика",
+   "imp": 58,
    "ten": 40,
-   "ago": 1,
+   "ago": 78,
    "s": [
-    "Nikkei Asia"
+    "DW",
+    "Africanews"
    ],
-   "u": "https://asia.nikkei.com/opinion/nintendo-and-other-japanese-game-makers-have-a-way-to-go-to-beat-gta-vi",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F1%2F7%2F5%2F13525719-1-eng-GB%2Ff44aebeaf095-ttt.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": 36.71,
-   "lon": 137.31,
-   "place": "Япония",
-   "place_en": "Japan",
-   "id": 32,
-   "t_en": "Nintendo and other Japanese game makers have a way to go to beat GTA VI",
-   "x_en": ""
-  },
-  {
-   "t": "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
-   "x": "",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F3%2F4%2F5%2F13495436-1-eng-GB%2Fda50a3d211be-photo_SXM2026111800007896.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": 36.22,
-   "lon": 129.3,
-   "place": "Южная Корея",
-   "place_en": "South Korea",
-   "id": 33,
-   "t_en": "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
-   "x_en": ""
-  },
-  {
-   "t": "Bean-to-bar chocolate booms in New Zealand",
-   "x": "",
-   "r": "Мир",
-   "c": "Общее",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/business/food-beverage/bean-to-bar-chocolate-booms-in-new-zealand",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F1%2F5%2F6%2F13466512-1-eng-GB%2F06161c22c836-a.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": -42.41,
-   "lon": 172.72,
-   "place": "Новая Зеландия",
-   "place_en": "New Zealand",
-   "id": 34,
-   "t_en": "Bean-to-bar chocolate booms in New Zealand",
-   "x_en": ""
-  },
-  {
-   "t": "Shanghai-style rice cakes find fans in Japan after Korean makeover",
-   "x": "",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/business/food-beverage/shanghai-style-rice-cakes-find-fans-in-japan-after-korean-makeover",
-   "img": "",
-   "img_src": "",
-   "fresh": true,
-   "n": 1,
-   "lat": 31.39,
-   "lon": 121.8,
-   "place": "Шанхай",
-   "place_en": "Shanghai",
-   "id": 35,
-   "t_en": "Shanghai-style rice cakes find fans in Japan after Korean makeover",
-   "x_en": ""
-  },
-  {
-   "t": "Tokyo hotel to echo 1933 Isetan store's Art Deco exterior",
-   "x": "",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/business/travel-leisure/tokyo-hotel-to-echo-1933-isetan-store-s-art-deco-exterior",
-   "img": "",
-   "img_src": "",
-   "fresh": true,
-   "n": 1,
-   "lat": 35.81,
-   "lon": 139.26,
-   "place": "Токио",
-   "place_en": "Tokyo",
-   "id": 36,
-   "t_en": "Tokyo hotel to echo 1933 Isetan store's Art Deco exterior",
-   "x_en": ""
-  },
-  {
-   "t": "Japan's funding squeeze has researchers worried about future",
-   "x": "",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/spotlight/datawatch/japan-s-funding-squeeze-has-researchers-worried-about-future",
-   "img": "",
-   "img_src": "",
-   "fresh": true,
-   "n": 1,
-   "lat": 37.5,
-   "lon": 138.22,
-   "place": "Япония",
-   "place_en": "Japan",
-   "id": 37,
-   "t_en": "Japan's funding squeeze has researchers worried about future",
-   "x_en": ""
-  },
-  {
-   "t": "AI must not be a race: China and the US should pump the brakes together",
-   "x": "",
-   "r": "Азия",
-   "c": "Наука",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/opinion/ai-must-not-be-a-race-china-and-the-us-should-pump-the-brakes-together",
-   "img": "",
-   "img_src": "",
-   "fresh": true,
-   "n": 1,
-   "lat": 35.72,
-   "lon": 102.84,
-   "place": "Китай",
-   "place_en": "China",
-   "id": 38,
-   "t_en": "AI must not be a race: China and the US should pump the brakes together",
-   "x_en": ""
-  },
-  {
-   "t": "Asia's AI dependent markets move to defend stock prices",
-   "x": "",
-   "r": "Азия",
-   "c": "Наука",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/business/markets/trading-asia/asia-s-ai-dependent-markets-move-to-defend-stock-prices",
-   "img": "",
-   "img_src": "",
-   "fresh": true,
-   "n": 1,
+   "u": "https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-world-4025-rdf",
+   "img": "https://images.euronews.com/articles/stories/10/02/35/09/640x360_cmsv2_8b963f9d-4504-52b5-b332-0b2333b905f4-10023509.jpg?1796638960",
+   "img_src": "Africanews",
+   "fresh": false,
+   "n": 2,
    "lat": null,
    "lon": null,
    "place": "",
    "place_en": "",
-   "id": 39,
-   "t_en": "Asia's AI dependent markets move to defend stock prices",
-   "x_en": ""
-  },
-  {
-   "t": "Nikon to adopt US chip-patterning tech for advanced semiconductors",
-   "x": "",
-   "r": "Америка",
-   "c": "Общее",
-   "imp": 57,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/business/tech/semiconductors/nikon-to-adopt-us-chip-patterning-tech-for-advanced-semiconductors",
-   "img": "",
-   "img_src": "",
-   "fresh": true,
-   "n": 1,
-   "lat": 38.61,
-   "lon": -98.08,
-   "place": "США",
-   "place_en": "United States",
    "id": 40,
-   "t_en": "Nikon to adopt US chip-patterning tech for advanced semiconductors",
-   "x_en": ""
+   "t_en": "What Barrow's third term means for Gambia",
+   "x_en": "Ten years after ousting longtime ruler Yahya Jammeh, Gambian President Adama Barrow is now firmly part of the establishment. His third term could reshape Gambian politics as challenges such as youth unemployment persist."
   }
  ],
  "history": [
-  {
-   "t": 1796617979771,
-   "v": 53
-  },
   {
    "t": 1796659534036,
    "v": 48
@@ -1179,139 +1188,143 @@
   {
    "t": 1796705888415,
    "v": 47
+  },
+  {
+   "t": 1796746670042,
+   "v": 49
   }
  ],
  "timeline": [
   {
-   "t": 1796619488415,
-   "v": 42,
-   "n": 20
+   "t": 1796660270042,
+   "v": 47,
+   "n": 32
   },
   {
-   "t": 1796623088415,
-   "v": 44,
+   "t": 1796663870042,
+   "v": 51,
+   "n": 28
+  },
+  {
+   "t": 1796667470042,
+   "v": 50,
    "n": 24
   },
   {
-   "t": 1796626688415,
-   "v": 48,
+   "t": 1796671070042,
+   "v": 52,
    "n": 21
   },
   {
-   "t": 1796630288415,
-   "v": 47,
-   "n": 37
-  },
-  {
-   "t": 1796633888415,
-   "v": 47,
-   "n": 52
-  },
-  {
-   "t": 1796637488415,
-   "v": 47,
-   "n": 65
-  },
-  {
-   "t": 1796641088415,
-   "v": 47,
-   "n": 67
-  },
-  {
-   "t": 1796644688415,
-   "v": 47,
-   "n": 60
-  },
-  {
-   "t": 1796648288415,
-   "v": 50,
-   "n": 60
-  },
-  {
-   "t": 1796651888415,
-   "v": 51,
-   "n": 55
-  },
-  {
-   "t": 1796655488415,
-   "v": 53,
-   "n": 65
-  },
-  {
-   "t": 1796659088415,
-   "v": 51,
-   "n": 58
-  },
-  {
-   "t": 1796662688415,
-   "v": 51,
-   "n": 61
-  },
-  {
-   "t": 1796666288415,
-   "v": 48,
-   "n": 51
-  },
-  {
-   "t": 1796669888415,
-   "v": 48,
-   "n": 55
-  },
-  {
-   "t": 1796673488415,
-   "v": 46,
-   "n": 59
-  },
-  {
-   "t": 1796677088415,
-   "v": 46,
-   "n": 79
-  },
-  {
-   "t": 1796680688415,
-   "v": 46,
-   "n": 94
-  },
-  {
-   "t": 1796684288415,
-   "v": 47,
-   "n": 97
-  },
-  {
-   "t": 1796687888415,
-   "v": 47,
-   "n": 98
-  },
-  {
-   "t": 1796691488415,
-   "v": 47,
-   "n": 103
-  },
-  {
-   "t": 1796695088415,
+   "t": 1796674670042,
    "v": 45,
-   "n": 118
+   "n": 18
   },
   {
-   "t": 1796698688415,
+   "t": 1796678270042,
+   "v": 48,
+   "n": 19
+  },
+  {
+   "t": 1796681870042,
    "v": 46,
-   "n": 111
+   "n": 18
   },
   {
-   "t": 1796702288415,
-   "v": 44,
-   "n": 135
+   "t": 1796685470042,
+   "v": 49,
+   "n": 17
   },
   {
-   "t": 1796705888415,
-   "v": 44,
-   "n": 90
+   "t": 1796689070042,
+   "v": 51,
+   "n": 21
+  },
+  {
+   "t": 1796692670042,
+   "v": 51,
+   "n": 30
+  },
+  {
+   "t": 1796696270042,
+   "v": 51,
+   "n": 40
+  },
+  {
+   "t": 1796699870042,
+   "v": 46,
+   "n": 44
+  },
+  {
+   "t": 1796703470042,
+   "v": 46,
+   "n": 56
+  },
+  {
+   "t": 1796707070042,
+   "v": 45,
+   "n": 63
+  },
+  {
+   "t": 1796710670042,
+   "v": 46,
+   "n": 74
+  },
+  {
+   "t": 1796714270042,
+   "v": 49,
+   "n": 84
+  },
+  {
+   "t": 1796717870042,
+   "v": 49,
+   "n": 83
+  },
+  {
+   "t": 1796721470042,
+   "v": 49,
+   "n": 77
+  },
+  {
+   "t": 1796725070042,
+   "v": 49,
+   "n": 81
+  },
+  {
+   "t": 1796728670042,
+   "v": 50,
+   "n": 100
+  },
+  {
+   "t": 1796732270042,
+   "v": 52,
+   "n": 125
+  },
+  {
+   "t": 1796735870042,
+   "v": 50,
+   "n": 140
+  },
+  {
+   "t": 1796739470042,
+   "v": 50,
+   "n": 171
+  },
+  {
+   "t": 1796743070042,
+   "v": 47,
+   "n": 197
+  },
+  {
+   "t": 1796746670042,
+   "v": 47,
+   "n": 143
   }
  ],
  "feeds": [
   {
    "n": "BBC",
-   "items": 29
+   "items": 22
   },
   {
    "n": "Al Jazeera",
@@ -1319,7 +1332,7 @@
   },
   {
    "n": "DW",
-   "items": 4
+   "items": 11
   },
   {
    "n": "France 24",
@@ -1327,7 +1340,7 @@
   },
   {
    "n": "The Guardian",
-   "items": 29
+   "items": 35
   },
   {
    "n": "Sky News",
@@ -1339,27 +1352,27 @@
   },
   {
    "n": "UN News",
-   "items": 8
-  },
-  {
-   "n": "CNBC",
-   "items": 29
-  },
-  {
-   "n": "Euronews",
-   "items": 35
-  },
-  {
-   "n": "NYT",
-   "items": 27
-  },
-  {
-   "n": "Washington Post",
    "items": 12
   },
   {
+   "n": "CNBC",
+   "items": 30
+  },
+  {
+   "n": "Euronews",
+   "items": 40
+  },
+  {
+   "n": "NYT",
+   "items": 35
+  },
+  {
+   "n": "Washington Post",
+   "items": 14
+  },
+  {
    "n": "CBS News",
-   "items": 18
+   "items": 20
   },
   {
    "n": "ABC News",
@@ -1371,11 +1384,11 @@
   },
   {
    "n": "Fox News",
-   "items": 14
+   "items": 10
   },
   {
    "n": "ABC Australia",
-   "items": 14
+   "items": 13
   },
   {
    "n": "CNA",
@@ -1395,11 +1408,11 @@
   },
   {
    "n": "Africanews",
-   "items": 36
+   "items": 40
   },
   {
    "n": "Kyiv Independent",
-   "items": 15
+   "items": 14
   },
   {
    "n": "Yonhap",
@@ -1411,11 +1424,11 @@
   },
   {
    "n": "The Diplomat",
-   "items": 14
+   "items": 15
   },
   {
    "n": "Dawn",
-   "items": 29
+   "items": 25
   },
   {
    "n": "Times of India",
@@ -1423,7 +1436,7 @@
   },
   {
    "n": "The Hindu",
-   "items": 37
+   "items": 40
   },
   {
    "n": "Politico EU",

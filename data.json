@@ -1,26 +1,26 @@
 {
- "updated": 1796935446135,
+ "updated": 1796985509308,
  "demo": false,
- "total_articles": 747,
+ "total_articles": 708,
  "second_delta": 0,
  "second_label": "Сглаженный индекс",
  "second_note": "среднее за последние 3 часа",
  "sources": [
   {
    "n": "BBC",
-   "v": 55
-  },
-  {
-   "n": "Al Jazeera",
    "v": 47
   },
   {
+   "n": "Al Jazeera",
+   "v": 51
+  },
+  {
    "n": "DW",
-   "v": 54
+   "v": 52
   },
   {
    "n": "France 24",
-   "v": 46
+   "v": 48
   },
   {
    "n": "The Guardian",
@@ -28,15 +28,19 @@
   },
   {
    "n": "Sky News",
-   "v": 46
+   "v": 43
   },
   {
    "n": "NPR",
-   "v": 42
+   "v": 46
+  },
+  {
+   "n": "UN News",
+   "v": 55
   },
   {
    "n": "CNBC",
-   "v": 42
+   "v": 47
   },
   {
    "n": "Euronews",
@@ -44,19 +48,19 @@
   },
   {
    "n": "NYT",
-   "v": 56
+   "v": 48
   },
   {
    "n": "Washington Post",
-   "v": 49
+   "v": 51
   },
   {
    "n": "CBS News",
-   "v": 54
+   "v": 56
   },
   {
    "n": "ABC News",
-   "v": 59
+   "v": 50
   },
   {
    "n": "CNN",
@@ -64,95 +68,91 @@
   },
   {
    "n": "Fox News",
-   "v": 71
+   "v": 65
   },
   {
    "n": "ABC Australia",
-   "v": 44
+   "v": 41
   },
   {
    "n": "CNA",
-   "v": 50
-  },
-  {
-   "n": "Middle East Eye",
-   "v": 57
+   "v": 40
   },
   {
    "n": "Africanews",
-   "v": 49
-  },
-  {
-   "n": "Kyiv Independent",
-   "v": 62
-  },
-  {
-   "n": "Yonhap",
-   "v": 46
-  },
-  {
-   "n": "Nikkei Asia",
-   "v": 41
-  },
-  {
-   "n": "The Diplomat",
    "v": 48
   },
   {
+   "n": "Kyiv Independent",
+   "v": 66
+  },
+  {
+   "n": "Yonhap",
+   "v": 39
+  },
+  {
+   "n": "Nikkei Asia",
+   "v": 40
+  },
+  {
+   "n": "The Diplomat",
+   "v": 52
+  },
+  {
    "n": "Dawn",
-   "v": 44
+   "v": 49
   },
   {
    "n": "Times of India",
-   "v": 47
+   "v": 41
   },
   {
    "n": "The Hindu",
-   "v": 41
+   "v": 45
   },
   {
    "n": "Politico EU",
-   "v": 42
+   "v": 39
   },
   {
    "n": "Japan Times",
-   "v": 46
-  },
-  {
-   "n": "Reuters",
    "v": 41
   },
   {
+   "n": "Reuters",
+   "v": 43
+  },
+  {
    "n": "AP",
-   "v": 44
+   "v": 45
   }
  ],
  "regions": [
   {
    "n": "Европа",
-   "v": 53
-  },
-  {
-   "n": "Ближний Восток",
    "v": 50
   },
   {
+   "n": "Ближний Восток",
+   "v": 49
+  },
+  {
    "n": "Азия",
-   "v": 48
+   "v": 44
   },
   {
    "n": "Африка",
-   "v": 51
+   "v": 52
   },
   {
    "n": "Америка",
-   "v": 47
+   "v": 49
   }
  ],
  "events": [
   {
-   "t": "Nvidia chief Jensen Huang's salary slashed to $1",
-   "x": "Nvidia drastically reduced Jensen Huang's annual base salary to $1 after reinstating him as CEO. While he will also not get any bonuses until 2028, he will get to testify before US lawmakers again.",
+   "t": "Зарплата главы Nvidia Дженсена Хуанга снизилась до $1",
+   "x": "Nvidia резко снизила годовую базовую зарплату Дженсена Хуанга до 1 доллара после восстановления его на посту генерального директора. Хотя он также не получит никаких бонусов до 2028 года, ему снова предстоит давать показания перед законодателями США.",
    "r": "Америка",
    "c": "Общее",
    "imp": 91,
@@ -161,8 +161,8 @@
    "s": [
     "DW",
     "Sky News",
-    "Nikkei Asia",
-    "AP"
+    "CNBC",
+    "Nikkei Asia"
    ],
    "u": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-rdf",
    "img": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610",
@@ -178,878 +178,928 @@
    "x_en": "Nvidia drastically reduced Jensen Huang's annual base salary to $1 after reinstating him as CEO. While he will also not get any bonuses until 2028, he will get to testify before US lawmakers again."
   },
   {
-   "t": "Putin’s year-end news conference: What are the key takeaways?",
-   "x": "Putin claims Moscow advancing in Ukraine's Donetsk, with spring set as a target for full control.",
-   "r": "Европа",
-   "c": "Конфликты",
+   "t": "Хуан говорит, что Nvidia пересмотрит модель продаж чипов из-за опасений по поводу контрабанды",
+   "x": "Выступления Хуана перед американскими законодателями прозвучали всего через несколько дней после того, как он признал, что чипы искусственного интеллекта компании были контрабандой ввезены в Китай, что усилило опасения по поводу национальной безопасности.",
+   "r": "Азия",
+   "c": "Наука",
    "imp": 91,
-   "ten": 73,
-   "ago": 33,
+   "ten": 40,
+   "ago": 1,
    "s": [
-    "Al Jazeera",
+    "BBC",
     "France 24",
-    "NPR",
-    "Euronews",
-    "Washington Post",
-    "CBS News",
-    "The Hindu",
-    "AP"
+    "Nikkei Asia",
+    "The Hindu"
    ],
-   "u": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways?traffic_source=rss",
-   "img": "https://s.france24.com/media/display/28ef8326-f4b0-11f1-af96-79671445f994/w:1024/p:16x9/AP26344486764164.jpg",
-   "img_src": "France 24",
+   "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+   "img_src": "BBC",
    "fresh": true,
-   "n": 9,
-   "lat": 61.61,
-   "lon": 96.92,
-   "place": "Россия",
-   "place_en": "Russia",
+   "n": 6,
+   "lat": 33.98,
+   "lon": 103.71,
+   "place": "Китай",
+   "place_en": "China",
    "id": 2,
-   "t_en": "Putin’s year-end news conference: What are the key takeaways?",
-   "x_en": "Putin claims Moscow advancing in Ukraine's Donetsk, with spring set as a target for full control."
+   "t_en": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "x_en": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
   },
   {
-   "t": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
-   "x": "A total of 58 voting lawmakers in the Knesset back Eisenkot in a confidence vote, while 50 vote against him.",
-   "r": "Ближний Восток",
-   "c": "Политика",
+   "t": "Обезьянка Панч, завоевавшая сердца благодаря своей привязанности к мягкой игрушке, умерла в Японии",
+   "x": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived. P",
+   "r": "Азия",
+   "c": "Общее",
    "imp": 90,
-   "ten": 37,
-   "ago": 4,
+   "ten": 40,
+   "ago": 6,
    "s": [
-    "Al Jazeera",
     "The Guardian",
     "NYT",
-    "Washington Post",
-    "Fox News",
-    "AP"
+    "CNA",
+    "The Hindu",
+    "Reuters"
    ],
-   "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
-   "img": "https://i.guim.co.uk/img/media/98d097d9c03a1c715b579e9e3fc446899b43a4d8/388_0_3883_3106/master/3883.jpg?width=700&quality=85&auto=format&fit=max&s=bac6e13ec55cf521b8170154b3a4e56f",
+   "u": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+   "img": "https://i.guim.co.uk/img/media/76e3cd325c01f09ec46760ee6c9b42e9a3c8a654/288_0_2333_1866/master/2333.jpg?width=700&quality=85&auto=format&fit=max&s=7e7bee6d17c8564a54f2849d5e9fa152",
    "img_src": "The Guardian",
    "fresh": true,
-   "n": 8,
-   "lat": 32.14,
-   "lon": 34.51,
-   "place": "Израиль",
-   "place_en": "Israel",
+   "n": 5,
+   "lat": 36.25,
+   "lon": 136.89,
+   "place": "Япония",
+   "place_en": "Japan",
    "id": 3,
-   "t_en": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
-   "x_en": "A total of 58 voting lawmakers in the Knesset back Eisenkot in a confidence vote, while 50 vote against him."
+   "t_en": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+   "x_en": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived. P"
   },
   {
-   "t": "🔴Live: Israeli parliament approves Eisenkot’s new govt, ousting Netanyahu",
-   "x": "Eisenkot takes oath to become Israel’s new Prime Minister; 58 lawmakers voted in favour and 50 against Mr. Eisenkot's government, with 12 lawmakers abstaining or absent",
+   "t": "Парламент Израиля утвердил Айзенкота премьер-министром, свергнув Нетаньяху",
+   "x": "Израильские законодатели проголосовали в четверг за утверждение правительства бывшего генерала Гади Айзенкота, сделав его следующим премьер-министром страны и заменив лидера-ветерана Биньямина Нетаньяху. Пятьдесят восемь законодателей проголосовали за и 50 против правительства Айзенкота.",
    "r": "Ближний Восток",
    "c": "Политика",
-   "imp": 90,
+   "imp": 87,
    "ten": 39,
-   "ago": 5,
+   "ago": 24,
    "s": [
     "France 24",
+    "The Guardian",
+    "CNBC",
+    "NYT",
     "CBS News",
-    "ABC News",
-    "Middle East Eye",
+    "Fox News",
+    "Africanews",
     "The Hindu",
     "AP"
    ],
-   "u": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government",
-   "img": "https://s.abcnews.com/images/International/wirestory_8058feabbbbea403437d9d1872545ffa_16x9_1600.jpg",
-   "img_src": "ABC News",
+   "u": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
+   "img": "https://s.france24.com/media/display/aebf26f0-f4d8-11f1-8e2b-f11af202405b/w:1024/p:16x9/0e2767eb900087a52eebef506efb373c3faaead6.jpg",
+   "img_src": "France 24",
    "fresh": true,
-   "n": 9,
-   "lat": 31.76,
-   "lon": 35.32,
+   "n": 11,
+   "lat": 31.06,
+   "lon": 34.38,
    "place": "Израиль",
    "place_en": "Israel",
    "id": 4,
-   "t_en": "🔴Live: Israeli parliament approves Eisenkot’s new govt, ousting Netanyahu",
-   "x_en": "Eisenkot takes oath to become Israel’s new Prime Minister; 58 lawmakers voted in favour and 50 against Mr. Eisenkot's government, with 12 lawmakers abstaining or absent"
+   "t_en": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
+   "x_en": "Israeli lawmakers voted on Thursday to approve the government of former general Gadi Eisenkot, making him the country's next prime minister and replacing veteran leader Benjamin Netanyahu. Fifty-eight lawmakers voted in favour and 50 against Eisenkot's governm"
   },
   {
-   "t": "Canada has been quietly building its first ever foreign spy service, Carney says",
-   "x": "Canada is the only G7 nation without its own dedicate foreign spy service, and has relied on intelligence collected from allies like the UK and the US.",
-   "r": "Америка",
-   "c": "Экономика",
-   "imp": 90,
-   "ten": 40,
-   "ago": 8,
-   "s": [
-    "BBC",
-    "Al Jazeera",
-    "The Guardian",
-    "NYT"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/127b/live/d3143f90-f4ba-11f1-adce-d13ac0b54061.jpg",
-   "img_src": "BBC",
-   "fresh": true,
-   "n": 4,
-   "lat": 57.34,
-   "lon": -95.01,
-   "place": "Канада",
-   "place_en": "Canada",
-   "id": 5,
-   "t_en": "Canada has been quietly building its first ever foreign spy service, Carney says",
-   "x_en": "Canada is the only G7 nation without its own dedicate foreign spy service, and has relied on intelligence collected from allies like the UK and the US."
-  },
-  {
-   "t": "Trump says US will extend trade truce with China",
-   "x": "Key China-US trade agreement was set to expire January 10.",
+   "t": "Премьер-министр Таиланда Анутин Чарнвиракул пережил вотум недоверия",
+   "x": "Премьер-министр пережил парламентское вотум недоверия при поддержке 346 законодателей.",
    "r": "Азия",
-   "c": "Экономика",
-   "imp": 86,
-   "ten": 33,
+   "c": "Политика",
+   "imp": 87,
+   "ten": 38,
    "ago": 28,
    "s": [
     "Al Jazeera",
+    "ABC News",
     "CNA",
-    "The Hindu",
-    "Reuters",
-    "AP"
-   ],
-   "u": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
-   "img": "https://dam.mediacorp.sg/image/upload/s--_rZI4415--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/10/china_national_peoples_congress.jpg?itok=PsqN6Nns",
-   "img_src": "CNA",
-   "fresh": true,
-   "n": 6,
-   "lat": 39.16,
-   "lon": -98.1,
-   "place": "США",
-   "place_en": "United States",
-   "id": 6,
-   "t_en": "Trump says US will extend trade truce with China",
-   "x_en": "Key China-US trade agreement was set to expire January 10."
-  },
-  {
-   "t": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
-   "x": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
-   "r": "Америка",
-   "c": "Общее",
-   "imp": 86,
-   "ten": 40,
-   "ago": 31,
-   "s": [
-    "BBC",
-    "France 24",
-    "The Guardian",
-    "NPR",
-    "CBS News",
+    "Times of India",
     "The Hindu"
    ],
-   "u": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/806a/live/3eb68750-f3f6-11f1-a11e-7d1d67700488.jpg",
-   "img_src": "BBC",
-   "fresh": true,
-   "n": 6,
-   "lat": 40.58,
-   "lon": -74.0,
-   "place": "Нью-Йорк",
-   "place_en": "New York",
-   "id": 7,
-   "t_en": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
-   "x_en": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage."
-  },
-  {
-   "t": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
-   "x": "​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.",
-   "r": "Азия",
-   "c": "Политика",
-   "imp": 83,
-   "ten": 40,
-   "ago": 60,
-   "s": [
-    "NYT",
-    "CNA",
-    "The Hindu",
-    "Japan Times",
-    "AP"
-   ],
-   "u": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
-   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10skorea-chief-justice-01-zjfh/10skorea-chief-justice-01-zjfh-mediumSquareAt3X.jpg",
-   "img_src": "NYT",
+   "u": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
+   "img": "https://s.abcnews.com/images/International/wirestory_be968cce1e15a62fe6e29a973d602b96_16x9_1600.jpg",
+   "img_src": "ABC News",
    "fresh": true,
    "n": 5,
-   "lat": 35.99,
-   "lon": 127.29,
-   "place": "Южная Корея",
-   "place_en": "South Korea",
-   "id": 8,
-   "t_en": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
-   "x_en": "​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate."
+   "lat": 15.7,
+   "lon": 101.35,
+   "place": "Таиланд",
+   "place_en": "Thailand",
+   "id": 5,
+   "t_en": "Thai PM Anutin Charnvirakul survives no-confidence vote",
+   "x_en": "Prime minister survives parliamentary no-confidence vote with the backing of 346 lawmakers."
   },
   {
-   "t": "S. Korean won weakens against U.S. dollar after Fed's rate hike",
-   "x": "SEOUL, Dec. 10 (Yonhap) -- The South Korean won weakened against the U.S. dollar...",
-   "r": "Америка",
+   "t": "Хрупкое правительство меньшинства Айзенкота столкнется с проблемами",
+   "x": "Премьер-министр Израиля Гади Айзенкот возглавляет правящую коалицию, которая уже борется с глубокими разногласиями, говорят аналитики.",
+   "r": "Ближний Восток",
+   "c": "Политика",
+   "imp": 87,
+   "ten": 46,
+   "ago": 33,
+   "s": [
+    "NYT",
+    "CBS News",
+    "Dawn",
+    "Reuters"
+   ],
+   "u": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-minority-government-topart-wflp/10israel-blog-minority-government-topart-wflp-mediumSquareAt3X.jpg",
+   "img_src": "NYT",
+   "fresh": true,
+   "n": 4,
+   "lat": 30.94,
+   "lon": 36.15,
+   "place": "Израиль",
+   "place_en": "Israel",
+   "id": 6,
+   "t_en": "Eisenkot’s Fragile Minority Government Will Face Challenges",
+   "x_en": "Prime Minister Gadi Eisenkot of Israel helms a governing coalition that is already contending with deep divisions, analysts say."
+  },
+  {
+   "t": "Гади Айзенкот – новый премьер-министр Израиля – как он может изменить страну?",
+   "x": "Бывший военачальник возглавил самую разнообразную коалицию в истории Израиля, направленную на отстранение Биньямина Нетаньяху от власти.",
+   "r": "Ближний Восток",
+   "c": "Политика",
+   "imp": 86,
+   "ten": 38,
+   "ago": 34,
+   "s": [
+    "BBC",
+    "Al Jazeera",
+    "France 24",
+    "Euronews",
+    "Washington Post",
+    "The Hindu",
+    "AP"
+   ],
+   "u": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg",
+   "img_src": "BBC",
+   "fresh": true,
+   "n": 9,
+   "lat": 31.55,
+   "lon": 34.56,
+   "place": "Израиль",
+   "place_en": "Israel",
+   "id": 7,
+   "t_en": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+   "x_en": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
+  },
+  {
+   "t": "Китай тайно судил американского сейсмолога перед встречей Трампа и Си, говорит жена",
+   "x": "Сторонники Юлин Чена, сейсмолога из Бостона, призвали президента Трампа оказать давление на Си Цзиньпина с требованием его освобождения, когда лидеры встретятся на следующей неделе.",
+   "r": "Азия",
    "c": "Экономика",
    "imp": 80,
    "ten": 40,
    "ago": 1,
    "s": [
-    "Yonhap",
+    "NYT",
     "Nikkei Asia",
-    "Reuters"
+    "The Hindu"
    ],
-   "u": "https://en.yna.co.kr/view/AEN20261210009600320",
-   "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121018670001300_P2.jpg",
-   "img_src": "Yonhap",
+   "u": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-us-seismologist-mhtl/10int-china-us-seismologist-mhtl-mediumSquareAt3X.jpg",
+   "img_src": "NYT",
    "fresh": true,
    "n": 3,
-   "lat": 39.17,
-   "lon": -99.11,
-   "place": "США",
-   "place_en": "United States",
-   "id": 9,
-   "t_en": "S. Korean won weakens against U.S. dollar after Fed's rate hike",
-   "x_en": "SEOUL, Dec. 10 (Yonhap) -- The South Korean won weakened against the U.S. dollar..."
+   "lat": 34.59,
+   "lon": 101.87,
+   "place": "Китай",
+   "place_en": "China",
+   "id": 8,
+   "t_en": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
+   "x_en": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week."
   },
   {
-   "t": "Israel: Who's who in Gadi Eisenkot's proposed government",
-   "x": "Gadi Eisenkot is expected to narrowly win a Knesset confidence vote on Thursday that would end Benjamin Netanyahu's time in office and install a fragile minority government. From hawkish defence pick Avigdor Lieberman to left-winger Yair Golan, here are the ke",
-   "r": "Ближний Восток",
-   "c": "Политика",
-   "imp": 79,
-   "ten": 40,
-   "ago": 7,
-   "s": [
-    "France 24",
-    "NYT",
-    "Africanews"
-   ],
-   "u": "https://www.france24.com/en/middle-east/20261210-israel-who-s-who-in-gadi-eisenkot-s-proposed-government",
-   "img": "https://s.france24.com/media/display/df5de680-f4be-11f1-87a9-f7e012e49acf/w:1024/p:16x9/AP26314586413445.jpg",
-   "img_src": "France 24",
-   "fresh": true,
-   "n": 3,
-   "lat": 31.02,
-   "lon": 34.79,
-   "place": "Израиль",
-   "place_en": "Israel",
-   "id": 10,
-   "t_en": "Israel: Who's who in Gadi Eisenkot's proposed government",
-   "x_en": "Gadi Eisenkot is expected to narrowly win a Knesset confidence vote on Thursday that would end Benjamin Netanyahu's time in office and install a fragile minority government. From hawkish defence pick Avigdor Lieberman to left-winger Yair Golan, here are the ke"
-  },
-  {
-   "t": "Navi Pillay receives 2026 Nobel Peace Prize for human rights work",
-   "x": "Former UN human rights chief and International Criminal Court judge Navi Pillay receives the 2026 Nobel Peace Prize.",
-   "r": "Ближний Восток",
-   "c": "Политика",
-   "imp": 79,
-   "ten": 31,
-   "ago": 79,
-   "s": [
-    "Al Jazeera",
-    "France 24",
-    "Euronews",
-    "NYT",
-    "Middle East Eye",
-    "Africanews",
-    "The Hindu",
-    "AP"
-   ],
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize?traffic_source=rss",
-   "img": "https://s.france24.com/media/display/019d18d6-f4a8-11f1-9fbd-f7e012e49acf/w:1024/p:16x9/EN-20261210-130929-141922-CS.jpg",
-   "img_src": "France 24",
-   "fresh": false,
-   "n": 9,
-   "lat": 31.18,
-   "lon": 34.2,
-   "place": "Газа",
-   "place_en": "Gaza",
-   "id": 11,
-   "t_en": "Navi Pillay receives 2026 Nobel Peace Prize for human rights work",
-   "x_en": "Former UN human rights chief and International Criminal Court judge Navi Pillay receives the 2026 Nobel Peace Prize."
-  },
-  {
-   "t": "New era for Israel? Eisenkot's bid to break with the Netanyahu years",
-   "x": "Does it mark the start of a new era for Israel? Former army chief of staff Gadi Eisenkot corralling a larger-than-expected left to right, Arab to Jewish ultra-Orthodox coalition to unseat the country’s longest-serving prime minister. We’ll ask about that vote ",
-   "r": "Ближний Восток",
+   "t": "What can Germany's far-right AfD do with its new power in east?",
+   "x": "АдГ изложила свои планы в длинном манифесте, а также в 100-дневном плане действий правительства.",
+   "r": "Европа",
    "c": "Политика",
    "imp": 78,
-   "ten": 40,
-   "ago": 11,
+   "ten": 34,
+   "ago": 4,
    "s": [
-    "France 24",
+    "BBC",
+    "NYT",
+    "Japan Times"
+   ],
+   "u": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/278e/live/3f9cd330-f3f7-11f1-a443-271e54337b63.jpg",
+   "img_src": "BBC",
+   "fresh": true,
+   "n": 3,
+   "lat": 51.29,
+   "lon": 12.1,
+   "place": "Германия",
+   "place_en": "Germany",
+   "id": 9,
+   "t_en": "What can Germany's far-right AfD do with its new power in east?",
+   "x_en": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government."
+  },
+  {
+   "t": "Трамп поздравляет нового премьер-министра Израиля Айзенкота, а Нетаньяху обещает продолжать борьбу",
+   "x": "Президент США приглашает Гади Айзенкота посетить Белый дом, поскольку новое правительство Израиля вступает в должность после свержения Биньямина Нетаньяху.",
+   "r": "Ближний Восток",
+   "c": "Политика",
+   "imp": 77,
+   "ten": 40,
+   "ago": 20,
+   "s": [
+    "BBC",
+    "Al Jazeera",
+    "NYT"
+   ],
+   "u": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5d2c/live/f0358e30-f54b-11f1-9603-853cf5de6bc0.jpg",
+   "img_src": "BBC",
+   "fresh": true,
+   "n": 3,
+   "lat": 39.9,
+   "lon": -97.87,
+   "place": "США",
+   "place_en": "United States",
+   "id": 10,
+   "t_en": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+   "x_en": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
+  },
+  {
+   "t": "Мальдивы пострадали от циклона впервые за 150 лет",
+   "x": "По данным местных СМИ, на центральном атолле Таа, который находился на главном пути циклона Каани, были сорваны крыши зданий.",
+   "r": "Ближний Восток",
+   "c": "Политика",
+   "imp": 77,
+   "ten": 46,
+   "ago": 25,
+   "s": [
+    "CNA",
+    "Dawn",
+    "The Hindu"
+   ],
+   "u": "https://www.channelnewsasia.com/asia/maldives-hit-cyclone-first-time-in-150-years-6709556",
+   "img": "https://dam.mediacorp.sg/image/upload/s--pQk7YqIo--/c_crop,h_1125,w_1999,x_1,y_100/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/11/2026-12-11t035115z_1634670187_rc2f5payoj3l_rtrmadp_3_asia-weather-maldives-cyclone.jpg?itok=8MbkoqOI",
+   "img_src": "CNA",
+   "fresh": true,
+   "n": 3,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 11,
+   "t_en": "Maldives hit by cyclone for first time in 150 years",
+   "x_en": "Roofs of buildings were torn off in the central Thaa Atoll, which was on the main path of Cyclone Kaani, according to local media."
+  },
+  {
+   "t": "Наследный принц Саудовской Аравии отказался от участия в саммите G20 в Майами, поскольку хуситы атаковали королевство",
+   "x": "Наследный принц Саудовской Аравии Мохаммед бен Салман пропустил саммит G20 в Майами, чтобы остаться дома на фоне нападений хуситов после того, как в результате удара по Башне Королевства в Эр-Рияде пострадали 13 человек.",
+   "r": "Ближний Восток",
+   "c": "Политика",
+   "imp": 76,
+   "ten": 74,
+   "ago": 187,
+   "s": [
+    "Fox News",
+    "The Hindu",
     "Reuters",
     "AP"
    ],
-   "u": "https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years",
-   "img": "https://s.france24.com/media/display/9e4fcf1a-f4cc-11f1-8caf-79671445f994/w:1024/p:16x9/2026-12-10T183620Z-1183868886-RC225PA9S6SQ-RTRMADP-3-ISRAEL-POLITICS.jpg",
-   "img_src": "France 24",
-   "fresh": true,
-   "n": 3,
-   "lat": 30.92,
-   "lon": 34.75,
-   "place": "Израиль",
-   "place_en": "Israel",
-   "id": 12,
-   "t_en": "New era for Israel? Eisenkot's bid to break with the Netanyahu years",
-   "x_en": "Does it mark the start of a new era for Israel? Former army chief of staff Gadi Eisenkot corralling a larger-than-expected left to right, Arab to Jewish ultra-Orthodox coalition to unseat the country’s longest-serving prime minister. We’ll ask about that vote "
-  },
-  {
-   "t": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-   "x": "The attack on Kingdom Tower was the latest in a string of aerial assaults on Riyadh, the Saudi capital. The militia said the strikes were retaliation for Saudi attacks in Yemen.",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 76,
-   "ten": 82,
-   "ago": 198,
-   "s": [
-    "NYT",
-    "CBS News",
-    "Middle East Eye",
-    "Africanews",
-    "The Hindu"
-   ],
-   "u": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-   "img": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg",
-   "img_src": "NYT",
+   "u": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/trump-mohammed-bin-salman-white-house.jpg?ve=1&tl=1",
+   "img_src": "Fox News",
    "fresh": false,
-   "n": 5,
-   "lat": 15.06,
-   "lon": 44.25,
+   "n": 4,
+   "lat": 15.3,
+   "lon": 43.82,
    "place": "Сана",
    "place_en": "Sanaa",
-   "id": 13,
-   "t_en": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-   "x_en": "The attack on Kingdom Tower was the latest in a string of aerial assaults on Riyadh, the Saudi capital. The militia said the strikes were retaliation for Saudi attacks in Yemen."
+   "id": 12,
+   "t_en": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
+   "x_en": "Saudi Crown Prince Mohammed bin Salman skips Trump's Miami G20 summit to stay home amid Houthi attacks after a Riyadh Kingdom Tower strike hurt 13."
   },
   {
-   "t": "The case for bringing back Japan-South Korea-China trilateral summits",
-   "x": "In Tokyo, a senior U.S. official pointed to new military capabilities and arms control as ways to reassure allies, as a planned nuclear cruise missile raises questions about Japan’s non-nuclear principles.",
-   "r": "Азия",
+   "t": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+   "x": "Белый дом выступил против резолюции, заявив, что это «непосредственный материальный риск для сил и миссий США».",
+   "r": "Ближний Восток",
    "c": "Конфликты",
-   "imp": 73,
-   "ten": 68,
-   "ago": 1,
+   "imp": 75,
+   "ten": 72,
+   "ago": 71,
    "s": [
-    "Nikkei Asia",
-    "The Diplomat"
+    "CNBC",
+    "The Hindu",
+    "Reuters"
    ],
-   "u": "https://asia.nikkei.com/opinion/the-case-for-bringing-back-japan-south-korea-china-trilateral-summits",
-   "img": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-10-222042.jpg",
-   "img_src": "The Diplomat",
-   "fresh": true,
-   "n": 2,
-   "lat": 36.8,
-   "lon": 136.73,
-   "place": "Япония",
-   "place_en": "Japan",
-   "id": 14,
-   "t_en": "The case for bringing back Japan-South Korea-China trilateral summits",
-   "x_en": "In Tokyo, a senior U.S. official pointed to new military capabilities and arms control as ways to reassure allies, as a planned nuclear cruise missile raises questions about Japan’s non-nuclear principles."
+   "u": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+   "img": "https://th-i.thgim.com/public/incoming/pm15kp/article71803300.ece/alternates/LANDSCAPE_1200/2309074392.jpg",
+   "img_src": "The Hindu",
+   "fresh": false,
+   "n": 4,
+   "lat": 38.86,
+   "lon": -97.28,
+   "place": "США",
+   "place_en": "United States",
+   "id": 13,
+   "t_en": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+   "x_en": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\""
   },
   {
-   "t": "Gunmen kill teacher and abduct students in Nigeria school raid",
-   "x": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity.",
-   "r": "Африка",
+   "t": "Путин говорит, что завоевание восточной Украины «неизбежно», а россияне спрашивают, когда закончится война",
+   "x": "В своем ежегодном марафонском телефонном разговоре российский лидер клянется продолжать войну до победы.",
+   "r": "Европа",
    "c": "Конфликты",
-   "imp": 73,
-   "ten": 93,
-   "ago": 23,
+   "imp": 75,
+   "ten": 79,
+   "ago": 208,
    "s": [
     "BBC",
-    "ABC News"
+    "NPR",
+    "Euronews",
+    "Washington Post",
+    "CBS News",
+    "The Hindu",
+    "Reuters"
    ],
-   "u": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1eba/live/8dcb8ab0-f46f-11f1-a84a-317f12e8f123.jpg",
+   "u": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8c61/live/6402a670-f4d6-11f1-a177-cdd300155b36.jpg",
    "img_src": "BBC",
-   "fresh": true,
-   "n": 2,
-   "lat": 8.71,
-   "lon": 8.62,
-   "place": "Нигерия",
-   "place_en": "Nigeria",
-   "id": 15,
-   "t_en": "Gunmen kill teacher and abduct students in Nigeria school raid",
-   "x_en": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity."
+   "fresh": false,
+   "n": 7,
+   "lat": 61.77,
+   "lon": 93.03,
+   "place": "Россия",
+   "place_en": "Russia",
+   "id": 14,
+   "t_en": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+   "x_en": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory."
   },
   {
-   "t": "North Korea test-fires ballistic missiles ahead of Trump-Xi summit",
-   "x": "North Korea's latest missile test comes days after Kim Jong Un met with China's Xi Jinping in Beijing, and before Xi meets Trump in Florida.",
+   "t": "Цены на нефть упали до самого низкого уровня с августа на фоне надежд на деэскалацию войны в Иране",
+   "x": "Мировые фондовые рынки падают из-за опасений, что США продолжат повышать процентные ставки Бизнес в прямом эфире – последние новости Цены на нефть упали до самого низкого уровня с августа на надеждах на деэскалацию иранского конфликта после нового давления со стороны американских политиков и изгнания",
+   "r": "Ближний Восток",
+   "c": "Экономика",
+   "imp": 73,
+   "ten": 95,
+   "ago": 28,
+   "s": [
+    "The Guardian",
+    "CNBC"
+   ],
+   "u": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+   "img": "https://i.guim.co.uk/img/media/cbd2239021c7a720e039aaa674a556ead408e066/797_0_3867_3094/master/3867.jpg?width=700&quality=85&auto=format&fit=max&s=3e6546633a1399295f80870d37c7ccbd",
+   "img_src": "The Guardian",
+   "fresh": true,
+   "n": 2,
+   "lat": 31.76,
+   "lon": 52.44,
+   "place": "Иран",
+   "place_en": "Iran",
+   "id": 15,
+   "t_en": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+   "x_en": "Global stock markets fall over fears US will continue to raise interest rates Business live – latest updates Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting"
+  },
+  {
+   "t": "Министр сельского хозяйства Амран выбран новым вице-президентом Индонезии",
+   "x": "58-летний бизнесмен, ставший политиком, Анди Амран Сулейман заполняет вакансию, оставшуюся после отставки Джебрана Ракабуминга Рака в прошлом месяце.",
    "r": "Азия",
    "c": "Политика",
    "imp": 71,
-   "ten": 82,
-   "ago": 272,
+   "ten": 40,
+   "ago": 65,
    "s": [
-    "CBS News",
-    "The Diplomat",
+    "CNA",
     "The Hindu",
-    "Japan Times",
-    "AP"
-   ],
-   "u": "https://www.cbsnews.com/news/north-korea-donald-trump-xi-summit-ballistic-missiles-florida/",
-   "img": "https://images.thediplomat.com/v1/td-list-l-2/2026/10/thediplomat_2026-10-05-220151.jpg",
-   "img_src": "The Diplomat",
-   "fresh": false,
-   "n": 5,
-   "lat": 40.78,
-   "lon": 127.85,
-   "place": "КНДР",
-   "place_en": "North Korea",
-   "id": 16,
-   "t_en": "North Korea test-fires ballistic missiles ahead of Trump-Xi summit",
-   "x_en": "North Korea's latest missile test comes days after Kim Jong Un met with China's Xi Jinping in Beijing, and before Xi meets Trump in Florida."
-  },
-  {
-   "t": "Из-за системных сбоев задержали или отменили более 100 внутренних рейсов по Японии.",
-   "x": "Сбои в системе привели к отмене или задержкам более 100 внутренних рейсов в аэропортах по всей Японии, что затронуло тысячи пассажиров.",
-   "r": "Азия",
-   "c": "Общее",
-   "imp": 68,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "ABC News",
-    "Nikkei Asia"
-   ],
-   "u": "https://abcnews.com/International/wireStory/system-failures-delay-cancel-100-domestic-flights-japan-138782848",
-   "img": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
-   "img_src": "ABC News",
-   "fresh": true,
-   "n": 2,
-   "lat": 36.1,
-   "lon": 138.46,
-   "place": "Япония",
-   "place_en": "Japan",
-   "id": 17,
-   "t_en": "System failures delay or cancel more than 100 domestic flights across Japan",
-   "x_en": "System failures have caused over 100 domestic flight cancellations or delays at airports across Japan, affecting thousands of passengers"
-  },
-  {
-   "t": "Has Australia's under-16s social media ban worked, one year on?",
-   "x": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
-   "r": "Мир",
-   "c": "Общее",
-   "imp": 68,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "BBC",
-    "Nikkei Asia"
-   ],
-   "u": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/46a2/live/39c12e60-f39e-11f1-99b6-a35a62fa4264.jpg",
-   "img_src": "BBC",
-   "fresh": true,
-   "n": 3,
-   "lat": -25.63,
-   "lon": 133.64,
-   "place": "Австралия",
-   "place_en": "Australia",
-   "id": 18,
-   "t_en": "Has Australia's under-16s social media ban worked, one year on?",
-   "x_en": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been."
-  },
-  {
-   "t": "Палата представителей одобрила законопроект о запрете китайских автомобилей в США как минимум до 2042 года",
-   "x": "Законодатели и руководители автомобильных компаний заявили, что запрет необходим в целях национальной безопасности и для защиты рынка США от недобросовестной деловой практики со стороны Китая.",
-   "r": "Америка",
-   "c": "Экономика",
-   "imp": 68,
-   "ten": 40,
-   "ago": 1,
-   "s": [
-    "CNBC",
-    "Nikkei Asia"
-   ],
-   "u": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-   "img": "https://image.cnbcfm.com/api/v1/image/108373886-1791368699021-gettyimages-2244760464-CHINA_BYD.jpeg?v=1796857178&w=1920&h=1080",
-   "img_src": "CNBC (og)",
-   "fresh": true,
-   "n": 2,
-   "lat": 34.93,
-   "lon": 102.26,
-   "place": "Китай",
-   "place_en": "China",
-   "id": 19,
-   "t_en": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-   "x_en": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China."
-  },
-  {
-   "t": "FBI names Trump an ‘honorary special agent’ despite his 34 felony convictions",
-   "x": "Kash Patel ignores agency’s own eligibility requirements to honor ‘greatest president’ at graduation ceremony The FBI director, Kash Patel, welcomed a new special agent to the bureau’s ranks on Thursday, a recruit with 34 felony convictions that did not appear",
-   "r": "Европа",
-   "c": "Политика",
-   "imp": 68,
-   "ten": 37,
-   "ago": 84,
-   "s": [
-    "The Guardian",
-    "CBS News",
-    "Times of India"
-   ],
-   "u": "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
-   "img": "https://i.guim.co.uk/img/media/2beb77432b9d8991c91c5adf91686d8b6117af83/184_0_1846_1477/master/1846.jpg?width=700&quality=85&auto=format&fit=max&s=d933ce7c39ed37611ea232daa1a69c44",
-   "img_src": "The Guardian",
-   "fresh": false,
-   "n": 3,
-   "lat": 40.42,
-   "lon": -97.49,
-   "place": "США",
-   "place_en": "United States",
-   "id": 20,
-   "t_en": "FBI names Trump an ‘honorary special agent’ despite his 34 felony convictions",
-   "x_en": "Kash Patel ignores agency’s own eligibility requirements to honor ‘greatest president’ at graduation ceremony The FBI director, Kash Patel, welcomed a new special agent to the bureau’s ranks on Thursday, a recruit with 34 felony convictions that did not appear"
-  },
-  {
-   "t": "Trump speaks to Xi about murder of Chinese immigrant on NYC subway",
-   "x": "US Pres. Donald Trump says he spoke to President Xi Jinping about the beating death of a Chinese man in New York City.",
-   "r": "Америка",
-   "c": "Политика",
-   "imp": 66,
-   "ten": 62,
-   "ago": 42,
-   "s": [
-    "Al Jazeera",
     "Reuters"
    ],
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/trump-speaks-to-xi-about-murder-of-chinese-immigrant-on-nyc-subway?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796932905.jpg?resize=1920%2C1080&quality=80",
-   "img_src": "Al Jazeera (og)",
-   "fresh": true,
-   "n": 2,
-   "lat": 40.02,
-   "lon": -98.49,
-   "place": "США",
-   "place_en": "United States",
-   "id": 21,
-   "t_en": "Trump speaks to Xi about murder of Chinese immigrant on NYC subway",
-   "x_en": "US Pres. Donald Trump says he spoke to President Xi Jinping about the beating death of a Chinese man in New York City."
+   "u": "https://www.channelnewsasia.com/asia/indonesia-vice-president-andi-amran-sulaiman-6683521",
+   "img": "https://dam.mediacorp.sg/image/upload/s--eEhotKwF--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/11/res_7640.jpg?itok=T8jGtzrd",
+   "img_src": "CNA",
+   "fresh": false,
+   "n": 3,
+   "lat": -3.23,
+   "lon": 117.24,
+   "place": "Индонезия",
+   "place_en": "Indonesia",
+   "id": 16,
+   "t_en": "Agriculture Minister Amran picked as Indonesia’s new vice-president",
+   "x_en": "Businessman-turned-politician Andi Amran Sulaiman, 58, fills the vacancy left after Gibran Rakabuming Raka’s resignation last month."
   },
   {
-   "t": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
-   "x": "Nobel Peace Prize laureate Navi Pillay said on Thursday that ​seeing the defeat of apartheid and South Africa's transition to democracy had taught her change was possible, offering hope as the world again faces dark times. Pillay, 85, represented South Africa'",
-   "r": "Ближний Восток",
-   "c": "Политика",
-   "imp": 66,
-   "ten": 30,
-   "ago": 230,
+   "t": "Президент Колумбии заявил, что 20 повстанцев FARC убиты в результате забастовки в лагере банд",
+   "x": "Президент Абелардо Де Ла Эсприэлья с момента прихода к власти курировал подавление повстанческих группировок и банд наркоторговцев.",
+   "r": "Америка",
+   "c": "Конфликты",
+   "imp": 70,
+   "ten": 88,
+   "ago": 41,
+   "s": [
+    "Al Jazeera",
+    "The Guardian"
+   ],
+   "u": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
+   "img": "https://i.guim.co.uk/img/media/c43c9b87a7d86a6c05530ef92c7d8d63fea20331/439_0_3743_2994/master/3743.jpg?width=700&quality=85&auto=format&fit=max&s=fca768adc98e8ac0b0744b9b40b0b036",
+   "img_src": "The Guardian",
+   "fresh": true,
+   "n": 2,
+   "lat": 4.15,
+   "lon": -74.25,
+   "place": "Колумбия",
+   "place_en": "Colombia",
+   "id": 17,
+   "t_en": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+   "x_en": "President Abelardo De La Espriella has overseen a clampdown on rebel groups and drug gangs since taking power."
+  },
+  {
+   "t": "Прямой эфир: В результате взрыва автомобиля в центре Киева погибли четыре человека, Россия нанесла удары по нескольким украинским регионам",
+   "x": "В результате взрыва автомобиля в центре украинской столицы в пятницу погибли четыре человека, сообщил мэр Киева, добавив, что обстоятельства взрыва устанавливаются. Россия нанесла ночные ракетные и беспилотные удары по Киеву, Днепру и Сумо.",
+   "r": "Европа",
+   "c": "Конфликты",
+   "imp": 70,
+   "ten": 95,
+   "ago": 44,
    "s": [
     "France 24",
-    "Washington Post",
-    "Middle East Eye",
+    "Kyiv Independent"
+   ],
+   "u": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+   "img": "https://s.france24.com/media/display/d859c3be-f549-11f1-86d1-f11af202405b/w:1024/p:16x9/2026-12-07T065953Z-1314792344-RC2U2PAULW6S-RTRMADP-3-UKRAINE-CRISIS-DAILYLIFE.jpg",
+   "img_src": "France 24",
+   "fresh": true,
+   "n": 2,
+   "lat": 50.48,
+   "lon": 31.09,
+   "place": "Киев",
+   "place_en": "Kyiv",
+   "id": 18,
+   "t_en": "Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions",
+   "x_en": "A car explosion in the heart of the Ukrainian capital on Friday killed four people, Kyiv's mayor said, adding that the circumstances of the blast are under investigation. Russia conducted overnight missile and drone strikes in the Kyiv, Dnipro and Sumo regions"
+  },
+  {
+   "t": "Прочтите речь Гади Айзенкота перед парламентом Израиля",
+   "x": "Прежде чем в четверг он был избран премьер-министром, г-н Айзенкот похвалил президента Трампа и пообещал резкий отказ от политики Биньямина Нетаньяху.",
+   "r": "Ближний Восток",
+   "c": "Политика",
+   "imp": 69,
+   "ten": 42,
+   "ago": 80,
+   "s": [
+    "NYT",
+    "Africanews",
     "The Hindu"
    ],
-   "u": "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
-   "img": "https://s.france24.com/media/display/7431a43e-f4b2-11f1-b160-79671445f994/w:1024/p:16x9/EN-20261210-162336-162541-CS.jpg",
-   "img_src": "France 24",
+   "u": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-eisenkot-speech-lqjm/10israel-blog-eisenkot-speech-lqjm-mediumSquareAt3X.jpg",
+   "img_src": "NYT",
    "fresh": false,
    "n": 4,
    "lat": 31.44,
-   "lon": 34.19,
-   "place": "Газа",
-   "place_en": "Gaza",
-   "id": 22,
-   "t_en": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
-   "x_en": "Nobel Peace Prize laureate Navi Pillay said on Thursday that ​seeing the defeat of apartheid and South Africa's transition to democracy had taught her change was possible, offering hope as the world again faces dark times. Pillay, 85, represented South Africa'"
+   "lon": 35.42,
+   "place": "Израиль",
+   "place_en": "Israel",
+   "id": 19,
+   "t_en": "Read Gadi Eisenkot’s Speech to Israel’s Parliament",
+   "x_en": "Before he was voted in as prime minister on Thursday, Mr. Eisenkot praised President Trump and promised a sharp break from Benjamin Netanyahu’s policies."
   },
   {
-   "t": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
-   "x": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
-   "r": "Америка",
-   "c": "Конфликты",
-   "imp": 65,
-   "ten": 95,
-   "ago": 6,
-   "s": [
-    "NYT"
-   ],
-   "u": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
-   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-colombia-drones-01-flpq/10int-colombia-drones-01-flpq-mediumSquareAt3X.jpg",
-   "img_src": "NYT",
-   "fresh": true,
-   "n": 1,
-   "lat": 4.24,
-   "lon": -74.06,
-   "place": "Колумбия",
-   "place_en": "Colombia",
-   "id": 23,
-   "t_en": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
-   "x_en": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns."
-  },
-  {
-   "t": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
-   "x": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
-   "r": "Ближний Восток",
-   "c": "Политика",
-   "imp": 65,
-   "ten": 48,
-   "ago": 291,
-   "s": [
-    "NYT",
-    "ABC News",
-    "The Hindu",
-    "AP"
-   ],
-   "u": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09Lebanon-Strike-01-ljzk/09Lebanon-Strike-01-ljzk-mediumSquareAt3X.jpg",
-   "img_src": "NYT",
-   "fresh": false,
-   "n": 4,
-   "lat": 34.15,
-   "lon": 37.32,
-   "place": "Ливан",
-   "place_en": "Lebanon",
-   "id": 24,
-   "t_en": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
-   "x_en": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country."
-  },
-  {
-   "t": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-   "x": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-   "r": "Америка",
-   "c": "Конфликты",
-   "imp": 65,
-   "ten": 95,
-   "ago": 485,
-   "s": [
-    "BBC",
-    "DW",
-    "The Guardian",
-    "Euronews",
-    "NYT",
-    "CBS News",
-    "Fox News",
-    "The Hindu"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg",
-   "img_src": "BBC",
-   "fresh": false,
-   "n": 8,
-   "lat": 3.94,
-   "lon": -74.87,
-   "place": "Колумбия",
-   "place_en": "Colombia",
-   "id": 25,
-   "t_en": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-   "x_en": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\"."
-  },
-  {
-   "t": "Iran war: Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
-   "x": "Days after Elon Musk’s SpaceX denied reports that Iran had used Starlink to attack US forces, FRANCE 24 uncovered a photograph of the satellite internet equipment within the ranks of Iran’s Revolutionary Guards. The image, published on a Telegram channel close",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 63,
-   "ten": 82,
-   "ago": 4,
-   "s": [
-    "France 24"
-   ],
-   "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
-   "img": "https://s.france24.com/media/display/0c6a648e-f4d6-11f1-96a3-efe0e62d6892/w:1024/p:16x9/capture-da8b0cc3.jpg",
-   "img_src": "France 24",
-   "fresh": true,
-   "n": 1,
-   "lat": 33.28,
-   "lon": 54.31,
-   "place": "Иран",
-   "place_en": "Iran",
-   "id": 26,
-   "t_en": "Iran war: Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
-   "x_en": "Days after Elon Musk’s SpaceX denied reports that Iran had used Starlink to attack US forces, FRANCE 24 uncovered a photograph of the satellite internet equipment within the ranks of Iran’s Revolutionary Guards. The image, published on a Telegram channel close"
-  },
-  {
-   "t": "More than 100 US mosques, Islamic schools targeted by bomb threats",
-   "x": "Submitted by MEE staff on Thu, 12/10/2026 - 17:33 There has been a 112 percent increase in anti-Muslim hate incidents over last year, advocacy group says The Islamic Society of Baltimore, in Maryland, is seen on the institution's website (Screengrab) Off Musli",
-   "r": "Америка",
-   "c": "Конфликты",
-   "imp": 62,
-   "ten": 82,
-   "ago": 10,
-   "s": [
-    "Middle East Eye"
-   ],
-   "u": "https://www.middleeasteye.net/news/more-50-us-mosques-islamic-schools-targeted-same-bomb-threat",
-   "img": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Screenshot%202026-12-10%20at%202.53.35%E2%80%AFPM.png.jpg?itok=ud9_XA5j",
-   "img_src": "Middle East Eye",
-   "fresh": true,
-   "n": 1,
-   "lat": 40.05,
-   "lon": -97.83,
-   "place": "США",
-   "place_en": "United States",
-   "id": 27,
-   "t_en": "More than 100 US mosques, Islamic schools targeted by bomb threats",
-   "x_en": "Submitted by MEE staff on Thu, 12/10/2026 - 17:33 There has been a 112 percent increase in anti-Muslim hate incidents over last year, advocacy group says The Islamic Society of Baltimore, in Maryland, is seen on the institution's website (Screengrab) Off Musli"
-  },
-  {
-   "t": "ICC is 'not going away', says Nobel Peace Prize winner Navi Pillay",
-   "x": "Nobel Peace Prize winner Navi Pillay, a South African jurist, said Wednesday that the international legal order established after World War II will survive the serious challenges it faces today.",
-   "r": "Европа",
-   "c": "Политика",
-   "imp": 62,
-   "ten": 28,
-   "ago": 132,
-   "s": [
-    "Africanews",
-    "The Hindu",
-    "Reuters"
-   ],
-   "u": "http://www.africanews.com/2026/12/09/icc-is-not-going-away-says-nobel-peace-prize-winner-pillay/",
-   "img": "https://images.euronews.com/articles/stories/10/02/74/74/640x360_cmsv2_d47ce553-59a9-54ba-b601-14eabf3ff3c9-10027474.jpg?1796837057",
-   "img_src": "Africanews",
-   "fresh": false,
-   "n": 4,
-   "lat": 52.05,
-   "lon": 4.01,
-   "place": "Гаага",
-   "place_en": "The Hague",
-   "id": 28,
-   "t_en": "ICC is 'not going away', says Nobel Peace Prize winner Navi Pillay",
-   "x_en": "Nobel Peace Prize winner Navi Pillay, a South African jurist, said Wednesday that the international legal order established after World War II will survive the serious challenges it faces today."
-  },
-  {
-   "t": "Women in Yemen face growing hardship as war rages on",
-   "x": "Millions of people in Yemen are enduring a humanitarian crisis as fighting escalates.",
-   "r": "Ближний Восток",
-   "c": "Конфликты",
-   "imp": 61,
-   "ten": 95,
-   "ago": 32,
-   "s": [
-    "Al Jazeera"
-   ],
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796933533.jpg?resize=1920%2C1080&quality=80",
-   "img_src": "Al Jazeera (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": 15.44,
-   "lon": 46.74,
-   "place": "Йемен",
-   "place_en": "Yemen",
-   "id": 29,
-   "t_en": "Women in Yemen face growing hardship as war rages on",
-   "x_en": "Millions of people in Yemen are enduring a humanitarian crisis as fighting escalates."
-  },
-  {
-   "t": "Mangione's state murder case may proceed despite federal plea, judge rules",
-   "x": "Рейтер",
-   "r": "Америка",
-   "c": "Общее",
-   "imp": 61,
-   "ten": 40,
-   "ago": 52,
-   "s": [
-    "Reuters",
-    "AP"
-   ],
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUEQyQUVYcUowVk5BQTg2dDFtd1Bpd0tWa2FrNS1qV244ZG9rdUtwVThxSTFNUGRqRUpyT1VrLWhwRWdWMjZuYm1SSktfUEN4ZXpxZ2syNlNwd3NGZ3JRc0p6VUk4MUJRX2p3T0h5SnppVjdaQUtnVjhRMUZCcmFtZWFBS2VzczN1Z3pRUnB6TmdqUFpVaTRWSkhnNVJ4SzRZUXhBdW5BOFc0ZmxZTVZOS0lZeG5rYkNE?oc=5",
-   "img": "",
-   "img_src": "",
-   "fresh": true,
-   "n": 2,
-   "lat": 40.73,
-   "lon": -74.17,
-   "place": "Нью-Йорк",
-   "place_en": "New York",
-   "id": 30,
-   "t_en": "Mangione's state murder case may proceed despite federal plea, judge rules",
-   "x_en": "Reuters"
-  },
-  {
-   "t": "МУС стоит перед жестким выбором между принципами и выживанием, поскольку надвигаются санкции США",
-   "x": "",
-   "r": "Америка",
-   "c": "Политика",
-   "imp": 60,
-   "ten": 57,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/politics/international-relations/icc-faces-stark-choice-between-principle-and-survival-as-us-sanctions-loom",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F3%2F2%2F7%2F6%2F13546723-2-eng-GB%2Fc7fbdf043eec-photo_SXM2026120700014578.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": 51.93,
-   "lon": 4.32,
-   "place": "Гаага",
-   "place_en": "The Hague",
-   "id": 31,
-   "t_en": "ICC faces stark choice between principle and survival as US sanctions loom",
-   "x_en": ""
-  },
-  {
-   "t": "Японская цепочка поставок дронов укореняется в национальном центре автомобилестроения",
-   "x": "",
-   "r": "Азия",
-   "c": "Конфликты",
-   "imp": 60,
-   "ten": 57,
-   "ago": 1,
-   "s": [
-    "Nikkei Asia"
-   ],
-   "u": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-drone-supply-chain-takes-root-in-nation-s-automaking-hub",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F2%2F4%2F0%2F13560429-2-eng-GB%2Fd9c9d359be82-photo_SXM2026120700008571.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": 37.61,
-   "lon": 138.57,
-   "place": "Япония",
-   "place_en": "Japan",
-   "id": 32,
-   "t_en": "Japan drone supply chain takes root in nation's automaking hub",
-   "x_en": ""
-  },
-  {
-   "t": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
-   "x": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased.",
+   "t": "Банк Японии повысит учетную ставку до 1,5% и намерен продолжить повышение в 2027 году",
+   "x": "Все, кроме одного из 54 опрошенных экономистов, заявили, что Банк Японии поднимет базовую ставку на четверть пункта 18 декабря, как показал опрос.",
    "r": "Мир",
    "c": "Общее",
-   "imp": 59,
-   "ten": 36,
-   "ago": 67,
+   "imp": 68,
+   "ten": 40,
+   "ago": 1,
    "s": [
-    "CNBC",
-    "The Hindu"
+    "Nikkei Asia",
+    "Japan Times"
    ],
-   "u": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
-   "img": "https://th-i.thgim.com/public/incoming/591szl/article71798144.ece/alternates/LANDSCAPE_1200/2026-12-09T120014Z_1767563631_RC2E0PASX06X_RTRMADP_3_SUSTAINABLE-FINANCE.JPG",
-   "img_src": "The Hindu",
-   "fresh": false,
+   "u": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/thumbs/400x400/578776.jpg",
+   "img_src": "Japan Times",
+   "fresh": true,
    "n": 2,
    "lat": null,
    "lon": null,
    "place": "",
    "place_en": "",
-   "id": 33,
-   "t_en": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
-   "x_en": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased."
+   "id": 20,
+   "t_en": "BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027",
+   "x_en": "All but one of 54 economists surveyed said the BOJ will raise its benchmark rate by a quarter point on Dec. 18, a poll showed."
   },
   {
-   "t": "Google заключила соглашение о гидроэнергетике с TEPCO и Sumitomo для японских центров обработки данных",
-   "x": "",
+   "t": "Как членство Китая в ВТО навсегда изменило мировую торговлю",
+   "x": "Ударные волны от вступления Китая во Всемирную торговую организацию все еще меняют мировую экономику спустя 25 лет. Было ли членство огромной ошибкой Запада или выгоды перевесили затраты?",
    "r": "Азия",
-   "c": "Общее",
-   "imp": 58,
-   "ten": 48,
+   "c": "Экономика",
+   "imp": 68,
+   "ten": 40,
    "ago": 1,
    "s": [
+    "DW",
     "Nikkei Asia"
    ],
-   "u": "https://asia.nikkei.com/business/energy/google-strikes-hydro-deal-with-tepco-sumitomo-for-japan-data-centers",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F5%2F7%2F8%2F6%2F13556875-1-eng-GB%2F249d9ae8d38d-photo_SXM2026120800014133.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "img_src": "Nikkei Asia (og)",
+   "u": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-world-4025-rdf",
+   "img": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/image/jpeg",
+   "img_src": "DW (og)",
    "fresh": true,
-   "n": 1,
-   "lat": 36.27,
-   "lon": 139.22,
-   "place": "Япония",
-   "place_en": "Japan",
-   "id": 34,
-   "t_en": "Google strikes hydro deal with TEPCO, Sumitomo for Japan data centers",
-   "x_en": ""
+   "n": 2,
+   "lat": 36.2,
+   "lon": 102.95,
+   "place": "Китай",
+   "place_en": "China",
+   "id": 21,
+   "t_en": "How China's WTO membership changed global trade forever",
+   "x_en": "The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?"
   },
   {
-   "t": "Facebook whistleblower warns of AI dangers in social media",
+   "t": "Премьер-министру Франции грозит вотум доверия на фоне попыток протолкнуть бюджет на 2027 год",
+   "x": "Премьер-министру Франции Себастьяну Лекорню в пятницу грозит два вотума недоверия, поскольку он пытается провести свой бюджет на 2027 год через глубоко разделенное Национальное собрание, где президентские выборы в следующем году фактически подавили любой дух компромисса. Высокий",
+   "r": "Европа",
+   "c": "Политика",
+   "imp": 67,
+   "ten": 44,
+   "ago": 12,
+   "s": [
+    "France 24",
+    "The Guardian"
+   ],
+   "u": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
+   "img": "https://s.france24.com/media/display/9746331a-f4f6-11f1-8c0a-af8654021c81/w:1024/p:16x9/22018166c12f89c1204cc82a7112697654fcf159.jpg",
+   "img_src": "France 24",
+   "fresh": true,
+   "n": 2,
+   "lat": 45.73,
+   "lon": 2.54,
+   "place": "Франция",
+   "place_en": "France",
+   "id": 22,
+   "t_en": "French PM faces confidence votes amid a bid to ram through 2027 budget",
+   "x_en": "French Prime Minister Sébastien Lecornu ⁠faces two no-confidence votes on Friday as he tries to steer his 2027 budget through a deeply divided National Assembly, where next year's presidential election has effectively crushed any spirit of compromise. The high"
+  },
+  {
+   "t": "Новое землетрясение выгнало жителей на улицы столицы Венесуэлы",
+   "x": "Умеренное землетрясение потрясло Каракас и соседний прибрежный штат Ла-Гуайра в четверг, 10 декабря 2026 года, выгнав напуганных жителей на улицы. Тремор возродил воспоминания о разрушительных июньских землетрясениях.",
+   "r": "Америка",
+   "c": "Природа",
+   "imp": 66,
+   "ten": 85,
+   "ago": 189,
+   "s": [
+    "Euronews",
+    "ABC News",
+    "Africanews"
+   ],
+   "u": "https://www.euronews.com/video/2026/12/11/fresh-earthquake-sends-residents-into-the-streets-of-venezuelas-capital",
+   "img": "https://images.euronews.com/articles/stories/10/02/99/44/696x392_cmsv2_2f442bab-4731-5eae-9355-5264fb4a02bb-10029944.jpg",
+   "img_src": "Euronews",
+   "fresh": false,
+   "n": 3,
+   "lat": 7.29,
+   "lon": -66.41,
+   "place": "Венесуэла",
+   "place_en": "Venezuela",
+   "id": 23,
+   "t_en": "Fresh earthquake sends residents into the streets of Venezuela's capital",
+   "x_en": "A moderate earthquake shook Caracas and the neighbouring coastal state of La Guaira on Thursday 10 December 2026, sending frightened residents into the streets. The tremor revived memories of June's devastating earthquakes."
+  },
+  {
+   "t": "What is a US government shutdown?",
+   "x": "Правительство США близко к очередному приостановке работы, поскольку законодатели в Конгрессе изо всех сил пытаются договориться о временном соглашении о федеральном финансировании. На кого влияет, когда правительство не может оплатить свои счета?",
+   "r": "Америка",
+   "c": "Политика",
+   "imp": 65,
+   "ten": 44,
+   "ago": 29,
+   "s": [
+    "DW",
+    "The Hindu"
+   ],
+   "u": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-world-4025-rdf",
+   "img": "https://th-i.thgim.com/public/news/national/uj9f54/article71798998.ece/alternates/LANDSCAPE_1200/Congress_82884.jpg",
+   "img_src": "The Hindu",
+   "fresh": true,
+   "n": 2,
+   "lat": 39.54,
+   "lon": -96.98,
+   "place": "США",
+   "place_en": "United States",
+   "id": 24,
+   "t_en": "What is a US government shutdown?",
+   "x_en": "The US government is close to another shutdown as lawmakers in Congress struggle to agree on a stopgap federal funding deal. Who is impacted when the government can't pay its bills?"
+  },
+  {
+   "t": "Французский премьер-министр, скорее всего, переживет вотум доверия, а затем протолкнет бюджет через парламент",
+   "x": "Премьер-министр Франции Себастьян Лекорню, скорее всего, переживет два вотума недоверия в пятницу, когда он также, как ожидается, протолкнет свой бюджет на 2027 год через парламент, подвергая свое слабое правительство меньшинства новым угрозам его удержанию у власти. Лекорню должен быть",
+   "r": "Мир",
+   "c": "Политика",
+   "imp": 65,
+   "ten": 46,
+   "ago": 32,
+   "s": [
+    "France 24",
+    "Reuters"
+   ],
+   "u": "https://www.france24.com/en/video/20261211-french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament",
+   "img": "https://s.france24.com/media/display/f4d56432-f547-11f1-8900-79671445f994/w:1024/p:16x9/EN-20261211-100137-100531-CS.jpg",
+   "img_src": "France 24",
+   "fresh": true,
+   "n": 3,
+   "lat": 46.3,
+   "lon": 2.49,
+   "place": "Франция",
+   "place_en": "France",
+   "id": 25,
+   "t_en": "French PM likely to survive confidence votes, then ram budget through parliament",
+   "x_en": "French Prime Minister Sebastien Lecornu ⁠is likely to ​survive two no-confidence votes on Friday, when he is also expected to ram his 2027 budget through parliament, ​exposing his weak minority government to renewed threats to its hold on power. Lecornu has be"
+  },
+  {
+   "t": "Палестинцы реагируют на новое правительство Израиля и свержение Нетаньяху",
+   "x": "Жители Газы и Западного берега выразили надежду, что новый лидер Израиля Гади Айзенкот улучшит их тяжелое положение.",
+   "r": "Ближний Восток",
+   "c": "Политика",
+   "imp": 63,
+   "ten": 40,
+   "ago": 39,
+   "s": [
+    "NYT",
+    "The Hindu"
+   ],
+   "u": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-palestinians-fbmt/10israel-blog-palestinians-fbmt-mediumSquareAt3X.jpg",
+   "img_src": "NYT",
+   "fresh": true,
+   "n": 2,
+   "lat": 31.88,
+   "lon": 35.18,
+   "place": "Западный берег",
+   "place_en": "West Bank",
+   "id": 26,
+   "t_en": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
+   "x_en": "Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances."
+  },
+  {
+   "t": "Власти Нигерии подтверждают серьезную утечку данных в проездных документах мировых лидеров",
+   "x": "Правительство Нигерии подтвердило крупномасштабную утечку данных из своей базы данных по миграции.",
+   "r": "Азия",
+   "c": "Политика",
+   "imp": 63,
+   "ten": 48,
+   "ago": 49,
+   "s": [
+    "ABC News",
+    "The Hindu"
+   ],
+   "u": "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373",
+   "img": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "img_src": "ABC News",
+   "fresh": true,
+   "n": 2,
+   "lat": 10.29,
+   "lon": 8.69,
+   "place": "Нигерия",
+   "place_en": "Nigeria",
+   "id": 27,
+   "t_en": "Nigerian authorities confirm major data breach of world leaders' travel documents",
+   "x_en": "The Nigerian government has confirmed a large-scale data breach of its migration database"
+  },
+  {
+   "t": "OpenAI создает первую дочернюю компанию в материковом Китае",
+   "x": "Рейтер",
+   "r": "Азия",
+   "c": "Общее",
+   "imp": 61,
+   "ten": 40,
+   "ago": 53,
+   "s": [
+    "CNA",
+    "Reuters"
+   ],
+   "u": "https://www.channelnewsasia.com/business/openai-sets-up-first-mainland-china-subsidiary-6710161",
+   "img": "https://dam.mediacorp.sg/image/upload/s--kI4WANDB--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-11T092647Z_1_LYNXMPEMBA0QX_RTROPTP_3_OPENAI-CHINA.JPG?itok=sqv5z_93",
+   "img_src": "CNA",
+   "fresh": true,
+   "n": 2,
+   "lat": 34.02,
+   "lon": 102.75,
+   "place": "Китай",
+   "place_en": "China",
+   "id": 28,
+   "t_en": "OpenAI sets up first mainland China subsidiary",
+   "x_en": "Reuters"
+  },
+  {
+   "t": "Исследователь рассказал BBC, почему он хотел выявить недостатки безопасности в иммиграционных системах",
+   "x": "Аналитик по кибербезопасности Итон Звере в интервью программе BBC Today рассказал, что, по его словам, он обнаружил.",
+   "r": "Европа",
+   "c": "Политика",
+   "imp": 61,
+   "ten": 40,
+   "ago": 53,
+   "s": [
+    "BBC",
+    "Dawn"
+   ],
+   "u": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/933f/live/2057d1c0-f549-11f1-9603-853cf5de6bc0.jpg",
+   "img_src": "BBC",
+   "fresh": true,
+   "n": 2,
+   "lat": 53.92,
+   "lon": -0.89,
+   "place": "Великобритания",
+   "place_en": "United Kingdom",
+   "id": 29,
+   "t_en": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+   "x_en": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered."
+  },
+  {
+   "t": "U.S. defence policy bill would block Trump's 'Department of War' rebranding, push for Iran war details",
+   "x": "Палата представителей и Сенат еще не согласовали единую версию Закона о полномочиях национальной обороны, всеобъемлющего ежегодного закона, который устанавливает параметры и политику военных расходов в крупнейшем агентстве правительства США.",
+   "r": "Америка",
+   "c": "Конфликты",
+   "imp": 61,
+   "ten": 86,
+   "ago": 117,
+   "s": [
+    "The Hindu",
+    "AP"
+   ],
+   "u": "https://www.thehindu.com/news/international/us-defence-policy-bill-would-block-trumps-department-of-war-rebranding-push-for-iran-war-details/article71803319.ece",
+   "img": "https://th-i.thgim.com/public/incoming/orvfki/article71803358.ece/alternates/LANDSCAPE_1200/2026-12-05T205340Z_106622928_RC2W1PAEFXSZ_RTRMADP_3_USA-DEFENSE.JPG",
+   "img_src": "The Hindu",
+   "fresh": false,
+   "n": 2,
+   "lat": 39.32,
+   "lon": -98.93,
+   "place": "США",
+   "place_en": "United States",
+   "id": 30,
+   "t_en": "U.S. defence policy bill would block Trump's 'Department of War' rebranding, push for Iran war details",
+   "x_en": "The House and Senate are yet to agree on a unified version of the National Defence Authorisation Act, a sweeping piece of annual legislation that sets military spending parametres and policies across the U.S. government’s largest agency"
+  },
+  {
+   "t": "МЭА ослабляет надежды на восстановление поставок нефти в 2027 году, поскольку нападения на танкеры угрожают восстановлению экономики",
+   "x": "МЭА снизило свой прогноз мировых поставок нефти на 2027 год на 1,3 миллиона баррелей в день, сославшись на растущие риски безопасности и отсутствие целевых показателей добычи ОПЕК+.",
+   "r": "Мир",
+   "c": "Экономика",
+   "imp": 60,
+   "ten": 66,
+   "ago": 6,
+   "s": [
+    "CNBC"
+   ],
+   "u": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+   "img": "https://image.cnbcfm.com/api/v1/image/108560359-1795872235990-gettyimages-2306503388-IRAN-HORMOZGAN_PROVINCE-THE_STRAIT_OF_HORMUZ-MERCHANT_VESSELS.jpeg?v=1796976294&w=1920&h=1080",
+   "img_src": "CNBC (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": null,
+   "lon": null,
+   "place": "",
+   "place_en": "",
+   "id": 31,
+   "t_en": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+   "x_en": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets."
+  },
+  {
+   "t": "Моди из Индии посещает Канаду, надеясь на заключение соглашения о свободной торговле, спустя 2 года после дипломатической высылки",
+   "x": "Премьер-министр Канады Марк Карни и премьер-министр Индии Нарендра Моди, как ожидается, объявят в субботу о завершении переговоров о свободной торговле, спустя два года после того, как их страны выслали ведущих дипломатов друг друга из-за обвинений в убийствах и...",
+   "r": "Азия",
+   "c": "Политика",
+   "imp": 60,
+   "ten": 26,
+   "ago": 44,
+   "s": [
+    "ABC News",
+    "The Hindu"
+   ],
+   "u": "https://abcnews.com/International/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838411",
+   "img": "https://s.abcnews.com/images/International/wirestory_04764c626bb9d83a1aa1f2711492f429_16x9_1600.jpg",
+   "img_src": "ABC News",
+   "fresh": true,
+   "n": 3,
+   "lat": 23.34,
+   "lon": 80.66,
+   "place": "Индия",
+   "place_en": "India",
+   "id": 32,
+   "t_en": "India’s Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
+   "x_en": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi are expected to announce Saturday that they’ve concluded free trade talks, two years after their countries expelled each other’s top diplomats over allegations of murder and in..."
+  },
+  {
+   "t": "Оглядываясь назад на карьеру певца American Pie Дона Маклина",
+   "x": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+   "r": "Америка",
+   "c": "Общее",
+   "imp": 60,
+   "ten": 40,
+   "ago": 180,
+   "s": [
+    "BBC",
+    "Reuters",
+    "AP"
+   ],
+   "u": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aaf2/live/7eb802c0-f4e6-11f1-8195-9b194497d3ab.jpg",
+   "img_src": "BBC",
+   "fresh": false,
+   "n": 3,
+   "lat": 38.68,
+   "lon": -98.43,
+   "place": "США",
+   "place_en": "United States",
+   "id": 33,
+   "t_en": "Looking back at the career of American Pie singer Don McLean",
+   "x_en": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81."
+  },
+  {
+   "t": "По словам Карни, Канада тихо создает свою первую в истории зарубежную шпионскую службу.",
+   "x": "Канада — единственная страна «Большой семерки», не имеющая собственной специальной службы иностранной разведки, такой как ЦРУ или МИ-6, и полагающаяся на разведданные, полученные от союзников.",
+   "r": "Америка",
+   "c": "Экономика",
+   "imp": 60,
+   "ten": 40,
+   "ago": 379,
+   "s": [
+    "BBC",
+    "The Guardian",
+    "NYT",
+    "Washington Post",
+    "ABC News",
+    "Dawn",
+    "Japan Times"
+   ],
+   "u": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/127b/live/d3143f90-f4ba-11f1-adce-d13ac0b54061.jpg",
+   "img_src": "BBC",
+   "fresh": false,
+   "n": 7,
+   "lat": 57.34,
+   "lon": -95.01,
+   "place": "Канада",
+   "place_en": "Canada",
+   "id": 34,
+   "t_en": "Canada has been quietly building its first ever foreign spy service, Carney says",
+   "x_en": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies."
+  },
+  {
+   "t": "Норвегия: сотни людей маршируют с факелами в честь нобелевской лауреатки Нави Пиллэй",
+   "x": "Сотни людей вышли на улицы Осло в четверг, 10 декабря 2026 года, на традиционное факельное шествие в честь южноафриканского юриста Нави Пиллэй, лауреата Нобелевской премии мира 2026 года, через несколько часов после того, как она призвала к защите международного правосудия.",
+   "r": "Европа",
+   "c": "Политика",
+   "imp": 59,
+   "ten": 22,
+   "ago": 158,
+   "s": [
+    "Euronews",
+    "Washington Post",
+    "Africanews"
+   ],
+   "u": "https://www.euronews.com/video/2026/12/11/norway-hundreds-march-by-torchlight-to-honour-nobel-laureate-navi-pillay",
+   "img": "https://images.euronews.com/articles/stories/10/03/00/04/696x392_cmsv2_b4fca353-dd2a-5cae-853d-d368eebee3c5-10030004.jpg",
+   "img_src": "Euronews",
+   "fresh": false,
+   "n": 6,
+   "lat": 61.28,
+   "lon": 7.31,
+   "place": "Норвегия",
+   "place_en": "Norway",
+   "id": 35,
+   "t_en": "Norway: Hundreds march by torchlight to honour Nobel laureate Navi Pillay",
+   "x_en": "Hundreds of people took to the streets of Oslo on Thursday 10 December 2026 for a traditional torchlight procession honouring South African jurist Navi Pillay, the 2026 Nobel Peace Prize laureate, hours after she called for the defence of international justice"
+  },
+  {
+   "t": "Президент Колумбии заявил, что стал объектом нападения беспилотника",
+   "x": "Президент Колумбии Абелардо Де ла Эсприэлья назвал инцидент в Пасто «террористической атакой», а госсекретарь США Марко Рубио выразил свою обеспокоенность. Один человек погиб, еще один получил ранения.",
+   "r": "Америка",
+   "c": "Конфликты",
+   "imp": 59,
+   "ten": 95,
+   "ago": 1319,
+   "s": [
+    "DW",
+    "Euronews",
+    "Washington Post",
+    "CBS News",
+    "Fox News"
+   ],
+   "u": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+   "img": "https://images.euronews.com/articles/stories/10/02/76/88/696x392_cmsv2_ca432463-ed84-585b-8f45-5eeb3b0441c6-10027688.jpg",
+   "img_src": "Euronews",
+   "fresh": false,
+   "n": 5,
+   "lat": 5.44,
+   "lon": -74.71,
+   "place": "Колумбия",
+   "place_en": "Colombia",
+   "id": 36,
+   "t_en": "Colombia president says he was targeted by drone strike",
+   "x_en": "Colombian President Abelardo De La Espriella called the incident in Pasto a \"terrorist attack,\" with US Secretary of State Marco Rubio expressing his concern. One person was killed and another injured."
+  },
+  {
+   "t": "Информатор Facebook предупреждает об опасностях искусственного интеллекта в социальных сетях",
    "x": "",
    "r": "Мир",
    "c": "Наука",
@@ -1068,269 +1118,219 @@
    "lon": null,
    "place": "",
    "place_en": "",
-   "id": 35,
+   "id": 37,
    "t_en": "Facebook whistleblower warns of AI dangers in social media",
    "x_en": ""
   },
   {
-   "t": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
-   "x": "Stocks tumbled on Thursday, as a combination of fears around the artificial intelligence buildout and sticky inflation rattled Wall Street.",
-   "r": "Америка",
-   "c": "Экономика",
-   "imp": 58,
-   "ten": 48,
-   "ago": 2,
-   "s": [
-    "CNBC"
-   ],
-   "u": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-   "img": "https://image.cnbcfm.com/api/v1/image/108551224-17945919192026-11-13t174126z_479892124_rc21noakhww5_rtrmadp_0_usa-stocks.jpeg?v=1794591950&w=1920&h=1080",
-   "img_src": "CNBC (og)",
-   "fresh": true,
-   "n": 1,
-   "lat": 40.95,
-   "lon": -73.77,
-   "place": "Нью-Йорк",
-   "place_en": "New York",
-   "id": 36,
-   "t_en": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
-   "x_en": "Stocks tumbled on Thursday, as a combination of fears around the artificial intelligence buildout and sticky inflation rattled Wall Street."
-  },
-  {
-   "t": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates",
-   "x": "AP News",
-   "r": "Америка",
-   "c": "Экономика",
-   "imp": 58,
-   "ten": 48,
-   "ago": 2,
-   "s": [
-    "AP"
-   ],
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkdwV0djN2ZSbEhET0RuRmFPV0p3ZzRucDlnd3Q1RWdkcnFMMDUxVWdjTjdCN0h3RlVPZi1hOGxENUhaOXk5aUxPNVdLYXNFTElKa1pxZ0JmRlBMU2NsUnpkVG50MzRtaFR0UFd2b1FvWXBPYVNpdElVX1hPUTd3U0xJeVdkS2E4aFpfS0JLeTJrZlJrUnRDd1oxZmdabURLXy12bFlINEd6dw?oc=5",
-   "img": "",
-   "img_src": "",
-   "fresh": true,
-   "n": 1,
-   "lat": 39.22,
-   "lon": -98.17,
-   "place": "США",
-   "place_en": "United States",
-   "id": 37,
-   "t_en": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates",
-   "x_en": "AP News"
-  },
-  {
-   "t": "ShinyHunters' FBI hack hit more than 100,000 people, including judges, White House staff, lawmaker says",
-   "x": "Рейтер",
-   "r": "Америка",
-   "c": "Общее",
-   "imp": 58,
-   "ten": 40,
-   "ago": 81,
-   "s": [
-    "Reuters",
-    "AP"
-   ],
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSWhUanR6UTMzWFZwSGp6TV91QTQzSUdpaEEtenozU0pNZ3BZa1ZnX2g0NHJyNTA0c2lhYWdtRmlzQ29LdEhkRzdGeG9xRl9qODFkaFY3X1FDbHUxYW1iNWFHZDRxZFoyekhOVndRejZ5eXI2bVlnMHhMc1c2THpmMnpfWFhzXzRSbzZNZlI0bU9lZ09YRjlMTzhYbmVUZ19BU3I0S0RlTC15cWp0RjNWa0xwbU9xRDZ3SktrcXZzMjZpMGE3dU9xQUlzTQ?oc=5",
-   "img": "",
-   "img_src": "",
-   "fresh": false,
-   "n": 2,
-   "lat": 38.8,
-   "lon": -77.14,
-   "place": "Вашингтон",
-   "place_en": "Washington",
-   "id": 38,
-   "t_en": "ShinyHunters' FBI hack hit more than 100,000 people, including judges, White House staff, lawmaker says",
-   "x_en": "Reuters"
-  },
-  {
-   "t": "Рубио назвал украинского Зеленского «неблагодарным» за то, что он поставил под сомнение поддержку Трампа",
-   "x": "В интервью Зеленский обвинил администрацию Трампа в том, что она не хочет, чтобы Украина выиграла войну против России.",
-   "r": "Европа",
-   "c": "Конфликты",
-   "imp": 58,
-   "ten": 63,
-   "ago": 254,
-   "s": [
-    "BBC",
-    "CNBC",
-    "CBS News"
-   ],
-   "u": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg",
-   "img_src": "BBC",
-   "fresh": false,
-   "n": 3,
-   "lat": 49.58,
-   "lon": 31.12,
-   "place": "Украина",
-   "place_en": "Ukraine",
-   "id": 39,
-   "t_en": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-   "x_en": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
-  },
-  {
-   "t": "Apple Pay launches in Pakistan as US tech giant expands reach",
+   "t": "Внутренняя политика Японии ведет к переговорам о разрешении американских кораблей с ядерным вооружением",
    "x": "",
    "r": "Азия",
-   "c": "Общее",
-   "imp": 57,
-   "ten": 40,
+   "c": "Политика",
+   "imp": 58,
+   "ten": 48,
    "ago": 1,
    "s": [
     "Nikkei Asia"
    ],
-   "u": "https://asia.nikkei.com/business/technology/apple-pay-launches-in-pakistan-as-us-tech-giant-expands-reach",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F5%2F5%2F9%2F5%2F13555955-1-eng-GB%2Fbd1b5a7f44e5-1d.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "u": "https://asia.nikkei.com/politics/defense/japan-internal-politics-drive-talks-on-allowing-us-nuclear-armed-ships",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F5%2F4%2F9%2F4%2F13564945-2-eng-GB%2Fc95b3fedad45-photo_SXM2026121000010686.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
    "img_src": "Nikkei Asia (og)",
    "fresh": true,
    "n": 1,
-   "lat": 29.46,
-   "lon": 70.29,
-   "place": "Пакистан",
-   "place_en": "Pakistan",
-   "id": 40,
-   "t_en": "Apple Pay launches in Pakistan as US tech giant expands reach",
+   "lat": 37.15,
+   "lon": 138.4,
+   "place": "Япония",
+   "place_en": "Japan",
+   "id": 38,
+   "t_en": "Japan internal politics drive talks on allowing US nuclear-armed ships",
    "x_en": ""
+  },
+  {
+   "t": "В фокусе: августовские наводнения вынудили Непал отказаться от импорта электромобилей",
+   "x": "",
+   "r": "Азия",
+   "c": "Природа",
+   "imp": 58,
+   "ten": 48,
+   "ago": 1,
+   "s": [
+    "Nikkei Asia"
+   ],
+   "u": "https://asia.nikkei.com/photos/in-focus-august-s-flood-disasters-force-detours-for-nepal-s-ev-imports",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F3%2F9%2F9%2F13549932-3-eng-GB%2F957a54fcb181-20261127-2H6A0478-1-.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+   "img_src": "Nikkei Asia (og)",
+   "fresh": true,
+   "n": 1,
+   "lat": 28.81,
+   "lon": 83.79,
+   "place": "Непал",
+   "place_en": "Nepal",
+   "id": 39,
+   "t_en": "In Focus: August's flood disasters force detours for Nepal's EV imports",
+   "x_en": ""
+  },
+  {
+   "t": "Трамп пригласил нового премьер-министра Израиля Гади Айзенкота в Белый дом после первого звонка",
+   "x": "Айзенкот — первый премьер-министр Израиля, помимо Нетаньяху, с которым Трамп будет работать. Двум лидерам необходимо будет установить рабочие отношения, поскольку они преследуют общие приоритеты, включая противодействие Ирану, реализацию мирного плана Трампа в Газе и опыт",
+   "r": "Ближний Восток",
+   "c": "Политика",
+   "imp": 58,
+   "ten": 32,
+   "ago": 66,
+   "s": [
+    "Times of India",
+    "The Hindu"
+   ],
+   "u": "https://timesofindia.indiatimes.com/world/middle-east/trump-invites-new-israeli-pm-gadi-eisenkot-to-white-house-after-first-call/articleshow/136649696.cms",
+   "img": "https://static.toiimg.com/photo/msid-136649733,imgsize-113039.cms",
+   "img_src": "Times of India",
+   "fresh": false,
+   "n": 2,
+   "lat": 39.81,
+   "lon": -97.45,
+   "place": "США",
+   "place_en": "United States",
+   "id": 40,
+   "t_en": "Trump invites new Israeli PM Gadi Eisenkot to White House after first call",
+   "x_en": "Eisenkot is the first Israeli prime minister other than Netanyahu with whom Trump will work. The two leaders will need to establish a working relationship as they pursue shared priorities, including countering Iran, implementing Trump's Gaza peace plan and exp"
   }
  ],
  "history": [
   {
-   "t": 1796878828445,
+   "t": 1796935446135,
    "v": 49
   },
   {
-   "t": 1796935446135,
-   "v": 49
+   "t": 1796985509308,
+   "v": 48
   }
  ],
  "timeline": [
   {
-   "t": 1796849046135,
-   "v": 54,
-   "n": 26
-  },
-  {
-   "t": 1796852646135,
-   "v": 56,
-   "n": 26
-  },
-  {
-   "t": 1796856246135,
-   "v": 56,
-   "n": 27
-  },
-  {
-   "t": 1796859846135,
-   "v": 56,
-   "n": 29
-  },
-  {
-   "t": 1796863446135,
-   "v": 55,
-   "n": 22
-  },
-  {
-   "t": 1796867046135,
+   "t": 1796899109308,
    "v": 50,
-   "n": 22
+   "n": 39
   },
   {
-   "t": 1796870646135,
-   "v": 50,
-   "n": 22
+   "t": 1796902709308,
+   "v": 51,
+   "n": 39
   },
   {
-   "t": 1796874246135,
-   "v": 50,
-   "n": 24
-  },
-  {
-   "t": 1796877846135,
-   "v": 50,
+   "t": 1796906309308,
+   "v": 57,
    "n": 36
   },
   {
-   "t": 1796881446135,
-   "v": 45,
+   "t": 1796909909308,
+   "v": 55,
+   "n": 29
+  },
+  {
+   "t": 1796913509308,
+   "v": 51,
+   "n": 35
+  },
+  {
+   "t": 1796917109308,
+   "v": 46,
+   "n": 38
+  },
+  {
+   "t": 1796920709308,
+   "v": 47,
+   "n": 47
+  },
+  {
+   "t": 1796924309308,
+   "v": 50,
    "n": 46
   },
   {
-   "t": 1796885046135,
-   "v": 46,
-   "n": 66
+   "t": 1796927909308,
+   "v": 53,
+   "n": 49
   },
   {
-   "t": 1796888646135,
-   "v": 49,
-   "n": 68
+   "t": 1796931509308,
+   "v": 52,
+   "n": 46
   },
   {
-   "t": 1796892246135,
+   "t": 1796935109308,
+   "v": 48,
+   "n": 51
+  },
+  {
+   "t": 1796938709308,
+   "v": 44,
+   "n": 54
+  },
+  {
+   "t": 1796942309308,
+   "v": 47,
+   "n": 54
+  },
+  {
+   "t": 1796945909308,
    "v": 50,
-   "n": 69
-  },
-  {
-   "t": 1796895846135,
-   "v": 50,
-   "n": 65
-  },
-  {
-   "t": 1796899446135,
-   "v": 49,
-   "n": 70
-  },
-  {
-   "t": 1796903046135,
-   "v": 51,
    "n": 62
   },
   {
-   "t": 1796906646135,
-   "v": 51,
-   "n": 78
-  },
-  {
-   "t": 1796910246135,
+   "t": 1796949509308,
    "v": 49,
-   "n": 72
+   "n": 62
   },
   {
-   "t": 1796913846135,
-   "v": 47,
-   "n": 101
-  },
-  {
-   "t": 1796917446135,
+   "t": 1796953109308,
    "v": 45,
-   "n": 116
+   "n": 85
   },
   {
-   "t": 1796921046135,
-   "v": 47,
-   "n": 153
+   "t": 1796956709308,
+   "v": 44,
+   "n": 86
   },
   {
-   "t": 1796924646135,
-   "v": 48,
-   "n": 156
+   "t": 1796960309308,
+   "v": 44,
+   "n": 103
   },
   {
-   "t": 1796928246135,
-   "v": 49,
-   "n": 161
+   "t": 1796963909308,
+   "v": 45,
+   "n": 91
   },
   {
-   "t": 1796931846135,
+   "t": 1796967509308,
+   "v": 44,
+   "n": 113
+  },
+  {
+   "t": 1796971109308,
+   "v": 45,
+   "n": 133
+  },
+  {
+   "t": 1796974709308,
+   "v": 45,
+   "n": 148
+  },
+  {
+   "t": 1796978309308,
    "v": 46,
-   "n": 188
+   "n": 155
   },
   {
-   "t": 1796935446135,
-   "v": 45,
-   "n": 142
+   "t": 1796981909308,
+   "v": 44,
+   "n": 162
+  },
+  {
+   "t": 1796985509308,
+   "v": 43,
+   "n": 118
   }
  ],
  "feeds": [
@@ -1344,7 +1344,7 @@
   },
   {
    "n": "DW",
-   "items": 11
+   "items": 9
   },
   {
    "n": "France 24",
@@ -1352,19 +1352,19 @@
   },
   {
    "n": "The Guardian",
-   "items": 39
+   "items": 40
   },
   {
    "n": "Sky News",
-   "items": 6
+   "items": 3
   },
   {
    "n": "NPR",
-   "items": 9
+   "items": 6
   },
   {
    "n": "UN News",
-   "items": 0
+   "items": 9
   },
   {
    "n": "CNBC",
@@ -1372,7 +1372,7 @@
   },
   {
    "n": "Euronews",
-   "items": 40
+   "items": 29
   },
   {
    "n": "NYT",
@@ -1380,15 +1380,15 @@
   },
   {
    "n": "Washington Post",
-   "items": 20
+   "items": 17
   },
   {
    "n": "CBS News",
-   "items": 25
+   "items": 21
   },
   {
    "n": "ABC News",
-   "items": 23
+   "items": 20
   },
   {
    "n": "CNN",
@@ -1396,11 +1396,11 @@
   },
   {
    "n": "Fox News",
-   "items": 13
+   "items": 10
   },
   {
    "n": "ABC Australia",
-   "items": 16
+   "items": 20
   },
   {
    "n": "CNA",
@@ -1412,7 +1412,7 @@
   },
   {
    "n": "Middle East Eye",
-   "items": 20
+   "items": 0
   },
   {
    "n": "Arab News",
@@ -1420,7 +1420,7 @@
   },
   {
    "n": "Africanews",
-   "items": 40
+   "items": 39
   },
   {
    "n": "Kyiv Independent",
@@ -1440,7 +1440,7 @@
   },
   {
    "n": "Dawn",
-   "items": 27
+   "items": 25
   },
   {
    "n": "Times of India",
@@ -1468,8 +1468,8 @@
   }
  ],
  "failed": [
-  "UN News",
   "Times of Israel",
+  "Middle East Eye",
   "Arab News"
  ]
 }
